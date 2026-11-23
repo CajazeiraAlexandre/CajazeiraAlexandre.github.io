@@ -1,6 +1,6 @@
 # Contando histórias a partir de dados: visualização de dados
 
-**Tipo:** didatico · **Projeto:** dataviz-didatico · **Status:** rascunho (piloto 0.4 em validação) · **Página (IFPI 2026.2):** https://cajazeiraalexandre.github.io/ifpi-2026-2/visualizacao-de-dados/
+**Tipo:** didatico · **Projeto:** dataviz-didatico · **Status:** rascunho (piloto 0.5 em validação; publicado em ifpi-2026-2) · **Página (IFPI 2026.2):** https://cajazeiraalexandre.github.io/ifpi-2026-2/visualizacao-de-dados/
 
 ## Pergunta
 Por que visualizar dados, como um gráfico é construído (marcas, canais e atributos) e como escolhê-lo pela tarefa
@@ -27,13 +27,15 @@ III (desafios) nesta primeira versão (pesquisador, 2026-11-07).
   sem enfeites → o que falta → anatomia completa); 5 **A cor segue o dado** (categórica → sequencial → divergente → cor
   para todos); 6–10 **uma aplicação por tarefa perceptiva** (a de tendência começa pela tabela de dezembros); 11 **A
   tarefa de cada gráfico** (galeria explicada). Sem testes nem jogo (revisão do professor, 2026-11-07).
-- **Parte III · Atividade** (`src/parte3.yaml` e `src/app.js › ATIVIDADES`, 2026-11-10): cinco hipóteses, uma por tarefa
-  perceptiva, com dados do material — alfabetização nos territórios do Piauí (comparar), as três maiores UFs no
-  eleitorado (parte/todo), a inflação de 1995 a 2025 (tendência), Bolsa Família × alfabetização no Piauí (correlação) e
-  a rede privada nas matrículas por UF (observação ampla). Em cada uma, três escolhas — tarefa, gráfico, canais —, com o
-  gráfico desenhado e um comentário a cada escolha, sem placar, e a solução comentada recolhida. Depois, a
-  **recapitulação** com as 20 hipóteses do Laboratório de hipóteses (tarefa, gráfico e canais recolhidos) e o **Agora
-  você** (a atividade dos slides, com a síntese e um exemplo preenchido).
+- **Parte III · Atividade** (`src/parte3.yaml` e `src/app.js › blocoAtividade`; refeita em 2026-11-23, piloto 0.5):
+  atividade rápida de marcar e conferir, com cinco hipóteses, uma por tarefa perceptiva, e dados do material —
+  alfabetização nos territórios do Piauí (comparar), as três maiores UFs no eleitorado (parte/todo), a inflação de 1995
+  a 2025 (tendência), Bolsa Família × alfabetização no Piauí (correlação) e a rede privada nas matrículas por UF
+  (observação ampla). Cada uma traz a hipótese, o dado (colunas e tipos, CSV) e o que a análise encontrou, e pergunta a
+  tarefa, o gráfico, a marca e o canal, com ✔/✘ e o porquê de cada opção, sem placar; com as quatro certas, abre o
+  gráfico-resposta com a codificação, o que ele não diz e o código em pandas. O **Agora você** é a entrega: duas
+  hipóteses, a ficha de cinco linhas e o gráfico (prazo e envio combinados em sala). A recapitulação das 20 hipóteses
+  do Laboratório saiu.
 - **Apoio** (`src/referencias.yaml`): objetivos, autoria, uso de IA, slides, referências, bases (onde e como baixar),
   CSVs, materiais anteriores, como citar.
 - **Slides** (`slides.html`, 2026-11-09): versão HTML revista dos slides da aula, conforme a revisão em
@@ -97,6 +99,7 @@ nº 2.664/2026; a responsabilidade pelo conteúdo é do professor e a IA não é
 | Textos das aplicações | Claude Code | conceito, leituras guiadas, "o que o gráfico não diz", exemplos de código | **pendente** (selos `#revisao=1`) |
 | Página e caderno | Claude Code | montagem da página (D3) e do caderno (pandas + matplotlib) | caderno executado com paridade; revisão visual pendente |
 | Slides em HTML (2026-11-09) | Claude Code | a partir da revisão dos slides aceita pelo professor (“concordo com boa parte dos ajustes”): roteiro de 42 slides, figuras redesenhadas, gráficos com os dados do material, notas do apresentador com o texto dos slides originais | **pendente** (ajustes do professor) |
+| Parte III refeita (2026-11-23, 0.5) | Claude Code | a pedido do professor, com as decisões dele (dar o dado e o achado, não só a hipótese; perguntar tarefa, gráfico, marca e canal para marcar e conferir; só as cinco hipóteses; sem a recapitulação; “Agora você” como entrega): redação dos achados a partir dos números calculados em Python, das opções e dos porquês; montagem da página e dos testes | página revista pelo professor e aprovada para publicação em 2026-11-23; textos marcados para conferência na seção 10 de `docs/validacao-visualizacao.md` |
 | Parte III · Atividade (2026-11-10) | Claude Code | a pedido do professor, com o briefing dele (três escolhas com o gráfico desenhado, comentário sem placar, uma hipótese por tarefa, recapitulação recolhida): escolha das cinco hipóteses e dos dados, comentários de cada opção, solução comentada, quadro das 20 hipóteses do Laboratório; desenhos, caderno e testes | **pendente** (`docs/validacao-visualizacao.md`, seção 8) |
 | Atributos e tarefa principal (2026-11-10) | Claude Code | a partir das observações do professor (falta de referência para as tarefas perceptivas, com Munzner como ponto de partida; “quase todos têm múltiplas tarefas”; atributos antes das regras): conferência das referências, proposta (decisões do professor, D1–D7) e implementação — dois slides novos (atributos; tarefa principal e de apoio), textos dos exemplos e do exercício, figuras esquemáticas e demonstração na Aplicação 11 | **pendente** (`docs/validacao-visualizacao.md`, seção 9) |
 | Atualização 0.4 (2026-11-10) | Claude Code | a pedido do professor, a partir dos slides que ele revisou e otimizou: comparação slide a slide e proposta (decisões do professor, D1–D6); implementação — Parte I em sete temas com o tema “Cor e acabamento”, figuras redesenhadas dos slides, gráficos do professor nas tarefas; Parte II reordenada, com as Aplicações 4 e 5 e o passo novo da tendência; caderno e testes | **pendente** (`docs/validacao-visualizacao.md`, seção 7) |
