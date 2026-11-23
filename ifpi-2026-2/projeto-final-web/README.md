@@ -54,6 +54,11 @@ professor desde a primeira aula; modo apresentação.
 
 **Decisão local:** a página é escrita à mão, sem montagem por script nem YAML (diferente do caderno), porque é um
 documento de uma aula e de um bimestre. O link do formulário de envio entra na variável `LINK_FORMULARIO` do script.
+- **Sábado letivo e entrega na aula (professor, 2026-11-22, versão 1.1):** sábado, 28/11, vira a Aula 4 (2 h) de
+  últimos ajustes, ensaio e entrega no fim da aula: zip final no Drive e formulário de cada integrante preenchido ali
+  mesmo. Quem faltar no sábado entrega até domingo, 29/11. Motivo: a entrega em casa dependia de os alunos se
+  organizarem sozinhos. As apresentações de 30/11 passam a ser a Aula 5. A Aula 3 (23/11) usa o kit da equipe
+  (`2026-11_aula-3-kit-da-equipe`), e "O que não pode (e o que pode)" diz que o kit é ponto de partida permitido.
 
 ## Uso de IA
 A proposta do trabalho final, o calendário, os critérios, os pesos, as regras e todas as decisões são do professor
