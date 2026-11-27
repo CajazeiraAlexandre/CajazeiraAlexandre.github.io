@@ -1,0 +1,760 @@
+territorio,nivel,sigla,ano,governo,unidades_rede_profissional,municipios_rede_profissional,municipios_universidade,matriculas_rede_profissional,matriculas_universidade,matriculas_total,matriculas_fora_capitais,pct_matriculas_fora_capitais,regioes_imediatas_com_unidade,regioes_imediatas_total,populacao_alcancada,populacao_total,pct_populacao_alcancada,observacao
+Brasil,brasil,,2002,FHC 1995–2002,139,118,210,,505372,,,,208,510,134707770,203080756,66.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2003,Lula 2003–2010,138,114,218,,533300,,,,217,510,136379206,203080756,67.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2004,Lula 2003–2010,128,106,229,,538843,,,,222,510,137639444,203080756,67.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2005,Lula 2003–2010,124,106,226,,551291,,,,225,510,139163775,203080756,68.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2006,Lula 2003–2010,121,103,260,,558439,,,,238,510,144355904,203080756,71.1,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2007,Lula 2003–2010,188,147,275,114581,580011,,,,254,510,149896339,203080756,73.8,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2008,Lula 2003–2010,215,171,278,132784,602166,,,,263,510,151769025,203080756,74.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Brasil,brasil,,2009,Lula 2003–2010,249,201,269,158885,698114,856999,302429,35.3,282,510,156473670,203080756,77.0,
+Brasil,brasil,,2010,Lula 2003–2010,301,249,274,179691,765362,945053,368937,39.0,306,510,160302549,203080756,78.9,
+Brasil,brasil,,2011,Dilma 2011–2016,397,341,286,205165,844069,1049234,446239,42.5,350,510,173970051,203080756,85.7,
+Brasil,brasil,,2012,Dilma 2011–2016,440,377,283,225677,887263,1112940,488128,43.9,360,510,177462003,203080756,87.4,
+Brasil,brasil,,2013,Dilma 2011–2016,462,397,282,241802,933839,1175641,516357,43.9,364,510,178413416,203080756,87.9,
+Brasil,brasil,,2014,Dilma 2011–2016,494,423,306,249903,960298,1210201,545947,45.1,381,510,182080394,203080756,89.7,
+Brasil,brasil,,2015,Dilma 2011–2016,591,511,297,325933,997701,1323634,618844,46.8,398,510,185296906,203080756,91.2,
+Brasil,brasil,,2016,Temer 2016–2018,640,553,289,343986,1019867,1363853,648680,47.6,407,510,187245250,203080756,92.2,
+Brasil,brasil,,2017,Temer 2016–2018,652,562,292,349859,1036000,1385859,665094,48.0,413,510,188260937,203080756,92.7,
+Brasil,brasil,,2018,Temer 2016–2018,654,569,291,365261,1048246,1413507,675538,47.8,415,510,188936192,203080756,93.0,
+Brasil,brasil,,2019,Bolsonaro 2019–2022,652,569,288,357179,1053040,1410219,672270,47.7,416,510,189169975,203080756,93.2,
+Brasil,brasil,,2020,Bolsonaro 2019–2022,655,571,291,360623,973110,1333733,662126,49.6,416,510,189169975,203080756,93.2,
+Brasil,brasil,,2021,Bolsonaro 2019–2022,651,567,288,332727,1072325,1405052,669430,47.6,417,510,189314945,203080756,93.2,
+Brasil,brasil,,2022,Bolsonaro 2019–2022,657,574,289,334545,1057846,1392391,649278,46.6,418,510,189432636,203080756,93.3,
+Brasil,brasil,,2023,Lula 2023–2026,659,576,288,331037,1023217,1354254,640025,47.3,419,510,190373166,203080756,93.7,
+Brasil,brasil,,2024,Lula 2023–2026,661,576,289,335557,1010914,1346471,634453,47.1,419,510,190373166,203080756,93.7,
+Centro-Oeste,regiao,,2002,FHC 1995–2002,9,8,32,,60590,,,,31,53,12206038,16289538,74.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2003,Lula 2003–2010,9,8,32,,61344,,,,31,53,12206038,16289538,74.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2004,Lula 2003–2010,8,7,34,,63201,,,,32,53,12460312,16289538,76.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2005,Lula 2003–2010,6,6,28,,60904,,,,32,53,12460312,16289538,76.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2006,Lula 2003–2010,6,6,28,,61560,,,,33,53,12574136,16289538,77.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2007,Lula 2003–2010,10,9,24,6749,60688,,,,34,53,12731507,16289538,78.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2008,Lula 2003–2010,11,10,24,7412,62641,,,,34,53,12731507,16289538,78.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Centro-Oeste,regiao,,2009,Lula 2003–2010,16,15,22,8230,68938,77168,25080,32.5,39,53,13399236,16289538,82.3,
+Centro-Oeste,regiao,,2010,Lula 2003–2010,19,18,22,10570,76808,87378,29728,34.0,39,53,13399236,16289538,82.3,
+Centro-Oeste,regiao,,2011,Dilma 2011–2016,35,30,22,13893,84392,98285,34591,35.2,43,53,15382842,16289538,94.4,
+Centro-Oeste,regiao,,2012,Dilma 2011–2016,41,33,22,17411,85894,103305,36097,34.9,43,53,15382842,16289538,94.4,
+Centro-Oeste,regiao,,2013,Dilma 2011–2016,41,33,22,18448,89721,108169,37934,35.1,43,53,15382842,16289538,94.4,
+Centro-Oeste,regiao,,2014,Dilma 2011–2016,44,35,24,18950,94028,112978,39240,34.7,43,53,15382842,16289538,94.4,
+Centro-Oeste,regiao,,2015,Dilma 2011–2016,58,48,24,33054,97022,130076,48310,37.1,44,53,15506623,16289538,95.2,
+Centro-Oeste,regiao,,2016,Temer 2016–2018,65,54,24,31771,99662,131433,47780,36.4,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2017,Temer 2016–2018,65,54,24,31408,104633,136041,47613,35.0,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2018,Temer 2016–2018,65,54,24,32309,105966,138275,48964,35.4,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2019,Bolsonaro 2019–2022,65,54,23,31398,107543,138941,49917,35.9,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2020,Bolsonaro 2019–2022,65,54,23,31808,100937,132745,43951,33.1,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2021,Bolsonaro 2019–2022,65,54,23,30521,107758,138279,47727,34.5,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2022,Bolsonaro 2019–2022,65,54,23,28849,106809,135658,45699,33.7,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2023,Lula 2023–2026,65,53,23,29312,106789,136101,45702,33.6,45,53,15596972,16289538,95.7,
+Centro-Oeste,regiao,,2024,Lula 2023–2026,65,53,23,30919,103981,134900,45813,34.0,45,53,15596972,16289538,95.7,
+Nordeste,regiao,,2002,FHC 1995–2002,52,43,58,,148226,,,,58,154,34286485,54658515,62.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2003,Lula 2003–2010,52,43,58,,156052,,,,58,154,34286485,54658515,62.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2004,Lula 2003–2010,44,36,53,,157103,,,,61,154,35012630,54658515,64.1,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2005,Lula 2003–2010,46,37,46,,158395,,,,64,154,36536961,54658515,66.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2006,Lula 2003–2010,43,37,61,,160330,,,,71,154,39064620,54658515,71.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2007,Lula 2003–2010,59,49,65,40854,173009,,,,72,154,39389527,54658515,72.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2008,Lula 2003–2010,71,59,60,46859,183678,,,,72,154,39389527,54658515,72.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Nordeste,regiao,,2009,Lula 2003–2010,72,59,62,53094,221034,274128,68979,25.2,76,154,40100556,54658515,73.4,
+Nordeste,regiao,,2010,Lula 2003–2010,94,78,67,62167,237172,299339,89001,29.7,86,154,41533099,54658515,76.0,
+Nordeste,regiao,,2011,Dilma 2011–2016,129,114,75,74441,259599,334040,114200,34.2,108,154,45893243,54658515,84.0,
+Nordeste,regiao,,2012,Dilma 2011–2016,140,125,75,80733,271729,352462,128818,36.5,111,154,47597500,54658515,87.1,
+Nordeste,regiao,,2013,Dilma 2011–2016,145,130,75,88679,281421,370100,137481,37.1,112,154,47896461,54658515,87.6,
+Nordeste,regiao,,2014,Dilma 2011–2016,162,143,97,95018,288627,383645,148949,38.8,121,154,49555672,54658515,90.7,
+Nordeste,regiao,,2015,Dilma 2011–2016,200,174,95,115146,301290,416436,167104,40.1,127,154,50207048,54658515,91.9,
+Nordeste,regiao,,2016,Temer 2016–2018,219,192,93,107140,307140,414280,166157,40.1,132,154,50870294,54658515,93.1,
+Nordeste,regiao,,2017,Temer 2016–2018,227,198,93,115157,310124,425281,174626,41.1,133,154,51061728,54658515,93.4,
+Nordeste,regiao,,2018,Temer 2016–2018,221,199,94,125407,319735,445142,185364,41.6,135,154,51736983,54658515,94.7,
+Nordeste,regiao,,2019,Bolsonaro 2019–2022,220,199,95,123295,322430,445725,188464,42.3,136,154,51970766,54658515,95.1,
+Nordeste,regiao,,2020,Bolsonaro 2019–2022,220,199,95,130178,280663,410841,189135,46.0,136,154,51970766,54658515,95.1,
+Nordeste,regiao,,2021,Bolsonaro 2019–2022,215,194,93,116839,318444,435283,184450,42.4,137,154,52115736,54658515,95.3,
+Nordeste,regiao,,2022,Bolsonaro 2019–2022,220,199,93,121434,331949,453383,186546,41.1,137,154,52115736,54658515,95.3,
+Nordeste,regiao,,2023,Lula 2023–2026,221,200,92,123148,304330,427478,183267,42.9,137,154,52115736,54658515,95.3,
+Nordeste,regiao,,2024,Lula 2023–2026,223,201,93,123916,305783,429699,183553,42.7,137,154,52115736,54658515,95.3,
+Norte,regiao,,2002,FHC 1995–2002,12,11,74,,76779,,,,47,62,15497803,17354884,89.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2003,Lula 2003–2010,11,10,79,,90832,,,,54,62,16606754,17354884,95.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2004,Lula 2003–2010,9,8,91,,89509,,,,54,62,16606754,17354884,95.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2005,Lula 2003–2010,12,10,93,,86482,,,,54,62,16606754,17354884,95.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2006,Lula 2003–2010,12,9,104,,83950,,,,54,62,16606754,17354884,95.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2007,Lula 2003–2010,19,13,105,11457,84777,,,,54,62,16606754,17354884,95.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2008,Lula 2003–2010,21,16,108,13169,84032,,,,56,62,16758168,17354884,96.6,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Norte,regiao,,2009,Lula 2003–2010,24,19,93,16542,86827,103369,32859,31.8,57,62,16980239,17354884,97.8,
+Norte,regiao,,2010,Lula 2003–2010,32,26,84,19508,99897,119405,42419,35.5,57,62,16980239,17354884,97.8,
+Norte,regiao,,2011,Dilma 2011–2016,42,36,85,24109,109010,133119,50707,38.1,58,62,17041208,17354884,98.2,
+Norte,regiao,,2012,Dilma 2011–2016,47,40,82,26101,119210,145311,59922,41.2,58,62,17041208,17354884,98.2,
+Norte,regiao,,2013,Dilma 2011–2016,48,41,79,26363,128228,154591,60553,39.2,58,62,17041208,17354884,98.2,
+Norte,regiao,,2014,Dilma 2011–2016,56,48,71,28516,127562,156078,63999,41.0,59,62,17127054,17354884,98.7,
+Norte,regiao,,2015,Dilma 2011–2016,68,59,62,32768,127620,160388,64428,40.2,60,62,17190208,17354884,99.1,
+Norte,regiao,,2016,Temer 2016–2018,72,61,56,34973,135257,170230,69488,40.8,60,62,17190208,17354884,99.1,
+Norte,regiao,,2017,Temer 2016–2018,72,62,58,36995,131023,168018,71277,42.4,61,62,17295408,17354884,99.7,
+Norte,regiao,,2018,Temer 2016–2018,75,64,59,42611,129233,171844,73477,42.8,61,62,17295408,17354884,99.7,
+Norte,regiao,,2019,Bolsonaro 2019–2022,74,64,57,42486,127411,169897,72760,42.8,61,62,17295408,17354884,99.7,
+Norte,regiao,,2020,Bolsonaro 2019–2022,74,65,58,36329,81437,117766,56585,48.0,61,62,17295408,17354884,99.7,
+Norte,regiao,,2021,Bolsonaro 2019–2022,75,66,57,34326,125554,159880,69253,43.3,61,62,17295408,17354884,99.7,
+Norte,regiao,,2022,Bolsonaro 2019–2022,77,67,57,35899,131032,166931,70960,42.5,61,62,17295408,17354884,99.7,
+Norte,regiao,,2023,Lula 2023–2026,76,67,57,36991,127386,164377,70344,42.8,61,62,17295408,17354884,99.7,
+Norte,regiao,,2024,Lula 2023–2026,76,67,57,35823,115242,151065,66381,43.9,61,62,17295408,17354884,99.7,
+Sudeste,regiao,,2002,FHC 1995–2002,42,34,37,,143248,,,,46,145,56541856,84840113,66.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2003,Lula 2003–2010,45,34,38,,143858,,,,46,145,56541856,84840113,66.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2004,Lula 2003–2010,46,35,41,,146806,,,,46,145,56541856,84840113,66.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2005,Lula 2003–2010,38,33,43,,150781,,,,46,145,56541856,84840113,66.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2006,Lula 2003–2010,40,32,44,,155230,,,,48,145,58829834,84840113,69.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2007,Lula 2003–2010,66,46,49,40238,160125,,,,56,145,61680257,84840113,72.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2008,Lula 2003–2010,70,48,53,43326,167481,,,,59,145,62669978,84840113,73.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sudeste,regiao,,2009,Lula 2003–2010,86,63,54,48987,204184,253171,113435,44.8,64,145,64690889,84840113,76.3,
+Sudeste,regiao,,2010,Lula 2003–2010,95,71,55,55563,223118,278681,131792,47.3,68,145,65413271,84840113,77.1,
+Sudeste,regiao,,2011,Dilma 2011–2016,117,93,55,59261,248405,307666,152791,49.7,80,145,71461154,84840113,84.2,
+Sudeste,regiao,,2012,Dilma 2011–2016,125,100,55,64328,262062,326390,165355,50.7,83,145,72175555,84840113,85.1,
+Sudeste,regiao,,2013,Dilma 2011–2016,139,112,56,70097,277263,347360,176757,50.9,86,145,72828007,84840113,85.8,
+Sudeste,regiao,,2014,Dilma 2011–2016,142,115,59,67041,286567,353608,182222,51.5,90,145,73694587,84840113,86.9,
+Sudeste,regiao,,2015,Dilma 2011–2016,158,131,61,91913,299170,391083,213139,54.5,94,145,74975196,84840113,88.4,
+Sudeste,regiao,,2016,Temer 2016–2018,169,139,61,107342,298443,405785,228879,56.4,95,145,75169771,84840113,88.6,
+Sudeste,regiao,,2017,Temer 2016–2018,174,142,62,106611,308638,415249,231774,55.8,98,145,75843318,84840113,89.4,
+Sudeste,regiao,,2018,Temer 2016–2018,181,148,61,102113,311362,413475,226651,54.8,98,145,75843318,84840113,89.4,
+Sudeste,regiao,,2019,Bolsonaro 2019–2022,182,149,60,93232,313987,407219,219207,53.8,98,145,75843318,84840113,89.4,
+Sudeste,regiao,,2020,Bolsonaro 2019–2022,184,150,62,97423,320077,417500,225104,53.9,98,145,75843318,84840113,89.4,
+Sudeste,regiao,,2021,Bolsonaro 2019–2022,185,150,62,90789,326358,417147,223439,53.6,98,145,75843318,84840113,89.4,
+Sudeste,regiao,,2022,Bolsonaro 2019–2022,184,150,63,93355,318523,411878,218238,53.0,99,145,75961009,84840113,89.5,
+Sudeste,regiao,,2023,Lula 2023–2026,186,152,63,90688,318941,409629,216788,52.9,100,145,76901539,84840113,90.6,
+Sudeste,regiao,,2024,Lula 2023–2026,186,152,63,92548,319890,412438,215888,52.3,100,145,76901539,84840113,90.6,
+Sul,regiao,,2002,FHC 1995–2002,24,22,9,,76529,,,,26,96,16175588,29937706,54.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2003,Lula 2003–2010,21,19,11,,81214,,,,28,96,16738073,29937706,55.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2004,Lula 2003–2010,21,20,10,,82224,,,,29,96,17017892,29937706,56.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2005,Lula 2003–2010,22,20,16,,94729,,,,29,96,17017892,29937706,56.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2006,Lula 2003–2010,20,19,23,,97369,,,,32,96,17280560,29937706,57.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2007,Lula 2003–2010,34,30,32,15283,101412,,,,38,96,19488294,29937706,65.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2008,Lula 2003–2010,42,38,33,22018,104334,,,,42,96,20219845,29937706,67.5,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sul,regiao,,2009,Lula 2003–2010,51,45,38,32032,117131,149163,62076,41.6,46,96,21302750,29937706,71.2,
+Sul,regiao,,2010,Lula 2003–2010,61,56,46,31883,128367,160250,75997,47.4,56,96,22976704,29937706,76.7,
+Sul,regiao,,2011,Dilma 2011–2016,74,68,49,33461,142663,176124,93950,53.3,61,96,24191604,29937706,80.8,
+Sul,regiao,,2012,Dilma 2011–2016,87,79,49,37104,148368,185472,97936,52.8,65,96,25264898,29937706,84.4,
+Sul,regiao,,2013,Dilma 2011–2016,89,81,50,38215,157206,195421,103632,53.0,65,96,25264898,29937706,84.4,
+Sul,regiao,,2014,Dilma 2011–2016,90,82,55,40378,163514,203892,111537,54.7,68,96,26320239,29937706,87.9,
+Sul,regiao,,2015,Dilma 2011–2016,107,99,55,53052,172599,225651,125863,55.8,73,96,27417831,29937706,91.6,
+Sul,regiao,,2016,Temer 2016–2018,115,107,55,62760,179365,242125,136376,56.3,75,96,28418005,29937706,94.9,
+Sul,regiao,,2017,Temer 2016–2018,114,106,55,59688,181582,241270,139804,57.9,76,96,28463511,29937706,95.1,
+Sul,regiao,,2018,Temer 2016–2018,112,104,53,62821,181950,244771,141082,57.6,76,96,28463511,29937706,95.1,
+Sul,regiao,,2019,Bolsonaro 2019–2022,111,103,53,66768,181669,248437,141922,57.1,76,96,28463511,29937706,95.1,
+Sul,regiao,,2020,Bolsonaro 2019–2022,112,103,53,64885,189996,254881,147351,57.8,76,96,28463511,29937706,95.1,
+Sul,regiao,,2021,Bolsonaro 2019–2022,111,103,53,60252,194211,254463,144561,56.8,76,96,28463511,29937706,95.1,
+Sul,regiao,,2022,Bolsonaro 2019–2022,111,104,53,55008,169533,224541,127835,56.9,76,96,28463511,29937706,95.1,
+Sul,regiao,,2023,Lula 2023–2026,111,104,53,50898,165771,216669,123924,57.2,76,96,28463511,29937706,95.1,
+Sul,regiao,,2024,Lula 2023–2026,111,103,53,52351,166018,218369,122818,56.2,76,96,28463511,29937706,95.1,
+Acre,uf,AC,2002,FHC 1995–2002,0,0,9,,8571,,,,5,5,830018,830018,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2003,Lula 2003–2010,0,0,9,,8808,,,,5,5,830018,830018,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2004,Lula 2003–2010,0,0,9,,8926,,,,5,5,830018,830018,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2005,Lula 2003–2010,0,0,8,,6981,,,,5,5,830018,830018,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2006,Lula 2003–2010,0,0,22,,4764,,,,5,5,830018,830018,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2007,Lula 2003–2010,0,0,22,0,9159,,,,5,5,830018,830018,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2008,Lula 2003–2010,0,0,22,0,9185,,,,5,5,830018,830018,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Acre,uf,AC,2009,Lula 2003–2010,0,0,22,0,9827,9827,3308,33.7,5,5,830018,830018,100.0,
+Acre,uf,AC,2010,Lula 2003–2010,0,0,22,0,12313,12313,4322,35.1,5,5,830018,830018,100.0,
+Acre,uf,AC,2011,Dilma 2011–2016,0,0,22,0,12667,12667,4011,31.7,5,5,830018,830018,100.0,
+Acre,uf,AC,2012,Dilma 2011–2016,4,4,22,1352,10896,12248,3197,26.1,5,5,830018,830018,100.0,
+Acre,uf,AC,2013,Dilma 2011–2016,4,4,22,1095,8304,9399,2258,24.0,5,5,830018,830018,100.0,
+Acre,uf,AC,2014,Dilma 2011–2016,5,4,18,1548,9619,11167,2693,24.1,5,5,830018,830018,100.0,
+Acre,uf,AC,2015,Dilma 2011–2016,6,5,12,2386,9032,11418,3119,27.3,5,5,830018,830018,100.0,
+Acre,uf,AC,2016,Temer 2016–2018,6,5,7,2482,9294,11776,3268,27.8,5,5,830018,830018,100.0,
+Acre,uf,AC,2017,Temer 2016–2018,6,5,4,2600,9379,11979,3346,27.9,5,5,830018,830018,100.0,
+Acre,uf,AC,2018,Temer 2016–2018,6,5,5,2260,9708,11968,3243,27.1,5,5,830018,830018,100.0,
+Acre,uf,AC,2019,Bolsonaro 2019–2022,6,5,3,2360,8832,11192,2912,26.0,5,5,830018,830018,100.0,
+Acre,uf,AC,2020,Bolsonaro 2019–2022,6,5,3,2463,7095,9558,2715,28.4,5,5,830018,830018,100.0,
+Acre,uf,AC,2021,Bolsonaro 2019–2022,6,5,3,2466,7603,10069,3014,29.9,5,5,830018,830018,100.0,
+Acre,uf,AC,2022,Bolsonaro 2019–2022,6,5,3,2563,8398,10961,3110,28.4,5,5,830018,830018,100.0,
+Acre,uf,AC,2023,Lula 2023–2026,6,5,3,2730,8414,11144,2987,26.8,5,5,830018,830018,100.0,
+Acre,uf,AC,2024,Lula 2023–2026,6,5,3,2604,8209,10813,2711,25.1,5,5,830018,830018,100.0,
+Alagoas,uf,AL,2002,FHC 1995–2002,4,4,2,,10970,,,,2,11,1431081,3127683,45.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2003,Lula 2003–2010,4,4,2,,11572,,,,2,11,1431081,3127683,45.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2004,Lula 2003–2010,4,4,2,,11292,,,,2,11,1431081,3127683,45.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2005,Lula 2003–2010,3,3,2,,11001,,,,2,11,1431081,3127683,45.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2006,Lula 2003–2010,4,4,3,,11208,,,,3,11,1977271,3127683,63.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2007,Lula 2003–2010,4,4,3,1961,12000,,,,3,11,1977271,3127683,63.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2008,Lula 2003–2010,4,4,3,2668,12843,,,,3,11,1977271,3127683,63.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Alagoas,uf,AL,2009,Lula 2003–2010,5,4,6,3426,16837,20263,2989,14.8,5,11,2258671,3127683,72.2,
+Alagoas,uf,AL,2010,Lula 2003–2010,5,4,7,3831,20237,24068,4331,18.0,6,11,2407539,3127683,77.0,
+Alagoas,uf,AL,2011,Dilma 2011–2016,12,11,8,5914,23738,29652,7402,25.0,10,11,3013585,3127683,96.4,
+Alagoas,uf,AL,2012,Dilma 2011–2016,12,11,8,6282,25791,32073,8942,27.9,10,11,3013585,3127683,96.4,
+Alagoas,uf,AL,2013,Dilma 2011–2016,12,11,8,7093,27222,34315,10083,29.4,10,11,3013585,3127683,96.4,
+Alagoas,uf,AL,2014,Dilma 2011–2016,12,11,8,7664,25252,32916,10584,32.2,10,11,3013585,3127683,96.4,
+Alagoas,uf,AL,2015,Dilma 2011–2016,16,15,8,8503,23037,31540,11183,35.5,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2016,Temer 2016–2018,16,15,8,9310,20557,29867,11348,38.0,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2017,Temer 2016–2018,17,15,8,10488,21643,32131,12307,38.3,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2018,Temer 2016–2018,17,15,8,11170,26155,37325,14023,37.6,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2019,Bolsonaro 2019–2022,17,15,8,10757,24172,34929,12826,36.7,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2020,Bolsonaro 2019–2022,17,15,8,11299,24452,35751,12965,36.3,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2021,Bolsonaro 2019–2022,17,15,8,11176,25331,36507,13357,36.6,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2022,Bolsonaro 2019–2022,17,15,8,11015,24201,35216,13112,37.2,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2023,Lula 2023–2026,17,15,8,10095,24655,34750,12865,37.0,11,11,3127683,3127683,100.0,
+Alagoas,uf,AL,2024,Lula 2023–2026,17,15,8,9768,23216,32984,12131,36.8,11,11,3127683,3127683,100.0,
+Amazonas,uf,AM,2002,FHC 1995–2002,3,2,23,,18747,,,,11,11,3941613,3941613,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2003,Lula 2003–2010,3,2,23,,19591,,,,11,11,3941613,3941613,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2004,Lula 2003–2010,3,2,19,,17047,,,,11,11,3941613,3941613,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2005,Lula 2003–2010,4,2,20,,16444,,,,11,11,3941613,3941613,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2006,Lula 2003–2010,4,2,15,,17114,,,,11,11,3941613,3941613,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2007,Lula 2003–2010,5,3,15,3178,15286,,,,11,11,3941613,3941613,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2008,Lula 2003–2010,5,3,15,4107,16923,,,,11,11,3941613,3941613,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amazonas,uf,AM,2009,Lula 2003–2010,5,3,6,4935,21359,26294,6288,23.9,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2010,Lula 2003–2010,10,8,6,6416,21282,27698,8569,30.9,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2011,Dilma 2011–2016,10,8,6,7362,23958,31320,10559,33.7,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2012,Dilma 2011–2016,10,8,6,8024,26038,34062,12363,36.3,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2013,Dilma 2011–2016,10,8,6,7770,32925,40695,12430,30.5,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2014,Dilma 2011–2016,14,12,6,9618,29357,38975,12989,33.3,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2015,Dilma 2011–2016,15,13,6,7985,32669,40654,13517,33.2,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2016,Temer 2016–2018,15,13,6,9403,29584,38987,13347,34.2,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2017,Temer 2016–2018,15,13,6,9346,27757,37103,13708,36.9,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2018,Temer 2016–2018,15,13,6,10007,27274,37281,13902,37.3,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2019,Bolsonaro 2019–2022,16,13,6,9828,27530,37358,13529,36.2,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2020,Bolsonaro 2019–2022,16,14,6,9710,1330,11040,6184,56.0,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2021,Bolsonaro 2019–2022,17,15,6,9054,29837,38891,13169,33.9,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2022,Bolsonaro 2019–2022,17,15,6,8982,29465,38447,12861,33.5,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2023,Lula 2023–2026,17,15,6,9137,29895,39032,13251,33.9,11,11,3941613,3941613,100.0,
+Amazonas,uf,AM,2024,Lula 2023–2026,17,15,6,9084,19828,28912,10215,35.3,11,11,3941613,3941613,100.0,
+Amapá,uf,AP,2002,FHC 1995–2002,0,0,5,,5875,,,,4,4,733759,733759,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2003,Lula 2003–2010,0,0,3,,7548,,,,4,4,733759,733759,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2004,Lula 2003–2010,0,0,3,,7588,,,,4,4,733759,733759,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2005,Lula 2003–2010,0,0,3,,6856,,,,4,4,733759,733759,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2006,Lula 2003–2010,0,0,4,,7220,,,,4,4,733759,733759,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2007,Lula 2003–2010,0,0,4,0,7610,,,,4,4,733759,733759,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2008,Lula 2003–2010,0,0,4,0,7946,,,,4,4,733759,733759,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Amapá,uf,AP,2009,Lula 2003–2010,0,0,4,0,4488,4488,339,7.6,4,4,733759,733759,100.0,
+Amapá,uf,AP,2010,Lula 2003–2010,0,0,4,0,6013,6013,371,6.2,4,4,733759,733759,100.0,
+Amapá,uf,AP,2011,Dilma 2011–2016,2,2,4,690,6197,6887,643,9.3,4,4,733759,733759,100.0,
+Amapá,uf,AP,2012,Dilma 2011–2016,2,2,4,657,6036,6693,291,4.3,4,4,733759,733759,100.0,
+Amapá,uf,AP,2013,Dilma 2011–2016,2,2,4,1267,5846,7113,820,11.5,4,4,733759,733759,100.0,
+Amapá,uf,AP,2014,Dilma 2011–2016,2,2,5,1661,7028,8689,1373,15.8,4,4,733759,733759,100.0,
+Amapá,uf,AP,2015,Dilma 2011–2016,3,3,5,2303,8596,10899,1679,15.4,4,4,733759,733759,100.0,
+Amapá,uf,AP,2016,Temer 2016–2018,4,4,4,3213,10125,13338,2089,15.7,4,4,733759,733759,100.0,
+Amapá,uf,AP,2017,Temer 2016–2018,4,4,4,2897,9293,12190,2398,19.7,4,4,733759,733759,100.0,
+Amapá,uf,AP,2018,Temer 2016–2018,6,6,4,3278,10342,13620,2890,21.2,4,4,733759,733759,100.0,
+Amapá,uf,AP,2019,Bolsonaro 2019–2022,6,6,4,2709,8977,11686,2522,21.6,4,4,733759,733759,100.0,
+Amapá,uf,AP,2020,Bolsonaro 2019–2022,6,6,4,2741,9955,12696,2555,20.1,4,4,733759,733759,100.0,
+Amapá,uf,AP,2021,Bolsonaro 2019–2022,5,5,4,1966,10502,12468,1972,15.8,4,4,733759,733759,100.0,
+Amapá,uf,AP,2022,Bolsonaro 2019–2022,6,6,4,2437,10741,13178,2119,16.1,4,4,733759,733759,100.0,
+Amapá,uf,AP,2023,Lula 2023–2026,6,6,4,2205,8823,11028,1939,17.6,4,4,733759,733759,100.0,
+Amapá,uf,AP,2024,Lula 2023–2026,6,6,4,2052,9622,11674,2121,18.2,4,4,733759,733759,100.0,
+Bahia,uf,BA,2002,FHC 1995–2002,13,12,2,,17900,,,,12,34,8085009,14141626,57.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2003,Lula 2003–2010,13,12,2,,18386,,,,12,34,8085009,14141626,57.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2004,Lula 2003–2010,10,9,3,,18740,,,,13,34,8624004,14141626,61.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2005,Lula 2003–2010,8,7,4,,20021,,,,14,34,9021536,14141626,63.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2006,Lula 2003–2010,8,8,9,,20870,,,,15,34,9305902,14141626,65.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2007,Lula 2003–2010,14,13,9,6803,22059,,,,15,34,9305902,14141626,65.8,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2008,Lula 2003–2010,17,15,9,8375,22414,,,,15,34,9305902,14141626,65.8,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Bahia,uf,BA,2009,Lula 2003–2010,17,15,9,8816,29478,38294,10095,26.4,15,34,9305902,14141626,65.8,
+Bahia,uf,BA,2010,Lula 2003–2010,19,17,9,8727,32511,41238,13208,32.0,16,34,9523378,14141626,67.3,
+Bahia,uf,BA,2011,Dilma 2011–2016,19,18,9,11256,34625,45881,16335,35.6,17,34,9712519,14141626,68.7,
+Bahia,uf,BA,2012,Dilma 2011–2016,26,25,9,14413,36309,50722,20997,41.4,20,34,11416776,14141626,80.7,
+Bahia,uf,BA,2013,Dilma 2011–2016,26,25,10,15181,39756,54937,23140,42.1,20,34,11416776,14141626,80.7,
+Bahia,uf,BA,2014,Dilma 2011–2016,27,26,20,16495,41192,57687,25699,44.5,23,34,11996217,14141626,84.8,
+Bahia,uf,BA,2015,Dilma 2011–2016,28,27,20,17970,48068,66038,29137,44.1,23,34,11996217,14141626,84.8,
+Bahia,uf,BA,2016,Temer 2016–2018,32,31,20,15738,52276,68014,29233,43.0,25,34,12364523,14141626,87.4,
+Bahia,uf,BA,2017,Temer 2016–2018,31,30,20,18122,53004,71126,31499,44.3,25,34,12364523,14141626,87.4,
+Bahia,uf,BA,2018,Temer 2016–2018,35,34,21,22678,54211,76889,35664,46.4,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2019,Bolsonaro 2019–2022,36,35,21,20740,54977,75717,33955,44.8,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2020,Bolsonaro 2019–2022,36,35,21,22390,21404,43794,35005,79.9,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2021,Bolsonaro 2019–2022,31,30,21,16620,49981,66601,31873,47.9,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2022,Bolsonaro 2019–2022,35,34,21,18887,59109,77996,32917,42.2,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2023,Lula 2023–2026,36,35,21,21621,46959,68580,35649,52.0,27,34,13039778,14141626,92.2,
+Bahia,uf,BA,2024,Lula 2023–2026,36,35,21,23868,44494,68362,35447,51.9,27,34,13039778,14141626,92.2,
+Ceará,uf,CE,2002,FHC 1995–2002,5,5,1,,18222,,,,3,18,5070877,8794957,57.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2003,Lula 2003–2010,5,5,1,,19668,,,,3,18,5070877,8794957,57.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2004,Lula 2003–2010,3,3,1,,21024,,,,3,18,5070877,8794957,57.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2005,Lula 2003–2010,4,4,3,,20070,,,,4,18,5659772,8794957,64.4,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2006,Lula 2003–2010,2,2,5,,20841,,,,4,18,5659772,8794957,64.4,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2007,Lula 2003–2010,5,5,6,4399,22286,,,,5,18,5984679,8794957,68.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2008,Lula 2003–2010,6,6,6,3329,24158,,,,5,18,5984679,8794957,68.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Ceará,uf,CE,2009,Lula 2003–2010,7,7,4,4178,21136,25314,3732,14.7,6,18,6362529,8794957,72.3,
+Ceará,uf,CE,2010,Lula 2003–2010,7,7,5,5154,22690,27844,5292,19.0,6,18,6362529,8794957,72.3,
+Ceará,uf,CE,2011,Dilma 2011–2016,16,16,6,6834,24109,30943,7821,25.3,13,18,7915499,8794957,90.0,
+Ceará,uf,CE,2012,Dilma 2011–2016,17,17,6,5960,24824,30784,8290,26.9,13,18,7915499,8794957,90.0,
+Ceará,uf,CE,2013,Dilma 2011–2016,22,22,6,8475,26261,34736,10811,31.1,14,18,8214460,8794957,93.4,
+Ceará,uf,CE,2014,Dilma 2011–2016,23,23,10,8266,27389,35655,11817,33.1,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2015,Dilma 2011–2016,23,23,11,9790,28846,38636,14111,36.5,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2016,Temer 2016–2018,26,26,11,9227,31686,40913,15831,38.7,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2017,Temer 2016–2018,28,28,11,9670,32996,42666,17165,40.2,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2018,Temer 2016–2018,30,30,11,10428,34519,44947,18223,40.5,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2019,Bolsonaro 2019–2022,32,32,11,10935,35734,46669,19524,41.8,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2020,Bolsonaro 2019–2022,32,32,11,12131,33556,45687,19840,43.4,17,18,8649987,8794957,98.4,
+Ceará,uf,CE,2021,Bolsonaro 2019–2022,32,32,12,11186,34724,45910,19771,43.1,18,18,8794957,8794957,100.0,
+Ceará,uf,CE,2022,Bolsonaro 2019–2022,32,32,12,10898,35542,46440,19573,42.1,18,18,8794957,8794957,100.0,
+Ceará,uf,CE,2023,Lula 2023–2026,32,32,11,11420,35486,46906,20574,43.9,18,18,8794957,8794957,100.0,
+Ceará,uf,CE,2024,Lula 2023–2026,33,33,12,12912,35057,47969,21806,45.5,18,18,8794957,8794957,100.0,
+Distrito Federal,uf,DF,2002,FHC 1995–2002,0,0,1,,20501,,,,1,1,2817381,2817381,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2003,Lula 2003–2010,0,0,1,,18524,,,,1,1,2817381,2817381,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2004,Lula 2003–2010,0,0,1,,18747,,,,1,1,2817381,2817381,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2005,Lula 2003–2010,0,0,1,,18679,,,,1,1,2817381,2817381,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2006,Lula 2003–2010,0,0,1,,18957,,,,1,1,2817381,2817381,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2007,Lula 2003–2010,0,0,1,0,18494,,,,1,1,2817381,2817381,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2008,Lula 2003–2010,1,1,1,412,18230,,,,1,1,2817381,2817381,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Distrito Federal,uf,DF,2009,Lula 2003–2010,1,1,1,487,21880,22367,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2010,Lula 2003–2010,1,1,1,435,24065,24500,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2011,Dilma 2011–2016,5,1,1,994,26945,27939,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2012,Dilma 2011–2016,8,1,1,3080,27981,31061,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2013,Dilma 2011–2016,8,1,1,2841,29916,32757,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2014,Dilma 2011–2016,8,1,1,3164,31348,34512,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2015,Dilma 2011–2016,9,1,1,6082,33971,40053,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2016,Temer 2016–2018,10,1,1,6731,34436,41167,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2017,Temer 2016–2018,10,1,1,7338,35932,43270,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2018,Temer 2016–2018,10,1,1,7390,36105,43495,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2019,Bolsonaro 2019–2022,10,1,1,6378,36375,42753,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2020,Bolsonaro 2019–2022,10,1,1,6138,37231,43369,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2021,Bolsonaro 2019–2022,10,1,1,6065,39570,45635,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2022,Bolsonaro 2019–2022,10,1,1,5391,40094,45485,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2023,Lula 2023–2026,10,1,1,4460,39939,44399,0,0.0,1,1,2817381,2817381,100.0,
+Distrito Federal,uf,DF,2024,Lula 2023–2026,10,1,1,4810,38596,43406,0,0.0,1,1,2817381,2817381,100.0,
+Espírito Santo,uf,ES,2002,FHC 1995–2002,6,5,5,,12262,,,,6,8,3079117,3833712,80.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2003,Lula 2003–2010,6,5,4,,11963,,,,6,8,3079117,3833712,80.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2004,Lula 2003–2010,6,5,4,,12282,,,,6,8,3079117,3833712,80.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2005,Lula 2003–2010,4,4,4,,12677,,,,6,8,3079117,3833712,80.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2006,Lula 2003–2010,6,5,4,,13284,,,,6,8,3079117,3833712,80.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2007,Lula 2003–2010,9,8,4,5967,13723,,,,7,8,3500583,3833712,91.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2008,Lula 2003–2010,9,8,3,6231,14240,,,,7,8,3500583,3833712,91.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Espírito Santo,uf,ES,2009,Lula 2003–2010,12,11,3,8022,18153,26175,6657,25.4,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2010,Lula 2003–2010,14,13,3,9359,20181,29540,8672,29.4,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2011,Dilma 2011–2016,17,16,3,10321,21816,32137,10073,31.3,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2012,Dilma 2011–2016,17,16,3,10762,21020,31782,10459,32.9,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2013,Dilma 2011–2016,17,16,3,10450,21854,32304,10407,32.2,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2014,Dilma 2011–2016,18,17,3,10178,22345,32523,10282,31.6,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2015,Dilma 2011–2016,20,19,3,10862,20620,31482,10410,33.1,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2016,Temer 2016–2018,21,20,3,12786,22127,34913,11928,34.2,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2017,Temer 2016–2018,22,20,3,13373,22572,35945,12087,33.6,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2018,Temer 2016–2018,21,20,3,13319,23438,36757,12830,34.9,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2019,Bolsonaro 2019–2022,22,20,3,13555,22961,36516,12787,35.0,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2020,Bolsonaro 2019–2022,22,20,3,13993,24667,38660,13688,35.4,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2021,Bolsonaro 2019–2022,22,20,3,13432,23693,37125,13363,36.0,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2022,Bolsonaro 2019–2022,22,20,3,13045,21907,34952,12804,36.6,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2023,Lula 2023–2026,22,20,3,12637,20621,33258,12079,36.3,8,8,3833712,3833712,100.0,
+Espírito Santo,uf,ES,2024,Lula 2023–2026,22,20,3,12899,21333,34232,12307,36.0,8,8,3833712,3833712,100.0,
+Goiás,uf,GO,2002,FHC 1995–2002,6,6,5,,13012,,,,8,22,3916682,7056495,55.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2003,Lula 2003–2010,6,6,5,,13180,,,,8,22,3916682,7056495,55.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2004,Lula 2003–2010,5,5,5,,13237,,,,8,22,3916682,7056495,55.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2005,Lula 2003–2010,4,4,5,,12912,,,,8,22,3916682,7056495,55.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2006,Lula 2003–2010,4,4,5,,13180,,,,8,22,3916682,7056495,55.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2007,Lula 2003–2010,7,7,5,4226,14012,,,,9,22,4074053,7056495,57.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2008,Lula 2003–2010,7,7,5,4626,14806,,,,9,22,4074053,7056495,57.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Goiás,uf,GO,2009,Lula 2003–2010,9,9,4,4432,16234,20666,7936,38.4,11,22,4396991,7056495,62.3,
+Goiás,uf,GO,2010,Lula 2003–2010,9,9,4,4964,17900,22864,9059,39.6,11,22,4396991,7056495,62.3,
+Goiás,uf,GO,2011,Dilma 2011–2016,13,13,4,6613,20399,27012,11126,41.2,15,22,6380597,7056495,90.4,
+Goiás,uf,GO,2012,Dilma 2011–2016,15,15,4,7256,20289,27545,11586,42.1,15,22,6380597,7056495,90.4,
+Goiás,uf,GO,2013,Dilma 2011–2016,15,15,4,7672,21482,29154,12417,42.6,15,22,6380597,7056495,90.4,
+Goiás,uf,GO,2014,Dilma 2011–2016,17,16,5,7502,22299,29801,12090,40.6,15,22,6380597,7056495,90.4,
+Goiás,uf,GO,2015,Dilma 2011–2016,26,25,5,15187,22250,37437,18297,48.9,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2016,Temer 2016–2018,26,25,5,13637,23315,36952,17189,46.5,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2017,Temer 2016–2018,26,25,5,10170,24249,34419,13961,40.6,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2018,Temer 2016–2018,26,25,5,11316,24626,35942,15397,42.8,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2019,Bolsonaro 2019–2022,26,25,5,10792,25485,36277,15304,42.2,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2020,Bolsonaro 2019–2022,26,25,5,10861,24177,35038,14916,42.6,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2021,Bolsonaro 2019–2022,26,25,5,9909,23788,33697,13742,40.8,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2022,Bolsonaro 2019–2022,26,25,5,8752,23622,32374,12728,39.3,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2023,Lula 2023–2026,26,25,5,8147,23793,31940,12154,38.1,16,22,6504378,7056495,92.2,
+Goiás,uf,GO,2024,Lula 2023–2026,26,25,5,8528,23358,31886,12346,38.7,16,22,6504378,7056495,92.2,
+Maranhão,uf,MA,2002,FHC 1995–2002,5,3,9,,10743,,,,9,22,4264075,6776699,62.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2003,Lula 2003–2010,5,3,9,,11642,,,,9,22,4264075,6776699,62.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2004,Lula 2003–2010,5,3,7,,11468,,,,9,22,4264075,6776699,62.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2005,Lula 2003–2010,5,3,5,,11220,,,,9,22,4264075,6776699,62.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2006,Lula 2003–2010,4,3,5,,10889,,,,9,22,4264075,6776699,62.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2007,Lula 2003–2010,6,4,6,3052,11501,,,,9,22,4264075,6776699,62.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2008,Lula 2003–2010,12,9,5,4895,12145,,,,9,22,4264075,6776699,62.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Maranhão,uf,MA,2009,Lula 2003–2010,11,8,5,5985,16228,22213,5363,24.1,9,22,4264075,6776699,62.9,
+Maranhão,uf,MA,2010,Lula 2003–2010,11,8,8,6768,17034,23802,7130,30.0,11,22,4703272,6776699,69.4,
+Maranhão,uf,MA,2011,Dilma 2011–2016,19,16,12,8177,18426,26603,10252,38.5,17,22,5952277,6776699,87.8,
+Maranhão,uf,MA,2012,Dilma 2011–2016,19,16,12,9568,21050,30618,12513,40.9,17,22,5952277,6776699,87.8,
+Maranhão,uf,MA,2013,Dilma 2011–2016,19,16,13,10269,23639,33908,13941,41.1,17,22,5952277,6776699,87.8,
+Maranhão,uf,MA,2014,Dilma 2011–2016,20,17,18,11689,26467,38156,16440,43.1,18,22,6075370,6776699,89.7,
+Maranhão,uf,MA,2015,Dilma 2011–2016,20,17,14,13646,29609,43255,17103,39.5,18,22,6075370,6776699,89.7,
+Maranhão,uf,MA,2016,Temer 2016–2018,25,22,14,12841,30127,42968,17380,40.4,18,22,6075370,6776699,89.7,
+Maranhão,uf,MA,2017,Temer 2016–2018,26,23,14,14307,32975,47282,20134,42.6,19,22,6266804,6776699,92.5,
+Maranhão,uf,MA,2018,Temer 2016–2018,29,26,14,14595,35764,50359,22506,44.7,19,22,6266804,6776699,92.5,
+Maranhão,uf,MA,2019,Bolsonaro 2019–2022,30,27,14,18213,35332,53545,23882,44.6,20,22,6500587,6776699,95.9,
+Maranhão,uf,MA,2020,Bolsonaro 2019–2022,30,27,12,17236,36721,53957,23777,44.1,20,22,6500587,6776699,95.9,
+Maranhão,uf,MA,2021,Bolsonaro 2019–2022,30,27,9,15286,37655,52941,23571,44.5,20,22,6500587,6776699,95.9,
+Maranhão,uf,MA,2022,Bolsonaro 2019–2022,30,27,9,17294,38597,55891,23184,41.5,20,22,6500587,6776699,95.9,
+Maranhão,uf,MA,2023,Lula 2023–2026,30,27,9,17992,36970,54962,22973,41.8,20,22,6500587,6776699,95.9,
+Maranhão,uf,MA,2024,Lula 2023–2026,30,27,9,14640,32038,46678,20917,44.8,20,22,6500587,6776699,95.9,
+Minas Gerais,uf,MG,2002,FHC 1995–2002,22,19,16,,64162,,,,25,70,12854051,20539989,62.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2003,Lula 2003–2010,22,19,16,,66957,,,,25,70,12854051,20539989,62.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2004,Lula 2003–2010,22,19,16,,68477,,,,25,70,12854051,20539989,62.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2005,Lula 2003–2010,22,19,19,,70243,,,,25,70,12854051,20539989,62.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2006,Lula 2003–2010,21,18,17,,70508,,,,26,70,13306464,20539989,64.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2007,Lula 2003–2010,25,22,19,18988,73821,,,,30,70,14759296,20539989,71.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2008,Lula 2003–2010,25,22,23,20561,76809,,,,32,70,15255299,20539989,74.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Minas Gerais,uf,MG,2009,Lula 2003–2010,28,25,24,21674,92240,113914,83273,73.1,34,70,15845135,20539989,77.1,
+Minas Gerais,uf,MG,2010,Lula 2003–2010,34,31,24,24498,104437,128935,96264,74.7,38,70,16567517,20539989,80.7,
+Minas Gerais,uf,MG,2011,Dilma 2011–2016,41,38,26,28276,117895,146171,110715,75.7,41,70,16938424,20539989,82.5,
+Minas Gerais,uf,MG,2012,Dilma 2011–2016,41,38,26,28900,125721,154621,118401,76.6,41,70,16938424,20539989,82.5,
+Minas Gerais,uf,MG,2013,Dilma 2011–2016,51,46,27,28384,132905,161289,124400,77.1,43,70,17339833,20539989,84.4,
+Minas Gerais,uf,MG,2014,Dilma 2011–2016,53,48,29,28001,137534,165535,128590,77.7,46,70,17861762,20539989,87.0,
+Minas Gerais,uf,MG,2015,Dilma 2011–2016,61,55,30,49422,142040,191462,152827,79.8,49,70,18163428,20539989,88.4,
+Minas Gerais,uf,MG,2016,Temer 2016–2018,67,59,30,61025,143831,204856,166811,81.4,49,70,18163428,20539989,88.4,
+Minas Gerais,uf,MG,2017,Temer 2016–2018,66,59,30,56581,144964,201545,164348,81.5,50,70,18516943,20539989,90.2,
+Minas Gerais,uf,MG,2018,Temer 2016–2018,70,63,30,48936,146404,195340,156395,80.1,50,70,18516943,20539989,90.2,
+Minas Gerais,uf,MG,2019,Bolsonaro 2019–2022,71,64,30,39092,147472,186564,147961,79.3,50,70,18516943,20539989,90.2,
+Minas Gerais,uf,MG,2020,Bolsonaro 2019–2022,72,65,31,42220,146559,188779,151583,80.3,50,70,18516943,20539989,90.2,
+Minas Gerais,uf,MG,2021,Bolsonaro 2019–2022,73,65,31,40235,150629,190864,152599,80.0,50,70,18516943,20539989,90.2,
+Minas Gerais,uf,MG,2022,Bolsonaro 2019–2022,72,64,32,40687,147029,187716,147977,78.8,51,70,18634634,20539989,90.7,
+Minas Gerais,uf,MG,2023,Lula 2023–2026,73,65,32,42504,147646,190150,149547,78.6,51,70,18634634,20539989,90.7,
+Minas Gerais,uf,MG,2024,Lula 2023–2026,73,65,32,43028,146022,189050,148482,78.5,51,70,18634634,20539989,90.7,
+Mato Grosso do Sul,uf,MS,2002,FHC 1995–2002,0,0,7,,13453,,,,7,12,2210061,2757013,80.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2003,Lula 2003–2010,0,0,7,,14660,,,,7,12,2210061,2757013,80.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2004,Lula 2003–2010,0,0,7,,15379,,,,7,12,2210061,2757013,80.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2005,Lula 2003–2010,0,0,7,,15582,,,,7,12,2210061,2757013,80.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2006,Lula 2003–2010,0,0,9,,15414,,,,8,12,2323885,2757013,84.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2007,Lula 2003–2010,0,0,9,0,15355,,,,8,12,2323885,2757013,84.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2008,Lula 2003–2010,0,0,9,0,15471,,,,8,12,2323885,2757013,84.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso do Sul,uf,MS,2009,Lula 2003–2010,0,0,12,0,16450,16450,10591,64.4,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2010,Lula 2003–2010,1,1,12,123,17881,18004,11553,64.2,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2011,Dilma 2011–2016,7,7,12,1070,18924,19994,12980,64.9,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2012,Dilma 2011–2016,7,7,12,1368,19730,21098,13600,64.5,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2013,Dilma 2011–2016,7,7,12,1790,20316,22106,13926,63.0,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2014,Dilma 2011–2016,7,7,12,1973,21579,23552,14894,63.2,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2015,Dilma 2011–2016,8,8,12,4976,21880,26856,17327,64.5,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2016,Temer 2016–2018,10,10,12,3460,22656,26116,16575,63.5,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2017,Temer 2016–2018,10,10,12,3687,24559,28246,17684,62.6,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2018,Temer 2016–2018,10,10,12,4046,25620,29666,18627,62.8,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2019,Bolsonaro 2019–2022,10,10,11,3855,25854,29709,19413,65.3,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2020,Bolsonaro 2019–2022,10,10,11,5606,21618,27224,15272,56.1,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2021,Bolsonaro 2019–2022,10,10,11,5730,26806,32536,20550,63.2,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2022,Bolsonaro 2019–2022,10,10,11,6137,25232,31369,19660,62.7,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2023,Lula 2023–2026,10,10,11,6570,25797,32367,20063,62.0,11,12,2668676,2757013,96.8,
+Mato Grosso do Sul,uf,MS,2024,Lula 2023–2026,10,10,11,6900,24945,31845,19696,61.8,11,12,2668676,2757013,96.8,
+Mato Grosso,uf,MT,2002,FHC 1995–2002,3,2,19,,13624,,,,15,18,3261914,3658649,89.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2003,Lula 2003–2010,3,2,19,,14980,,,,15,18,3261914,3658649,89.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2004,Lula 2003–2010,3,2,21,,15838,,,,16,18,3516188,3658649,96.1,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2005,Lula 2003–2010,2,2,15,,13731,,,,16,18,3516188,3658649,96.1,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2006,Lula 2003–2010,2,2,13,,14009,,,,16,18,3516188,3658649,96.1,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2007,Lula 2003–2010,3,2,9,2523,12827,,,,16,18,3516188,3658649,96.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2008,Lula 2003–2010,3,2,9,2374,14134,,,,16,18,3516188,3658649,96.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Mato Grosso,uf,MT,2009,Lula 2003–2010,6,5,5,3311,14374,17685,6553,37.1,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2010,Lula 2003–2010,8,7,5,5048,16962,22010,9116,41.4,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2011,Dilma 2011–2016,10,9,5,5216,18124,23340,10485,44.9,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2012,Dilma 2011–2016,11,10,5,5707,17894,23601,10911,46.2,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2013,Dilma 2011–2016,11,10,5,6145,18007,24152,11591,48.0,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2014,Dilma 2011–2016,12,11,6,6311,18802,25113,12256,48.8,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2015,Dilma 2011–2016,15,14,6,6809,18921,25730,12686,49.3,16,18,3516188,3658649,96.1,
+Mato Grosso,uf,MT,2016,Temer 2016–2018,19,18,6,7943,19255,27198,14016,51.5,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2017,Temer 2016–2018,19,18,6,10213,19893,30106,15968,53.0,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2018,Temer 2016–2018,19,18,6,9557,19615,29172,14940,51.2,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2019,Bolsonaro 2019–2022,19,18,6,10373,19829,30202,15200,50.3,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2020,Bolsonaro 2019–2022,19,18,6,9203,17911,27114,13763,50.8,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2021,Bolsonaro 2019–2022,19,18,6,8817,17594,26411,13435,50.9,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2022,Bolsonaro 2019–2022,19,18,6,8569,17861,26430,13311,50.4,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2023,Lula 2023–2026,19,17,6,10135,17260,27395,13485,49.2,17,18,3606537,3658649,98.6,
+Mato Grosso,uf,MT,2024,Lula 2023–2026,19,17,6,10681,17082,27763,13771,49.6,17,18,3606537,3658649,98.6,
+Pará,uf,PA,2002,FHC 1995–2002,5,5,30,,31195,,,,20,21,7898060,8120131,97.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2003,Lula 2003–2010,3,3,30,,32015,,,,20,21,7898060,8120131,97.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2004,Lula 2003–2010,1,1,46,,33609,,,,20,21,7898060,8120131,97.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2005,Lula 2003–2010,3,3,48,,35027,,,,20,21,7898060,8120131,97.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2006,Lula 2003–2010,3,3,49,,35371,,,,20,21,7898060,8120131,97.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2007,Lula 2003–2010,8,5,50,4019,33877,,,,20,21,7898060,8120131,97.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2008,Lula 2003–2010,8,6,53,4091,32882,,,,20,21,7898060,8120131,97.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pará,uf,PA,2009,Lula 2003–2010,10,8,46,5097,30718,35815,12917,36.1,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2010,Lula 2003–2010,12,9,37,6363,36476,42839,16486,38.5,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2011,Dilma 2011–2016,14,11,38,8065,38953,47018,20079,42.7,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2012,Dilma 2011–2016,15,11,35,8238,47817,56055,26876,47.9,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2013,Dilma 2011–2016,14,11,32,6348,51577,57925,26865,46.4,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2014,Dilma 2011–2016,16,13,26,5984,50184,56168,27506,49.0,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2015,Dilma 2011–2016,20,17,23,8125,46135,54260,26701,49.2,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2016,Temer 2016–2018,22,17,23,8448,54928,63376,31430,49.6,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2017,Temer 2016–2018,21,17,28,9260,53846,63106,31731,50.3,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2018,Temer 2016–2018,22,17,28,11236,52253,63489,33198,52.3,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2019,Bolsonaro 2019–2022,20,17,28,11260,53414,64674,34378,53.2,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2020,Bolsonaro 2019–2022,20,17,29,9751,37482,47233,27457,58.1,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2021,Bolsonaro 2019–2022,20,17,28,9725,50362,60087,31742,52.8,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2022,Bolsonaro 2019–2022,21,17,28,10943,53841,64784,34029,52.5,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2023,Lula 2023–2026,20,17,28,11414,55984,67398,35536,52.7,21,21,8120131,8120131,100.0,
+Pará,uf,PA,2024,Lula 2023–2026,20,17,28,10867,54553,65420,34825,53.2,21,21,8120131,8120131,100.0,
+Paraíba,uf,PB,2002,FHC 1995–2002,6,4,7,,22413,,,,6,15,3215640,3974687,80.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2003,Lula 2003–2010,6,4,7,,23195,,,,6,15,3215640,3974687,80.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2004,Lula 2003–2010,6,4,7,,23429,,,,6,15,3215640,3974687,80.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2005,Lula 2003–2010,6,4,7,,23755,,,,6,15,3215640,3974687,80.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2006,Lula 2003–2010,6,4,11,,23705,,,,9,15,3514704,3974687,88.4,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2007,Lula 2003–2010,7,5,11,4304,25685,,,,9,15,3514704,3974687,88.4,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2008,Lula 2003–2010,7,5,11,3963,27071,,,,9,15,3514704,3974687,88.4,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraíba,uf,PB,2009,Lula 2003–2010,7,5,12,3986,32240,36226,16299,45.0,10,15,3566483,3974687,89.7,
+Paraíba,uf,PB,2010,Lula 2003–2010,12,10,12,5490,37466,42956,21323,49.6,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2011,Dilma 2011–2016,12,10,12,5893,40761,46654,23355,50.1,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2012,Dilma 2011–2016,13,11,12,6247,42646,48893,24887,50.9,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2013,Dilma 2011–2016,13,11,12,6867,42905,49772,23697,47.6,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2014,Dilma 2011–2016,13,11,12,6818,43731,50549,25418,50.3,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2015,Dilma 2011–2016,13,11,12,8171,44107,52278,27166,52.0,12,15,3679747,3974687,92.6,
+Paraíba,uf,PB,2016,Temer 2016–2018,21,17,12,8219,42711,50930,25722,50.5,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2017,Temer 2016–2018,21,17,12,9268,41444,50712,26175,51.6,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2018,Temer 2016–2018,24,20,12,9718,40629,50347,26510,52.7,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2019,Bolsonaro 2019–2022,24,20,12,10690,41162,51852,27847,53.7,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2020,Bolsonaro 2019–2022,24,20,13,11844,37045,48889,26540,54.3,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2021,Bolsonaro 2019–2022,24,20,13,11883,42357,54240,28129,51.9,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2022,Bolsonaro 2019–2022,24,20,13,12193,40986,53179,27387,51.5,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2023,Lula 2023–2026,24,20,13,11373,41946,53319,26744,50.2,15,15,3974687,3974687,100.0,
+Paraíba,uf,PB,2024,Lula 2023–2026,24,20,13,11444,41511,52955,26547,50.1,15,15,3974687,3974687,100.0,
+Pernambuco,uf,PE,2002,FHC 1995–2002,8,7,1,,25639,,,,5,18,4879899,9058931,53.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2003,Lula 2003–2010,8,7,1,,26549,,,,5,18,4879899,9058931,53.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2004,Lula 2003–2010,7,6,2,,26268,,,,5,18,4879899,9058931,53.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2005,Lula 2003–2010,8,7,3,,27669,,,,6,18,5417803,9058931,59.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2006,Lula 2003–2010,8,7,6,,28560,,,,8,18,6815842,9058931,75.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2007,Lula 2003–2010,8,7,6,8603,30585,,,,8,18,6815842,9058931,75.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2008,Lula 2003–2010,10,9,6,10124,33541,,,,8,18,6815842,9058931,75.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Pernambuco,uf,PE,2009,Lula 2003–2010,10,9,6,10965,37553,48518,12374,25.5,8,18,6815842,9058931,75.2,
+Pernambuco,uf,PE,2010,Lula 2003–2010,10,9,6,11671,40434,52105,14634,28.1,8,18,6815842,9058931,75.2,
+Pernambuco,uf,PE,2011,Dilma 2011–2016,15,14,6,13483,41584,55067,17389,31.6,11,18,7500897,9058931,82.8,
+Pernambuco,uf,PE,2012,Dilma 2011–2016,15,14,6,13401,41596,54997,18638,33.9,11,18,7500897,9058931,82.8,
+Pernambuco,uf,PE,2013,Dilma 2011–2016,15,14,6,13780,42344,56124,19754,35.2,11,18,7500897,9058931,82.8,
+Pernambuco,uf,PE,2014,Dilma 2011–2016,20,19,7,13635,44406,58041,20968,36.1,12,18,7876838,9058931,87.0,
+Pernambuco,uf,PE,2015,Dilma 2011–2016,26,25,7,14629,45674,60303,21966,36.4,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2016,Temer 2016–2018,26,25,7,15486,47005,62491,23182,37.1,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2017,Temer 2016–2018,27,26,7,16256,46872,63128,22940,36.3,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2018,Temer 2016–2018,25,24,7,16463,47334,63797,23041,36.1,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2019,Bolsonaro 2019–2022,24,23,8,16834,48293,65127,23783,36.5,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2020,Bolsonaro 2019–2022,24,23,9,19350,46300,65650,23833,36.3,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2021,Bolsonaro 2019–2022,24,23,9,15737,48133,63870,22603,35.4,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2022,Bolsonaro 2019–2022,24,23,9,15419,48132,63551,21903,34.5,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2023,Lula 2023–2026,24,23,9,14863,34616,49479,17913,36.2,13,18,8076230,9058931,89.2,
+Pernambuco,uf,PE,2024,Lula 2023–2026,24,23,9,14823,45348,60171,19506,32.4,13,18,8076230,9058931,89.2,
+Piauí,uf,PI,2002,FHC 1995–2002,4,2,5,,12280,,,,4,19,1827171,3271199,55.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2003,Lula 2003–2010,4,2,5,,13559,,,,4,19,1827171,3271199,55.9,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2004,Lula 2003–2010,4,3,6,,13406,,,,6,19,2014321,3271199,61.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2005,Lula 2003–2010,5,3,5,,13256,,,,6,19,2014321,3271199,61.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2006,Lula 2003–2010,5,3,7,,12864,,,,6,19,2014321,3271199,61.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2007,Lula 2003–2010,4,3,7,4020,14633,,,,6,19,2014321,3271199,61.6,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2008,Lula 2003–2010,4,3,7,4932,15931,,,,6,19,2014321,3271199,61.6,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Piauí,uf,PI,2009,Lula 2003–2010,4,3,6,5549,24298,29847,7796,26.1,6,19,2014321,3271199,61.6,
+Piauí,uf,PI,2010,Lula 2003–2010,13,9,6,6519,20218,26737,8065,30.2,10,19,2528059,3271199,77.3,
+Piauí,uf,PI,2011,Dilma 2011–2016,14,11,6,8288,23055,31343,13596,43.4,11,19,2605986,3271199,79.7,
+Piauí,uf,PI,2012,Dilma 2011–2016,14,11,6,8267,24895,33162,14699,44.3,11,19,2605986,3271199,79.7,
+Piauí,uf,PI,2013,Dilma 2011–2016,14,11,6,8327,22208,30535,14638,47.9,11,19,2605986,3271199,79.7,
+Piauí,uf,PI,2014,Dilma 2011–2016,14,11,8,8225,22809,31034,14989,48.3,12,19,2751195,3271199,84.1,
+Piauí,uf,PI,2015,Dilma 2011–2016,20,17,8,14750,22899,37649,20511,54.5,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2016,Temer 2016–2018,20,17,6,10265,23119,33384,16670,49.9,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2017,Temer 2016–2018,23,19,6,10299,23051,33350,16615,49.8,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2018,Temer 2016–2018,23,19,6,11168,22913,34081,16938,49.7,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2019,Bolsonaro 2019–2022,23,19,6,11574,23006,34580,17658,51.1,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2020,Bolsonaro 2019–2022,23,19,6,11980,21258,33238,16862,50.7,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2021,Bolsonaro 2019–2022,23,19,6,10896,19353,30249,15319,50.6,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2022,Bolsonaro 2019–2022,23,19,6,11793,20658,32451,15811,48.7,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2023,Lula 2023–2026,23,19,6,12296,21384,33680,16359,48.6,16,19,3089081,3271199,94.4,
+Piauí,uf,PI,2024,Lula 2023–2026,23,19,6,13319,21924,35243,17204,48.8,16,19,3089081,3271199,94.4,
+Paraná,uf,PR,2002,FHC 1995–2002,5,5,2,,17719,,,,7,29,5553579,11444380,48.5,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2003,Lula 2003–2010,2,2,3,,18858,,,,8,29,5854984,11444380,51.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2004,Lula 2003–2010,5,5,3,,19424,,,,9,29,6134803,11444380,53.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2005,Lula 2003–2010,5,5,9,,31001,,,,9,29,6134803,11444380,53.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2006,Lula 2003–2010,4,4,9,,33665,,,,9,29,6134803,11444380,53.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2007,Lula 2003–2010,10,9,13,1554,33209,,,,11,29,7433011,11444380,64.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2008,Lula 2003–2010,11,10,14,5859,33470,,,,12,29,7727114,11444380,67.5,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Paraná,uf,PR,2009,Lula 2003–2010,15,12,14,12563,35379,47942,11189,23.3,12,29,7727114,11444380,67.5,
+Paraná,uf,PR,2010,Lula 2003–2010,21,19,17,10736,39319,50055,15223,30.4,18,29,8874118,11444380,77.5,
+Paraná,uf,PR,2011,Dilma 2011–2016,22,20,18,7106,43383,50489,20040,39.7,20,29,9416547,11444380,82.3,
+Paraná,uf,PR,2012,Dilma 2011–2016,26,23,18,7584,46609,54193,22473,41.5,21,29,9964573,11444380,87.1,
+Paraná,uf,PR,2013,Dilma 2011–2016,25,22,18,7010,50089,57099,23439,41.0,21,29,9964573,11444380,87.1,
+Paraná,uf,PR,2014,Dilma 2011–2016,24,21,20,7173,52790,59963,25708,42.9,21,29,9964573,11444380,87.1,
+Paraná,uf,PR,2015,Dilma 2011–2016,30,28,20,11997,58037,70034,29542,42.2,23,29,10205761,11444380,89.2,
+Paraná,uf,PR,2016,Temer 2016–2018,34,32,20,21297,59645,80942,38015,47.0,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2017,Temer 2016–2018,31,29,20,17348,61816,79164,39857,50.3,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2018,Temer 2016–2018,29,27,20,19540,63195,82735,41043,49.6,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2019,Bolsonaro 2019–2022,29,27,20,22815,63945,86760,41934,48.3,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2020,Bolsonaro 2019–2022,29,27,20,15328,63198,78526,40803,52.0,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2021,Bolsonaro 2019–2022,28,27,20,14192,63438,77630,38609,49.7,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2022,Bolsonaro 2019–2022,29,28,20,13415,61902,75317,37237,49.4,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2023,Lula 2023–2026,29,28,20,11276,59301,70577,35936,50.9,24,29,11017676,11444380,96.3,
+Paraná,uf,PR,2024,Lula 2023–2026,28,27,20,10653,59662,70315,34379,48.9,24,29,11017676,11444380,96.3,
+Rio de Janeiro,uf,RJ,2002,FHC 1995–2002,11,7,12,,59254,,,,9,14,14745600,16055174,91.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2003,Lula 2003–2010,14,7,14,,57106,,,,9,14,14745600,16055174,91.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2004,Lula 2003–2010,15,8,17,,58318,,,,9,14,14745600,16055174,91.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2005,Lula 2003–2010,9,7,16,,60174,,,,9,14,14745600,16055174,91.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2006,Lula 2003–2010,11,7,16,,63327,,,,9,14,14745600,16055174,91.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2007,Lula 2003–2010,26,10,17,13254,62442,,,,10,14,15080897,16055174,93.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2008,Lula 2003–2010,28,10,18,13165,63820,,,,10,14,15080897,16055174,93.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio de Janeiro,uf,RJ,2009,Lula 2003–2010,36,17,18,14672,77461,92133,10683,11.6,11,14,15558809,16055174,96.9,
+Rio de Janeiro,uf,RJ,2010,Lula 2003–2010,37,17,18,16464,79771,96235,12623,13.1,11,14,15558809,16055174,96.9,
+Rio de Janeiro,uf,RJ,2011,Dilma 2011–2016,39,19,15,15693,85207,100900,15143,15.0,11,14,15558809,16055174,96.9,
+Rio de Janeiro,uf,RJ,2012,Dilma 2011–2016,42,21,15,17191,88313,105504,17320,16.4,12,14,15726028,16055174,97.9,
+Rio de Janeiro,uf,RJ,2013,Dilma 2011–2016,44,23,15,19797,94533,114330,19480,17.0,12,14,15726028,16055174,97.9,
+Rio de Janeiro,uf,RJ,2014,Dilma 2011–2016,44,23,15,18477,95562,114039,20721,18.2,12,14,15726028,16055174,97.9,
+Rio de Janeiro,uf,RJ,2015,Dilma 2011–2016,47,27,16,18982,102469,121451,24094,19.8,12,14,15726028,16055174,97.9,
+Rio de Janeiro,uf,RJ,2016,Temer 2016–2018,49,28,16,20525,96590,117115,23496,20.1,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2017,Temer 2016–2018,50,28,17,21640,103959,125599,26351,21.0,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2018,Temer 2016–2018,53,30,16,23164,103771,126935,27195,21.4,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2019,Bolsonaro 2019–2022,52,30,15,22547,105144,127691,27234,21.3,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2020,Bolsonaro 2019–2022,53,30,15,22705,108068,130773,27465,21.0,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2021,Bolsonaro 2019–2022,53,30,15,20870,107752,128622,26490,20.6,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2022,Bolsonaro 2019–2022,53,31,15,22526,106672,129198,26142,20.2,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2023,Lula 2023–2026,53,31,15,19049,108906,127955,25030,19.6,13,14,15920603,16055174,99.2,
+Rio de Janeiro,uf,RJ,2024,Lula 2023–2026,53,31,15,19132,111437,130569,24497,18.8,13,14,15920603,16055174,99.2,
+Rio Grande do Norte,uf,RN,2002,FHC 1995–2002,4,3,24,,19912,,,,11,11,3302729,3302729,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2003,Lula 2003–2010,4,3,24,,20298,,,,11,11,3302729,3302729,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2004,Lula 2003–2010,3,2,18,,20373,,,,11,11,3302729,3302729,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2005,Lula 2003–2010,4,3,10,,19968,,,,11,11,3302729,3302729,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2006,Lula 2003–2010,3,3,8,,19533,,,,11,11,3302729,3302729,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2007,Lula 2003–2010,8,5,9,4323,20483,,,,11,11,3302729,3302729,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2008,Lula 2003–2010,8,5,9,5438,20777,,,,11,11,3302729,3302729,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Norte,uf,RN,2009,Lula 2003–2010,8,5,10,6773,26660,33433,7889,23.6,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2010,Lula 2003–2010,14,11,10,10487,26438,36925,12011,32.5,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2011,Dilma 2011–2016,17,13,11,11229,30299,41528,14329,34.5,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2012,Dilma 2011–2016,18,14,11,12425,30629,43054,15472,35.9,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2013,Dilma 2011–2016,18,14,9,14394,32736,47130,16643,35.3,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2014,Dilma 2011–2016,27,19,9,17766,32714,50480,17793,35.2,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2015,Dilma 2011–2016,46,31,9,22626,34808,57434,19717,34.3,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2016,Temer 2016–2018,45,31,9,21845,35489,57334,20435,35.6,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2017,Temer 2016–2018,45,31,9,22423,34583,57006,21265,37.3,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2018,Temer 2016–2018,29,22,9,24567,35244,59811,22017,36.8,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2019,Bolsonaro 2019–2022,25,19,9,19291,36229,55520,22766,41.0,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2020,Bolsonaro 2019–2022,25,19,9,19426,37820,57246,24146,42.2,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2021,Bolsonaro 2019–2022,25,19,9,19745,38382,58127,23572,40.6,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2022,Bolsonaro 2019–2022,26,20,9,19720,41913,61633,26764,43.4,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2023,Lula 2023–2026,26,20,9,19421,40770,60191,24579,40.8,11,11,3302729,3302729,100.0,
+Rio Grande do Norte,uf,RN,2024,Lula 2023–2026,26,20,9,18911,40548,59459,24339,40.9,11,11,3302729,3302729,100.0,
+Rondônia,uf,RO,2002,FHC 1995–2002,2,2,6,,8707,,,,5,6,1475996,1581196,93.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2003,Lula 2003–2010,2,2,6,,12721,,,,5,6,1475996,1581196,93.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2004,Lula 2003–2010,2,2,6,,12131,,,,5,6,1475996,1581196,93.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2005,Lula 2003–2010,2,2,6,,9795,,,,5,6,1475996,1581196,93.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2006,Lula 2003–2010,1,1,6,,8995,,,,5,6,1475996,1581196,93.3,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2007,Lula 2003–2010,2,2,6,577,8648,,,,5,6,1475996,1581196,93.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2008,Lula 2003–2010,2,2,6,547,6349,,,,5,6,1475996,1581196,93.3,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rondônia,uf,RO,2009,Lula 2003–2010,3,3,7,743,7049,7792,3633,46.6,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2010,Lula 2003–2010,3,3,7,1089,7021,8110,4195,51.7,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2011,Dilma 2011–2016,6,6,7,2066,8258,10324,5569,53.9,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2012,Dilma 2011–2016,6,6,7,2986,7612,10598,5913,55.8,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2013,Dilma 2011–2016,7,6,7,3388,8328,11716,6400,54.6,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2014,Dilma 2011–2016,7,6,8,3524,8856,12380,6704,54.2,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2015,Dilma 2011–2016,7,6,8,4146,9015,13161,6571,49.9,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2016,Temer 2016–2018,8,7,8,4138,9368,13506,6778,50.2,5,6,1475996,1581196,93.3,
+Rondônia,uf,RO,2017,Temer 2016–2018,9,8,8,5523,10729,16252,7889,48.5,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2018,Temer 2016–2018,9,8,8,8342,9614,17956,7732,43.1,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2019,Bolsonaro 2019–2022,9,8,8,9409,9324,18733,7568,40.4,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2020,Bolsonaro 2019–2022,9,8,8,5801,7814,13615,6673,49.0,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2021,Bolsonaro 2019–2022,10,9,8,5112,7449,12561,6512,51.8,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2022,Bolsonaro 2019–2022,10,9,8,5334,7068,12402,5884,47.4,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2023,Lula 2023–2026,10,9,8,5235,7482,12717,6488,51.0,6,6,1581196,1581196,100.0,
+Rondônia,uf,RO,2024,Lula 2023–2026,10,9,8,5495,6127,11622,6311,54.3,6,6,1581196,1581196,100.0,
+Roraima,uf,RR,2002,FHC 1995–2002,1,1,1,,3684,,,,1,4,485282,636707,76.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2003,Lula 2003–2010,1,1,1,,3005,,,,1,4,485282,636707,76.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2004,Lula 2003–2010,1,1,1,,2580,,,,1,4,485282,636707,76.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2005,Lula 2003–2010,1,1,1,,2811,,,,1,4,485282,636707,76.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2006,Lula 2003–2010,2,1,1,,2883,,,,1,4,485282,636707,76.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2007,Lula 2003–2010,2,1,1,1418,3058,,,,1,4,485282,636707,76.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2008,Lula 2003–2010,3,2,1,1743,3348,,,,2,4,516262,636707,81.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Roraima,uf,RR,2009,Lula 2003–2010,3,2,1,2079,4614,6693,220,3.3,2,4,516262,636707,81.1,
+Roraima,uf,RR,2010,Lula 2003–2010,3,2,1,2210,5683,7893,295,3.7,2,4,516262,636707,81.1,
+Roraima,uf,RR,2011,Dilma 2011–2016,4,3,1,1984,5974,7958,343,4.3,3,4,577231,636707,90.7,
+Roraima,uf,RR,2012,Dilma 2011–2016,4,3,1,1968,5642,7610,436,5.7,3,4,577231,636707,90.7,
+Roraima,uf,RR,2013,Dilma 2011–2016,4,3,1,2312,5427,7739,524,6.8,3,4,577231,636707,90.7,
+Roraima,uf,RR,2014,Dilma 2011–2016,4,3,1,1851,5988,7839,592,7.6,3,4,577231,636707,90.7,
+Roraima,uf,RR,2015,Dilma 2011–2016,6,4,1,2433,5635,8068,911,11.3,3,4,577231,636707,90.7,
+Roraima,uf,RR,2016,Temer 2016–2018,6,4,1,2696,6390,9086,874,9.6,3,4,577231,636707,90.7,
+Roraima,uf,RR,2017,Temer 2016–2018,6,4,1,2660,5687,8347,832,10.0,3,4,577231,636707,90.7,
+Roraima,uf,RR,2018,Temer 2016–2018,6,4,1,2236,5914,8150,765,9.4,3,4,577231,636707,90.7,
+Roraima,uf,RR,2019,Bolsonaro 2019–2022,6,4,1,2281,6148,8429,732,8.7,3,4,577231,636707,90.7,
+Roraima,uf,RR,2020,Bolsonaro 2019–2022,6,4,1,1484,5283,6767,531,7.8,3,4,577231,636707,90.7,
+Roraima,uf,RR,2021,Bolsonaro 2019–2022,6,4,1,1845,4405,6250,664,10.6,3,4,577231,636707,90.7,
+Roraima,uf,RR,2022,Bolsonaro 2019–2022,6,4,1,1841,4939,6780,425,6.3,3,4,577231,636707,90.7,
+Roraima,uf,RR,2023,Lula 2023–2026,6,4,1,2406,4936,7342,535,7.3,3,4,577231,636707,90.7,
+Roraima,uf,RR,2024,Lula 2023–2026,6,4,1,1863,4512,6375,463,7.3,3,4,577231,636707,90.7,
+Rio Grande do Sul,uf,RS,2002,FHC 1995–2002,11,9,5,,42176,,,,7,43,5091286,10882965,46.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2003,Lula 2003–2010,11,9,6,,44865,,,,8,43,5352366,10882965,49.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2004,Lula 2003–2010,9,8,6,,45110,,,,8,43,5352366,10882965,49.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2005,Lula 2003–2010,9,7,6,,45995,,,,8,43,5352366,10882965,49.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2006,Lula 2003–2010,9,8,13,,45888,,,,11,43,5615034,10882965,51.6,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2007,Lula 2003–2010,13,11,18,8643,50302,,,,14,43,6066374,10882965,55.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2008,Lula 2003–2010,19,17,18,10352,52955,,,,17,43,6503822,10882965,59.8,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Rio Grande do Sul,uf,RS,2009,Lula 2003–2010,24,22,20,12376,61602,73978,45868,62.0,20,43,7516942,10882965,69.1,
+Rio Grande do Sul,uf,RS,2010,Lula 2003–2010,27,25,24,12889,67052,79941,53709,67.2,23,43,7915128,10882965,72.7,
+Rio Grande do Sul,uf,RS,2011,Dilma 2011–2016,34,31,26,16613,75385,91998,64304,69.9,25,43,8405548,10882965,77.2,
+Rio Grande do Sul,uf,RS,2012,Dilma 2011–2016,33,30,26,17234,75947,93181,62649,67.2,25,43,8405548,10882965,77.2,
+Rio Grande do Sul,uf,RS,2013,Dilma 2011–2016,34,31,27,18581,79325,97906,66118,67.5,25,43,8405548,10882965,77.2,
+Rio Grande do Sul,uf,RS,2014,Dilma 2011–2016,36,33,29,19629,81809,101438,70141,69.1,28,43,9460889,10882965,86.9,
+Rio Grande do Sul,uf,RS,2015,Dilma 2011–2016,44,40,29,27581,84678,112259,79714,71.0,29,43,9754602,10882965,89.6,
+Rio Grande do Sul,uf,RS,2016,Temer 2016–2018,46,42,29,26063,88554,114617,79893,69.7,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2017,Temer 2016–2018,46,42,29,25858,88507,114365,79990,69.9,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2018,Temer 2016–2018,46,42,27,25064,88061,113125,78404,69.3,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2019,Bolsonaro 2019–2022,45,41,27,25103,87398,112501,77815,69.2,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2020,Bolsonaro 2019–2022,46,41,27,29513,92782,122295,82603,67.5,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2021,Bolsonaro 2019–2022,46,41,27,27692,94562,122254,82692,67.6,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2022,Bolsonaro 2019–2022,45,41,27,23561,79377,102938,69823,67.8,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2023,Lula 2023–2026,45,41,27,22220,78386,100606,67584,67.2,30,43,9942861,10882965,91.4,
+Rio Grande do Sul,uf,RS,2024,Lula 2023–2026,46,41,27,24051,78596,102647,68253,66.5,30,43,9942861,10882965,91.4,
+Santa Catarina,uf,SC,2002,FHC 1995–2002,8,8,2,,16634,,,,12,24,5530723,7610361,72.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2003,Lula 2003–2010,8,8,2,,17491,,,,12,24,5530723,7610361,72.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2004,Lula 2003–2010,7,7,1,,17690,,,,12,24,5530723,7610361,72.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2005,Lula 2003–2010,8,8,1,,17733,,,,12,24,5530723,7610361,72.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2006,Lula 2003–2010,7,7,1,,17816,,,,12,24,5530723,7610361,72.7,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2007,Lula 2003–2010,11,10,1,5086,17901,,,,13,24,5988909,7610361,78.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2008,Lula 2003–2010,12,11,1,5807,17909,,,,13,24,5988909,7610361,78.7,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Santa Catarina,uf,SC,2009,Lula 2003–2010,12,11,4,7093,20150,27243,5019,18.4,14,24,6058694,7610361,79.6,
+Santa Catarina,uf,SC,2010,Lula 2003–2010,13,12,5,8258,21996,30254,7065,23.4,15,24,6187458,7610361,81.3,
+Santa Catarina,uf,SC,2011,Dilma 2011–2016,18,17,5,9742,23895,33637,9606,28.6,16,24,6369509,7610361,83.7,
+Santa Catarina,uf,SC,2012,Dilma 2011–2016,28,26,5,12286,25812,38098,12814,33.6,19,24,6894777,7610361,90.6,
+Santa Catarina,uf,SC,2013,Dilma 2011–2016,30,28,5,12624,27792,40416,14075,34.8,19,24,6894777,7610361,90.6,
+Santa Catarina,uf,SC,2014,Dilma 2011–2016,30,28,6,13576,28915,42491,15688,36.9,19,24,6894777,7610361,90.6,
+Santa Catarina,uf,SC,2015,Dilma 2011–2016,33,31,6,13474,29884,43358,16607,38.3,21,24,7457468,7610361,98.0,
+Santa Catarina,uf,SC,2016,Temer 2016–2018,35,33,6,15400,31166,46566,18468,39.7,21,24,7457468,7610361,98.0,
+Santa Catarina,uf,SC,2017,Temer 2016–2018,37,35,6,16482,31259,47741,19957,41.8,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2018,Temer 2016–2018,37,35,6,18217,30694,48911,21635,44.2,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2019,Bolsonaro 2019–2022,37,35,6,18850,30326,49176,22173,45.1,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2020,Bolsonaro 2019–2022,37,35,6,20044,34016,54060,23945,44.3,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2021,Bolsonaro 2019–2022,37,35,6,18368,36211,54579,23260,42.6,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2022,Bolsonaro 2019–2022,37,35,6,18032,28254,46286,20775,44.9,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2023,Lula 2023–2026,37,35,6,17402,28084,45486,20404,44.9,22,24,7502974,7610361,98.6,
+Santa Catarina,uf,SC,2024,Lula 2023–2026,37,35,6,17647,27760,45407,20186,44.5,22,24,7502974,7610361,98.6,
+Sergipe,uf,SE,2002,FHC 1995–2002,3,3,7,,10147,,,,6,6,2210004,2210004,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2003,Lula 2003–2010,3,3,7,,11183,,,,6,6,2210004,2210004,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2004,Lula 2003–2010,2,2,7,,11103,,,,6,6,2210004,2210004,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2005,Lula 2003–2010,3,3,7,,11435,,,,6,6,2210004,2210004,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2006,Lula 2003–2010,3,3,7,,11860,,,,6,6,2210004,2210004,100.0,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2007,Lula 2003–2010,3,3,8,3389,13777,,,,6,6,2210004,2210004,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2008,Lula 2003–2010,3,3,4,3135,14798,,,,6,6,2210004,2210004,100.0,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Sergipe,uf,SE,2009,Lula 2003–2010,3,3,4,3416,16604,20020,2442,12.2,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2010,Lula 2003–2010,3,3,4,3520,20144,23664,3007,12.7,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2011,Dilma 2011–2016,5,5,5,3367,23002,26369,3721,14.1,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2012,Dilma 2011–2016,6,6,5,4170,23989,28159,4380,15.6,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2013,Dilma 2011–2016,6,6,5,4293,24350,28643,4774,16.7,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2014,Dilma 2011–2016,6,6,5,4460,24667,29127,5241,18.0,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2015,Dilma 2011–2016,8,8,6,5061,24242,29303,6210,21.2,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2016,Temer 2016–2018,8,8,6,4209,24170,28379,6356,22.4,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2017,Temer 2016–2018,9,9,6,4324,23556,27880,6526,23.4,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2018,Temer 2016–2018,9,9,6,4620,22966,27586,6442,23.4,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2019,Bolsonaro 2019–2022,9,9,6,4261,23525,27786,6223,22.4,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2020,Bolsonaro 2019–2022,9,9,6,4522,22107,26629,6167,23.2,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2021,Bolsonaro 2019–2022,9,9,6,4310,22528,26838,6255,23.3,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2022,Bolsonaro 2019–2022,9,9,6,4215,22811,27026,5895,21.8,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2023,Lula 2023–2026,9,9,6,4067,21544,25611,5611,21.9,6,6,2210004,2210004,100.0,
+Sergipe,uf,SE,2024,Lula 2023–2026,10,9,6,4231,21647,25878,5656,21.9,6,6,2210004,2210004,100.0,
+São Paulo,uf,SP,2002,FHC 1995–2002,3,3,4,,7570,,,,6,53,25863088,44411238,58.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2003,Lula 2003–2010,3,3,4,,7832,,,,6,53,25863088,44411238,58.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2004,Lula 2003–2010,3,3,4,,7729,,,,6,53,25863088,44411238,58.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2005,Lula 2003–2010,3,3,4,,7687,,,,6,53,25863088,44411238,58.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2006,Lula 2003–2010,2,2,7,,8111,,,,7,53,27698653,44411238,62.4,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2007,Lula 2003–2010,6,6,9,2029,10139,,,,9,53,28339481,44411238,63.8,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2008,Lula 2003–2010,8,8,9,3369,12612,,,,10,53,28833199,44411238,64.9,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+São Paulo,uf,SP,2009,Lula 2003–2010,10,10,9,4619,16330,20949,12822,61.2,11,53,29453233,44411238,66.3,
+São Paulo,uf,SP,2010,Lula 2003–2010,10,10,10,5242,18729,23971,14233,59.4,11,53,29453233,44411238,66.3,
+São Paulo,uf,SP,2011,Dilma 2011–2016,20,20,11,4971,23487,28458,16860,59.2,20,53,35130209,44411238,79.1,
+São Paulo,uf,SP,2012,Dilma 2011–2016,25,25,11,7475,27008,34483,19175,55.6,22,53,35677391,44411238,80.3,
+São Paulo,uf,SP,2013,Dilma 2011–2016,27,27,11,11466,27971,39437,22470,57.0,23,53,35928434,44411238,80.9,
+São Paulo,uf,SP,2014,Dilma 2011–2016,27,27,12,10385,31126,41511,22629,54.5,24,53,36273085,44411238,81.7,
+São Paulo,uf,SP,2015,Dilma 2011–2016,30,30,12,12647,34041,46688,25808,55.3,25,53,37252028,44411238,83.9,
+São Paulo,uf,SP,2016,Temer 2016–2018,32,32,12,13006,35895,48901,26644,54.5,25,53,37252028,44411238,83.9,
+São Paulo,uf,SP,2017,Temer 2016–2018,36,35,12,15017,37143,52160,28988,55.6,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2018,Temer 2016–2018,37,35,12,16694,37749,54443,30231,55.5,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2019,Bolsonaro 2019–2022,37,35,12,18038,38410,56448,31225,55.3,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2020,Bolsonaro 2019–2022,37,35,13,18505,40783,59288,32368,54.6,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2021,Bolsonaro 2019–2022,37,35,13,16252,44284,60536,30987,51.2,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2022,Bolsonaro 2019–2022,37,35,13,17097,42915,60012,31315,52.2,27,53,37572060,44411238,84.6,
+São Paulo,uf,SP,2023,Lula 2023–2026,38,36,13,16498,41768,58266,30132,51.7,28,53,38512590,44411238,86.7,
+São Paulo,uf,SP,2024,Lula 2023–2026,38,36,13,17489,41098,58587,30602,52.2,28,53,38512590,44411238,86.7,
+Tocantins,uf,TO,2002,FHC 1995–2002,1,1,0,,0,,,,1,11,133075,1511460,8.8,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2003,Lula 2003–2010,2,2,7,,7144,,,,8,11,1242026,1511460,82.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2004,Lula 2003–2010,2,2,7,,7628,,,,8,11,1242026,1511460,82.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2005,Lula 2003–2010,2,2,7,,8568,,,,8,11,1242026,1511460,82.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2006,Lula 2003–2010,2,2,7,,7603,,,,8,11,1242026,1511460,82.2,"rede profissional: pesquisa e critério de unidade anteriores a 2007; universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2007,Lula 2003–2010,2,2,7,2265,7139,,,,8,11,1242026,1511460,82.2,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2008,Lula 2003–2010,3,3,7,2681,7399,,,,9,11,1362460,1511460,90.1,"universidades: matrículas das Sinopses, pela UF da sede (microdados só desde 2009)"
+Tocantins,uf,TO,2009,Lula 2003–2010,3,3,7,3688,8772,12460,6154,49.4,9,11,1362460,1511460,90.1,
+Tocantins,uf,TO,2010,Lula 2003–2010,4,4,7,3430,11109,14539,8181,56.3,9,11,1362460,1511460,90.1,
+Tocantins,uf,TO,2011,Dilma 2011–2016,6,6,7,3942,13003,16945,9503,56.1,9,11,1362460,1511460,90.1,
+Tocantins,uf,TO,2012,Dilma 2011–2016,6,6,7,2876,15169,18045,10846,60.1,9,11,1362460,1511460,90.1,
+Tocantins,uf,TO,2013,Dilma 2011–2016,7,7,7,4183,15821,20004,11256,56.3,9,11,1362460,1511460,90.1,
+Tocantins,uf,TO,2014,Dilma 2011–2016,8,8,7,4330,16530,20860,12142,58.2,10,11,1448306,1511460,95.8,
+Tocantins,uf,TO,2015,Dilma 2011–2016,11,11,7,5390,16538,21928,11930,54.4,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2016,Temer 2016–2018,11,11,7,4593,15568,20161,11702,58.0,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2017,Temer 2016–2018,11,11,7,4709,14332,19041,11373,59.7,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2018,Temer 2016–2018,11,11,7,5252,14128,19380,11747,60.6,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2019,Bolsonaro 2019–2022,11,11,7,4639,13186,17825,11119,62.4,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2020,Bolsonaro 2019–2022,11,11,7,4379,12478,16857,10470,62.1,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2021,Bolsonaro 2019–2022,11,11,7,4158,15396,19554,12180,62.3,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2022,Bolsonaro 2019–2022,11,11,7,3799,16580,20379,12532,61.5,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2023,Lula 2023–2026,11,11,7,3864,11852,15716,9608,61.1,11,11,1511460,1511460,100.0,
+Tocantins,uf,TO,2024,Lula 2023–2026,11,11,7,3858,12391,16249,9735,59.9,11,11,1511460,1511460,100.0,

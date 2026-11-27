@@ -1,0 +1,225 @@
+cod_ibge,municipio,territorio,semiarido,populacao,renda_domiciliar_per_capita,alfabetizacao_15mais,pct_urbana,pib_per_capita,pct_pessoas_bolsa_familia
+2201051,Assunção do Piauí,Carnaubais,sim,7452,499.26,68.7,42.06,9245.4,56.92
+2201770,Boa Hora,Carnaubais,sim,6902,616.36,71.66,48.09,10355.4,73.04
+2201945,Boqueirão do Piauí,Carnaubais,sim,6545,672.54,78.43,47.96,8740.0,57.74
+2202026,Buriti dos Montes,Carnaubais,sim,7434,666.86,76.57,36.48,11051.8,52.73
+2202059,Cabeceiras do Piauí,Carnaubais,sim,10212,623.38,73.21,23.57,8710.7,47.02
+2202208,Campo Maior,Carnaubais,sim,45793,1038.91,84.11,75.41,16799.9,45.75
+2202406,Capitão de Campos,Carnaubais,sim,11100,618.65,77.06,59.5,10928.9,61.7
+2202604,Castelo do Piauí,Carnaubais,sim,19288,711.61,76.96,59.16,11045.5,49.46
+2202711,Cocal de Telha,Carnaubais,sim,4911,716.92,75.37,54.84,10394.8,53.55
+2205276,Jatobá do Piauí,Carnaubais,sim,4494,724.37,76.04,21.25,14578.8,65.18
+2205516,Juazeiro do Piauí,Carnaubais,sim,5214,798.22,77.51,34.25,11511.3,53.43
+2206753,Nossa Senhora de Nazaré,Carnaubais,sim,5228,759.01,77.85,34.14,12086.6,47.15
+2206951,Novo Santo Antônio,Carnaubais,sim,2827,664.96,70.86,42.09,11765.5,66.15
+2210656,Sigefredo Pacheco,Carnaubais,sim,9460,659.91,72.81,36.04,8732.6,51.28
+2209906,São João da Serra,Carnaubais,sim,6114,704.34,71.77,63.84,10895.8,50.46
+2210409,São Miguel do Tapuio,Carnaubais,sim,17554,649.54,71.42,43.55,9908.0,46.96
+2200459,Alvorada do Gurguéia,Chapada das Mangabeiras,sim,5322,644.28,82.52,39.57,17976.3,57.69
+2201101,Avelino Lopes,Chapada das Mangabeiras,sim,10866,678.26,81.1,64.56,9617.2,55.6
+2201309,Barreiras do Piauí,Chapada das Mangabeiras,sim,3264,660.51,83.83,59.47,38212.0,58.27
+2201903,Bom Jesus,Chapada das Mangabeiras,sim,28796,1130.24,88.1,82.0,67088.0,42.31
+2202752,Colônia do Gurguéia,Chapada das Mangabeiras,sim,6150,843.92,83.69,79.35,12936.3,63.71
+2202901,Corrente,Chapada das Mangabeiras,sim,27278,946.37,86.72,63.71,28645.5,44.75
+2203008,Cristalândia do Piauí,Chapada das Mangabeiras,sim,7356,684.39,79.27,45.55,10249.6,47.91
+2203107,Cristino Castro,Chapada das Mangabeiras,sim,10503,857.08,82.02,72.45,12521.2,50.26
+2203206,Curimatá,Chapada das Mangabeiras,sim,11270,693.11,87.41,70.63,14782.6,52.41
+2203230,Currais,Chapada das Mangabeiras,sim,4854,664.97,79.39,30.35,126945.0,62.61
+2203602,Eliseu Martins,Chapada das Mangabeiras,sim,4377,886.51,80.56,78.75,13063.5,47.75
+2204402,Gilbués,Chapada das Mangabeiras,sim,10892,747.26,82.65,69.58,47531.5,57.71
+2205524,Júlio Borges,Chapada das Mangabeiras,sim,5388,611.82,86.6,35.52,20843.4,52.51
+2205904,Manoel Emídio,Chapada das Mangabeiras,sim,5209,790.65,80.57,70.05,11550.6,50.78
+2206605,Monte Alegre do Piauí,Chapada das Mangabeiras,sim,10660,587.18,80.93,29.53,32693.1,50.61
+2206654,Morro Cabeça no Tempo,Chapada das Mangabeiras,sim,4377,579.63,80.78,38.2,10018.0,68.31
+2207405,Palmeira do Piauí,Chapada das Mangabeiras,sim,4952,749.81,80.74,38.81,29843.3,46.67
+2207603,Parnaguá,Chapada das Mangabeiras,sim,10103,668.53,82.97,52.39,11599.6,68.55
+2208700,Redenção do Gurguéia,Chapada das Mangabeiras,sim,8394,697.28,82.07,64.33,13410.9,66.85
+2208858,Riacho Frio,Chapada das Mangabeiras,sim,4165,613.04,83.49,61.97,11631.9,65.16
+2209203,Santa Filomena,Chapada das Mangabeiras,não,6087,791.19,82.18,67.11,139641.4,57.15
+2209302,Santa Luz,Chapada das Mangabeiras,sim,5336,703.92,81.73,61.66,13802.5,65.1
+2210623,Sebastião Barros,Chapada das Mangabeiras,sim,3202,634.49,81.08,44.0,16561.2,74.98
+2209757,São Gonçalo do Gurguéia,Chapada das Mangabeiras,sim,2947,669.94,82.11,51.1,20360.0,55.28
+2200053,Acauã,Chapada do Vale do Rio Itaim,sim,6420,611.2,83.11,23.91,10857.2,54.74
+2201572,Belém do Piauí,Chapada do Vale do Rio Itaim,sim,3423,843.88,70.68,59.48,12844.9,44.08
+2201739,Betânia do Piauí,Chapada do Vale do Rio Itaim,sim,6220,574.1,71.36,35.14,37311.9,64.49
+2202091,Caldeirão Grande do Piauí,Chapada do Vale do Rio Itaim,sim,5503,710.22,74.03,39.12,44937.5,56.08
+2202554,Caridade do Piauí,Chapada do Vale do Rio Itaim,sim,5033,633.05,75.15,46.16,11553.9,58.12
+2203271,Curral Novo do Piauí,Chapada do Vale do Rio Itaim,sim,5073,567.11,73.78,46.62,73095.6,70.79
+2204154,Francisco Macedo,Chapada do Vale do Rio Itaim,sim,2929,693.49,72.66,45.78,11331.9,45.2
+2205151,Jacobina do Piauí,Chapada do Vale do Rio Itaim,sim,5613,800.2,71.82,39.36,13881.7,57.33
+2205201,Jaicós,Chapada do Vale do Rio Itaim,sim,17527,728.46,68.92,51.5,11375.9,54.8
+2205953,Marcolândia,Chapada do Vale do Rio Itaim,sim,8533,723.89,77.05,86.82,27894.5,65.94
+2206050,Massapê do Piauí,Chapada do Vale do Rio Itaim,sim,5218,569.05,65.7,18.03,10348.6,52.86
+2207207,Padre Marcos,Chapada do Vale do Rio Itaim,sim,6382,711.16,65.99,56.28,12020.5,53.92
+2207777,Patos do Piauí,Chapada do Vale do Rio Itaim,sim,5425,610.9,69.53,46.1,10993.9,41.9
+2207801,Paulistana,Chapada do Vale do Rio Itaim,sim,21055,853.62,77.19,59.64,13968.7,53.39
+2208650,Queimada Nova,Chapada do Vale do Rio Itaim,sim,8738,691.98,79.28,24.8,29351.5,44.21
+2210706,Simões,Chapada do Vale do Rio Itaim,sim,14350,698.6,76.78,48.98,28737.1,46.53
+2201200,Barras,Cocais,sim,47938,741.61,75.04,50.73,11996.2,61.49
+2201507,Batalha,Cocais,sim,26300,649.57,74.75,44.17,10348.3,50.45
+2201960,Brasileira,Cocais,sim,8436,799.36,75.24,46.85,9058.0,47.83
+2202174,Campo Largo do Piauí,Cocais,sim,7419,525.88,71.8,22.87,8536.6,71.64
+2203420,Domingos Mourão,Cocais,sim,4075,591.0,76.45,22.82,12083.9,59.36
+2203701,Esperantina,Cocais,sim,40970,826.99,78.04,61.27,13148.0,48.13
+2205409,Joaquim Pires,Cocais,sim,13886,613.19,73.31,32.69,9021.2,51.19
+2205458,Joca Marques,Cocais,sim,5394,545.86,69.18,36.74,9855.2,70.71
+2205573,Lagoa de São Francisco,Cocais,sim,6331,610.03,75.88,32.11,9542.7,52.91
+2205805,Luzilândia,Cocais,sim,25375,648.33,74.29,55.99,10729.9,56.91
+2205854,Madeiro,Cocais,sim,8032,617.37,74.32,43.77,9730.3,61.09
+2206100,Matias Olímpio,Cocais,sim,10641,625.81,74.13,49.42,10030.2,66.1
+2206357,Milton Brandão,Cocais,sim,6542,548.51,69.89,29.76,9504.3,59.11
+2206670,Morro do Chapéu do Piauí,Cocais,sim,6425,591.58,72.26,37.82,10560.5,55.05
+2206803,Nossa Senhora dos Remédios,Cocais,sim,8525,607.6,73.19,46.19,11517.5,75.78
+2207900,Pedro II,Cocais,sim,37894,726.92,75.19,62.56,11216.6,56.15
+2208304,Piracuruca,Cocais,sim,28846,817.75,76.74,74.64,14157.9,44.21
+2208403,Piripiri,Cocais,sim,65538,943.13,80.82,76.15,15774.6,38.06
+2208502,Porto,Cocais,sim,12052,562.71,74.64,65.31,11550.4,66.47
+2210052,São José do Divino,Cocais,sim,4841,675.53,69.87,55.34,13798.4,60.69
+2209872,São João da Fronteira,Cocais,sim,5522,592.16,73.19,47.95,11596.0,62.62
+2209971,São João do Arraial,Cocais,sim,8186,562.84,76.95,58.99,10013.3,65.93
+2200103,Agricolândia,Entre Rios,sim,4940,728.51,78.97,81.19,10506.5,52.15
+2200301,Alto Longá,Entre Rios,sim,13479,754.37,71.75,49.89,9540.4,48.77
+2200400,Altos,Entre Rios,sim,47453,836.62,83.02,72.07,13925.9,35.0
+2200509,Amarante,Entre Rios,sim,17234,765.13,77.91,53.31,12772.4,51.14
+2200608,Angical do Piauí,Entre Rios,sim,6827,869.02,81.85,78.16,11017.3,53.79
+2201408,Barro Duro,Entre Rios,sim,6640,740.09,76.64,73.81,15479.5,44.58
+2201606,Beneditinos,Entre Rios,sim,9929,652.94,73.81,62.29,9832.6,47.2
+2202737,Coivaras,Entre Rios,sim,4117,658.23,77.95,40.42,10726.5,58.12
+2203255,Curralinhos,Entre Rios,sim,4413,744.99,78.62,41.42,10240.2,56.81
+2203305,Demerval Lobão,Entre Rios,sim,16352,862.34,85.44,84.19,17902.4,54.02
+2204600,Hugo Napoleão,Entre Rios,sim,3518,795.13,74.28,81.98,10265.2,51.85
+2205250,Jardim do Mulato,Entre Rios,sim,4180,698.08,72.7,31.17,10543.3,58.37
+2205508,José de Freitas,Entre Rios,sim,42559,709.87,81.1,64.26,10763.8,44.86
+2205557,Lagoa Alegre,Entre Rios,sim,8256,735.09,77.46,41.17,10004.0,67.39
+2205581,Lagoa do Piauí,Entre Rios,sim,4810,781.88,82.26,57.17,20490.2,50.52
+2205540,Lagoinha do Piauí,Entre Rios,sim,2939,646.62,79.92,61.45,16978.9,48.25
+2206209,Miguel Alves,Entre Rios,sim,32150,561.01,70.57,33.2,10666.7,62.04
+2206308,Miguel Leão,Entre Rios,sim,1318,694.67,79.21,68.51,25080.4,42.03
+2206407,Monsenhor Gil,Entre Rios,sim,10255,799.67,81.93,55.31,14300.6,42.59
+2206720,Nazária,Entre Rios,sim,10262,634.76,76.42,32.37,11015.7,54.4
+2207108,Olho D'Água do Piauí,Entre Rios,sim,2637,688.37,77.92,53.47,11893.1,50.06
+2207504,Palmeirais,Entre Rios,sim,13264,746.07,75.8,41.96,11232.4,60.37
+2207751,Passagem Franca do Piauí,Entre Rios,sim,4135,776.48,74.49,64.09,12529.1,67.28
+2207793,Pau D'Arco do Piauí,Entre Rios,sim,3880,539.48,74.21,22.47,9587.9,60.03
+2208809,Regeneração,Entre Rios,sim,17133,691.08,74.82,79.97,17527.3,57.52
+2209450,Santo Antônio dos Milagres,Entre Rios,sim,2138,593.44,78.04,53.88,9830.7,45.18
+2209807,São Gonçalo do Piauí,Entre Rios,sim,4837,761.61,79.2,75.03,15493.3,55.55
+2210508,São Pedro do Piauí,Entre Rios,sim,13755,706.19,76.66,65.42,10416.3,57.51
+2211001,Teresina,Entre Rios,sim,866300,1559.89,92.88,94.81,29947.7,22.95
+2211100,União,Entre Rios,sim,46119,727.69,77.02,51.9,11199.7,51.77
+2200202,Água Branca,Entre Rios,sim,17573,838.94,84.94,89.15,15209.3,49.94
+2201919,Bom Princípio do Piauí,Planície Litorânea,sim,5636,544.35,77.32,33.98,12317.8,65.38
+2202000,Buriti dos Lopes,Planície Litorânea,sim,19654,655.04,76.54,64.43,12040.0,56.16
+2202083,Cajueiro da Praia,Planície Litorânea,não,7957,833.97,80.86,71.48,16721.5,39.65
+2202539,Caraúbas do Piauí,Planície Litorânea,sim,5630,554.55,68.74,17.99,10554.9,55.79
+2202653,Caxingó,Planície Litorânea,sim,5496,577.3,70.4,18.43,10991.3,62.57
+2202703,Cocal,Planície Litorânea,sim,28212,594.08,73.29,44.77,10866.4,56.52
+2202729,Cocal dos Alves,Planície Litorânea,sim,6386,567.23,69.24,48.97,10491.7,52.54
+2204659,Ilha Grande,Planície Litorânea,sim,9274,675.74,80.17,84.66,12927.3,58.32
+2205706,Luís Correia,Planície Litorânea,sim,30641,694.72,77.58,46.46,13686.5,53.99
+2206696,Murici dos Portelas,Planície Litorânea,sim,9797,586.54,69.75,21.37,8928.5,41.89
+2207702,Parnaíba,Planície Litorânea,sim,162159,1121.72,88.26,95.38,20187.6,32.29
+2200707,Anísio de Abreu,Serra da Capivara,sim,9407,740.25,77.16,50.65,11870.2,49.32
+2201929,Bonfim do Piauí,Serra da Capivara,sim,5913,637.35,70.53,30.27,10343.8,57.11
+2202117,Campo Alegre do Fidalgo,Serra da Capivara,sim,4616,636.4,69.65,29.25,12242.6,62.56
+2202455,Capitão Gervásio Oliveira,Serra da Capivara,sim,3974,677.47,76.49,37.44,12489.7,61.45
+2202505,Caracol,Serra da Capivara,sim,10318,643.52,70.49,39.2,10588.2,64.2
+2202851,Coronel José Dias,Serra da Capivara,sim,4250,724.86,75.22,34.73,11479.5,69.27
+2203354,Dirceu Arcoverde,Serra da Capivara,sim,7054,799.6,76.19,39.47,10622.8,60.18
+2203453,Dom Inocêncio,Serra da Capivara,sim,9159,748.74,80.71,32.51,17090.4,50.15
+2203750,Fartura do Piauí,Serra da Capivara,sim,5284,575.61,74.23,26.12,10070.6,70.97
+2204550,Guaribas,Serra da Capivara,sim,4276,511.07,73.39,32.39,11979.0,76.78
+2205359,João Costa,Serra da Capivara,sim,2970,613.26,77.11,28.45,24092.6,53.91
+2205532,Jurema,Serra da Capivara,sim,4425,570.59,71.9,16.38,11667.8,68.56
+2205565,Lagoa do Barro do Piauí,Serra da Capivara,sim,4995,791.53,78.92,30.31,75833.8,45.39
+2209559,São Braz do Piauí,Serra da Capivara,sim,4358,707.43,77.18,21.55,9866.9,62.23
+2210003,São João do Piauí,Serra da Capivara,sim,21421,938.51,82.99,71.87,18194.6,40.79
+2210359,São Lourenço do Piauí,Serra da Capivara,sim,4410,792.54,83.69,31.13,11304.3,62.93
+2210607,São Raimundo Nonato,Serra da Capivara,sim,38934,1068.24,85.82,68.51,16788.1,46.12
+2211357,Várzea Branca,Serra da Capivara,sim,5055,610.54,73.5,28.84,10409.5,67.38
+2200806,Antônio Almeida,Tabuleiros do Alto Parnaíba,não,3152,906.69,83.05,79.95,69284.9,44.89
+2201150,Baixa Grande do Ribeiro,Tabuleiros do Alto Parnaíba,não,13272,816.19,85.09,62.98,175725.3,51.24
+2201705,Bertolínia,Tabuleiros do Alto Parnaíba,sim,5562,945.82,83.36,79.29,14054.1,45.11
+2202251,Canavieira,Tabuleiros do Alto Parnaíba,sim,3414,755.33,79.53,49.65,12786.2,53.75
+2204501,Guadalupe,Tabuleiros do Alto Parnaíba,não,10270,1002.95,86.56,94.32,54641.3,50.37
+2205300,Jerumenha,Tabuleiros do Alto Parnaíba,sim,4497,958.54,80.84,54.88,13768.5,49.81
+2205607,Landri Sales,Tabuleiros do Alto Parnaíba,sim,5213,766.24,83.09,73.87,23311.1,57.34
+2206001,Marcos Parente,Tabuleiros do Alto Parnaíba,não,4724,822.41,82.69,85.61,12677.4,50.06
+2208551,Porto Alegre do Piauí,Tabuleiros do Alto Parnaíba,não,2364,768.43,79.51,70.56,20958.1,66.79
+2208908,Ribeiro Gonçalves,Tabuleiros do Alto Parnaíba,não,6164,822.23,83.29,71.85,143899.1,48.3
+2210631,Sebastião Leal,Tabuleiros do Alto Parnaíba,sim,4446,814.19,79.18,53.4,154450.5,50.09
+2211209,Uruçuí,Tabuleiros do Alto Parnaíba,sim,25203,1041.2,86.7,85.34,154894.1,45.32
+2201556,Bela Vista do Piauí,Vale do Canindé,sim,4091,691.55,84.28,43.14,12695.4,49.55
+2202075,Cajazeiras do Piauí,Vale do Canindé,sim,3108,630.48,80.96,37.77,11306.9,42.25
+2202109,Campinas do Piauí,Vale do Canindé,sim,4938,685.57,77.4,34.02,12869.8,49.39
+2202778,Colônia do Piauí,Vale do Canindé,sim,6994,716.44,74.89,40.69,10472.4,52.33
+2202802,Conceição do Canindé,Vale do Canindé,sim,4932,776.18,77.35,52.45,12754.5,56.37
+2203859,Floresta do Piauí,Vale do Canindé,sim,2333,727.11,65.32,42.48,11990.1,52.25
+2204907,Isaías Coelho,Vale do Canindé,sim,7774,606.85,72.33,28.98,10491.3,57.64
+2207009,Oeiras,Vale do Canindé,sim,38161,986.29,82.67,69.63,17517.1,45.09
+2209104,Santa Cruz do Piauí,Vale do Canindé,sim,5831,778.5,76.11,70.38,11354.3,58.69
+2209377,Santa Rosa do Piauí,Vale do Canindé,sim,4650,716.12,76.17,72.56,11659.6,53.76
+2209500,Santo Inácio do Piauí,Vale do Canindé,sim,3646,761.49,75.64,65.85,12189.8,46.19
+2210805,Simplício Mendes,Vale do Canindé,sim,13870,856.73,83.53,62.57,14987.8,39.42
+2209658,São Francisco de Assis do Piauí,Vale do Canindé,sim,5572,564.56,74.37,33.38,10831.1,61.16
+2209708,São Francisco do Piauí,Vale do Canindé,sim,5392,677.67,72.99,31.7,10869.8,53.6
+2209955,São João da Varjota,Vale do Canindé,sim,4383,606.44,72.33,32.56,9049.7,57.18
+2210979,Tanque do Piauí,Vale do Canindé,sim,2316,955.24,81.07,44.34,15945.2,48.4
+2211704,Wall Ferraz,Vale do Canindé,sim,4059,601.14,71.13,31.51,10932.2,57.33
+2200251,Alagoinha do Piauí,Vale do Rio Guaribas,sim,6819,640.87,66.39,56.02,11116.9,46.37
+2200277,Alegrete do Piauí,Vale do Rio Guaribas,sim,4634,652.29,70.79,65.56,11809.2,47.17
+2200954,Aroeiras do Itaim,Vale do Rio Guaribas,sim,2690,705.46,65.37,13.42,10396.3,52.6
+2201804,Bocaina,Vale do Rio Guaribas,sim,4078,900.37,82.47,43.77,12727.1,38.82
+2202133,Campo Grande do Piauí,Vale do Rio Guaribas,sim,6020,686.67,74.45,39.15,11338.7,46.63
+2203404,Dom Expedito Lopes,Vale do Rio Guaribas,sim,6320,918.12,81.03,59.4,13985.6,42.63
+2204204,Francisco Santos,Vale do Rio Guaribas,sim,8237,882.67,77.49,59.66,11339.4,35.61
+2204303,Fronteiras,Vale do Rio Guaribas,sim,10259,790.71,76.33,70.12,12643.4,45.67
+2204352,Geminiano,Vale do Rio Guaribas,sim,5445,667.92,73.37,27.13,11751.3,64.28
+2205003,Itainópolis,Vale do Rio Guaribas,sim,10790,783.42,71.56,27.28,10290.5,45.39
+2206506,Monsenhor Hipólito,Vale do Rio Guaribas,sim,7577,748.47,73.13,49.27,10978.8,59.03
+2207553,Paquetá,Vale do Rio Guaribas,sim,3813,640.94,65.72,15.5,13211.9,54.0
+2208007,Picos,Vale do Rio Guaribas,sim,83090,1207.78,86.29,79.51,26098.6,31.32
+2208205,Pio IX,Vale do Rio Guaribas,sim,17613,696.71,75.22,33.05,12483.4,60.44
+2209351,Santana do Piauí,Vale do Rio Guaribas,sim,4125,756.73,73.25,46.47,10753.9,40.46
+2209401,Santo Antônio de Lisboa,Vale do Rio Guaribas,sim,5839,764.21,78.85,65.66,14741.4,49.39
+2210938,Sussuapara,Vale do Rio Guaribas,sim,6220,798.91,77.7,51.75,11506.8,49.07
+2210201,São José do Piauí,Vale do Rio Guaribas,sim,6597,717.8,72.57,52.81,10685.2,49.33
+2209856,São João da Canabrava,Vale do Rio Guaribas,sim,4242,801.84,75.21,29.4,11413.7,53.32
+2210300,São Julião,Vale do Rio Guaribas,sim,6025,844.95,72.34,68.23,10330.8,51.52
+2210375,São Luis do Piauí,Vale do Rio Guaribas,sim,2309,627.35,73.55,35.43,10599.4,43.22
+2211506,Vera Mendes,Vale do Rio Guaribas,sim,3185,599.07,68.31,40.5,11627.6,48.85
+2211605,Vila Nova do Piauí,Vale do Rio Guaribas,sim,2935,738.02,73.1,42.73,12714.1,42.35
+2200905,Aroazes,Vale do Sambito,sim,5369,732.79,75.91,64.82,10973.0,48.52
+2201176,Barra D'Alcântara,Vale do Sambito,sim,3995,661.27,78.09,55.19,10693.6,48.24
+2203503,Elesbão Veloso,Vale do Sambito,sim,13607,794.04,75.14,71.69,12763.7,35.64
+2204006,Francinópolis,Vale do Sambito,sim,4505,679.25,70.96,62.8,10877.5,46.95
+2204709,Inhuma,Vale do Sambito,sim,14958,822.11,76.73,50.81,11284.1,44.1
+2204808,Ipiranga do Piauí,Vale do Sambito,sim,9420,708.73,81.87,66.62,9305.1,42.0
+2205599,Lagoa do Sítio,Vale do Sambito,sim,4520,692.81,69.09,39.93,10449.8,66.39
+2206902,Novo Oriente do Piauí,Vale do Sambito,sim,6097,724.29,74.93,55.11,10032.0,43.87
+2208106,Pimenteiras,Vale do Sambito,sim,11341,696.28,72.13,41.42,9860.9,50.97
+2208601,Prata do Piauí,Vale do Sambito,sim,3042,756.31,73.84,82.35,11269.9,61.74
+2209153,Santa Cruz dos Milagres,Vale do Sambito,sim,3435,635.96,76.77,77.38,13648.9,43.32
+2209609,São Félix do Piauí,Vale do Sambito,sim,2842,899.57,77.91,58.44,11740.7,33.6
+2210383,São Miguel da Baixa Grande,Vale do Sambito,sim,2269,668.78,70.82,59.32,13760.2,37.24
+2211308,Valença do Piauí,Vale do Sambito,sim,22279,1059.55,81.96,81.09,14688.0,33.57
+2211407,Várzea Grande,Vale do Sambito,sim,4417,839.8,78.27,64.07,10446.2,48.38
+2201002,Arraial,Vale dos Rios Piauí e Itaueiras,sim,4520,683.68,76.25,56.86,10943.1,53.87
+2201988,Brejo do Piauí,Vale dos Rios Piauí e Itaueiras,sim,3904,662.87,74.17,38.7,11762.8,63.24
+2202307,Canto do Buriti,Vale dos Rios Piauí e Itaueiras,sim,19365,913.41,78.63,60.84,14898.8,52.71
+2203800,Flores do Piauí,Vale dos Rios Piauí e Itaueiras,sim,4414,629.95,74.15,44.06,11291.8,53.96
+2203909,Floriano,Vale dos Rios Piauí e Itaueiras,sim,62036,1223.01,89.8,90.22,24345.8,29.22
+2204105,Francisco Ayres,Vale dos Rios Piauí e Itaueiras,sim,4412,701.6,73.82,48.39,13257.0,49.84
+2205102,Itaueira,Vale dos Rios Piauí e Itaueiras,sim,10323,828.9,78.78,61.71,14706.7,46.27
+2206704,Nazaré do Piauí,Vale dos Rios Piauí e Itaueiras,sim,6665,722.03,76.21,56.55,10655.4,59.43
+2207959,Nova Santa Rita,Vale dos Rios Piauí e Itaueiras,sim,4076,581.67,77.28,21.57,11340.5,61.92
+2207306,Paes Landim,Vale dos Rios Piauí e Itaueiras,sim,4088,709.55,80.42,59.27,11203.8,61.28
+2207355,Pajeú do Piauí,Vale dos Rios Piauí e Itaueiras,sim,3000,907.28,76.64,52.2,14759.3,43.37
+2207850,Pavussu,Vale dos Rios Piauí e Itaueiras,sim,3628,612.34,71.07,51.85,11399.1,72.74
+2207934,Pedro Laurentino,Vale dos Rios Piauí e Itaueiras,sim,2458,630.74,80.25,44.18,13751.4,72.09
+2208874,Ribeira do Piauí,Vale dos Rios Piauí e Itaueiras,sim,4055,710.23,72.86,26.49,57693.2,62.74
+2209005,Rio Grande do Piauí,Vale dos Rios Piauí e Itaueiras,sim,5801,770.9,77.87,72.07,10441.1,60.78
+2210904,Socorro do Piauí,Vale dos Rios Piauí e Itaueiras,sim,4141,569.04,78.55,38.69,10537.8,53.9
+2210102,São José do Peixe,Vale dos Rios Piauí e Itaueiras,sim,3297,840.15,79.69,65.42,13511.7,49.14
+2210391,São Miguel do Fidalgo,Vale dos Rios Piauí e Itaueiras,sim,2829,686.11,77.3,41.07,11630.3,48.99
+2210953,Tamboril do Piauí,Vale dos Rios Piauí e Itaueiras,sim,2949,671.89,73.75,53.1,11433.7,57.95

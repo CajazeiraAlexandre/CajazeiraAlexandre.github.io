@@ -1,0 +1,7 @@
+faixa,populacao_minima,populacao_maxima,municipios,pct_municipios,populacao,pct_populacao,renda_mediana,alfabetizacao_mediana
+até 5 mil,0,4999,1324,23.8,4442756,2.2,1286.1,90.95
+de 5 mil a 20 mil,5000,19999,2536,45.5,27556846,13.6,1046.13,88.66
+de 20 mil a 50 mil,20000,49999,1053,18.9,31959971,15.7,1035.94,89.72
+de 50 mil a 100 mil,50000,99999,338,6.1,23477248,11.6,1394.53,94.41
+de 100 mil a 500 mil,100000,499999,278,5.0,56779163,28.0,1569.96,96.31
+mais de 500 mil,500000,,41,0.7,58864772,29.0,2079.68,97.09
