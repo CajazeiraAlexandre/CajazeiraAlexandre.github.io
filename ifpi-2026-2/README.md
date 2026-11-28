@@ -12,6 +12,7 @@ mão**: cada pasta é a cópia da página de um produto (index.html e README). O
 | [HTML e CSS para layout: caderno de estudos e práticas](https://cajazeiraalexandre.github.io/ifpi-2026-2/caderno-html-css/) | didatico | rascunho (piloto) | `projetos/programacao-web-didatico/produtos/2026-10_caderno-html-css` | 0.2 MB |
 | [Aula 2: as quatro páginas em HTML](https://cajazeiraalexandre.github.io/ifpi-2026-2/projeto-final-aula-2/) | didatico | rascunho (piloto) | `projetos/programacao-web-didatico/produtos/2026-11_aula-2-estrutura-html` | 0.1 MB |
 | [Aula 3: kit da equipe](https://cajazeiraalexandre.github.io/ifpi-2026-2/projeto-final-aula-3/) | didatico | rascunho (piloto) | `projetos/programacao-web-didatico/produtos/2026-11_aula-3-kit-da-equipe` | 0.1 MB |
+| [Aula 4: o site básico, passo a passo](https://cajazeiraalexandre.github.io/ifpi-2026-2/projeto-final-aula-4/) | didatico | rascunho (piloto) | `projetos/programacao-web-didatico/produtos/2026-11_aula-4-passo-a-passo` | 0.1 MB |
 | [Projeto final: um site com várias páginas](https://cajazeiraalexandre.github.io/ifpi-2026-2/projeto-final-web/) | didatico | rascunho (piloto) | `projetos/programacao-web-didatico/produtos/2026-11_projeto-final-orientacoes` | 0.1 MB |
 
 As páginas ficam fora dos buscadores (`noindex`) e contam visitas com o GoatCounter (sem cookies nem dados pessoais).
