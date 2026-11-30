@@ -1490,12 +1490,8 @@ tr[data-cat].em-foco td{font-weight:600}
 </script>
 <script>
 Lab.configurar({"autorUrl": "https://github.com/CajazeiraAlexandre"});
-/* slides_trabalho_final.js — Trabalho final de Tópicos Especiais I (IFPI, 2026.2): cronograma e entregas parciais.
- * Primeira parte (30/11/2026): só o que o professor já decidiu — calendário até 18/12, as cinco etapas com entrega
- * parcial e a entrega final em 12/12. Temas, requisitos e notas entram depois da validação
- * (docs/2026-11-30_trabalho-final-cronograma-e-especificacao.md).
- * Gerado por analise/gerar_slides_trabalho_final.py → produtos/2026-11_visualizacao-de-dados/slides-trabalho-final.html.
- * O motor (navegação, passos, notas) é o dos slides da Aula 3, inserido pelo gerador no lugar da marca MOTOR.
+/* slides_trabalho_final.js — Trabalho final de Tópicos Especiais I (IFPI, 2026.2): orientações, avaliação, cronograma,
+ * etapas com entrega e temas. Gerado por analise/gerar_slides_trabalho_final.py.
  * Navegação: → espaço avançam; ← volta; N notas; F tela cheia; T tema; #todos = todos os slides (imprimir em PDF). */
 (async function () {
   "use strict";
@@ -1556,10 +1552,7 @@ Lab.configurar({"autorUrl": "https://github.com/CajazeiraAlexandre"});
         el("p", { style: "font-size:18px;margin:22px 0 0;color:var(--cor-texto-secundario)" }, el("b", { text: "Apoio: " }), apoio)) };
   }
 
-  // ------------------------------------------------------------ exemplo: o story do professor, etapa por etapa
-  // Textos e números copiados do produto ciencia-e-tecnologia/2026-10_ciencia-e-pos-graduacao (produto.yaml, README,
-  // src/relatorio-cobertura.md, src/propostas-roteiro.md, data/story.json). As duas hipóteses NÃO constam do produto:
-  // foram redigidas para a aula a partir da pergunta-guia registrada nas propostas de roteiro (a validar pelo professor).
+  // ------------------------------------------------------------ exemplo: um story do professor, etapa por etapa
   const CE = () => tok("cor-cat-3"), CAP = base.capturas || {};
   const STORY = "https://cajazeiraalexandre.github.io/pilotos/ciencia-e-pos-graduacao/";
   const FONTE_EX = "Do autor (Alexandre Cajazeira), story “Ciência e pós-graduação no Brasil, governo a governo”, 2026 · dados: MCTI, CAPES, CNPq, Portal da Transparência, IBGE";
@@ -1610,7 +1603,7 @@ Lab.configurar({"autorUrl": "https://github.com/CajazeiraAlexandre"});
 
   const SLIDES = [
     { tipo: "capa", render: (c) => c.append(img("logo-ifpi-srn.png", "Instituto Federal do Piauí, Campus São Raimundo Nonato", ""), el("p", { class: "disc", text: "Tópicos Especiais · Ciência de dados · Trabalho final" }), el("h1", { text: "Construindo uma narrativa guiada por dados" }), el("p", { class: "sub", text: "Orientações e cronograma dos projetos finais" }), el("p", { class: "autor", text: "Prof. Me. Alexandre Ribeiro Cajazeira Ramos · IFPI — Campus São Raimundo Nonato" })),
-      notas: "Abertura. O trabalho final é um data storytelling individual. Hoje: o cronograma até a apresentação e o que se entrega em cada etapa. Os temas vêm no fim; os requisitos detalhados da página final, depois." },
+      notas: "Abertura. O trabalho final é um data storytelling individual. Hoje: o cronograma até a apresentação e o que se entrega em cada etapa. Em seguida: a visão geral do projeto e como ele será avaliado; os temas vêm no fim." },
     { chapeu: "Trabalho final", titulo: "O fluxo de trabalho com dados, do problema à história", passos: 1,
       notas: "O trabalho percorre todas as etapas do fluxo de trabalho com dados que a disciplina estudou: definir o problema e as hipóteses, obter e checar os dados, analisar com as medidas de localização e de dispersão, e comunicar os achados em visualizações, numa narrativa. É individual. O produto final é uma página publicada, que pode ter gráficos do Flourish embutidos. Cada etapa tem uma aula e uma entrega: ninguém descobre no fim que errou no começo.",
       render: (c) => {
@@ -1687,7 +1680,7 @@ Lab.configurar({"autorUrl": "https://github.com/CajazeiraAlexandre"});
       render: (c) => c.append(el("div", { class: "tres" },
         bloco("Em sala", lista(["completar os gráficos e os textos, na ordem do roteiro", "escrever a parte final: dados e método", "publicar a página", "submeter, antes do fim da aula"], 22), C2()),
         bloco("Você entrega", el("div", {}, el("p", { style: `font-size:25px;font-weight:800;margin:0 0 2px;color:${C2()}`, text: "Entrega final" }), el("p", { style: "font-size:18px;font-weight:700;margin:0 0 10px;color:var(--cor-texto)", text: "sáb 12/12, na própria aula" }), lista(["o endereço da página publicada", "o notebook com os dados, a checagem e a análise", "o formulário de entrega"], 19)), C2()),
-        bloco("Lembre", lista(["é a entrega de todos: não há outra data", "a página pode ter gráficos do Flourish embutidos", "os requisitos detalhados da página serão apresentados nas próximas aulas"], 19), "var(--cor-borda)"))) },
+        bloco("Lembre", lista(["é a entrega de todos: não há outra data", "a página pode ter gráficos do Flourish embutidos", "o que a página precisa ter está nos critérios de avaliação"], 19), "var(--cor-borda)"))) },
     { chapeu: "Trabalho final", titulo: "A última semana: apresentações e provas", passos: 1,
       notas: "Segunda 14/12: todas as apresentações, nas duas aulas. Cada aluno conta a história pela página e explica as escolhas: roteiro, gráficos, transições, formato e limites, como na atividade dos kits. Terça 15/12: recuperação e prova. Sexta 18/12: prova final.",
       render: (c) => c.append(el("div", { class: "tres" }, ...[["seg 14/12", "Apresentações", "todas, nas duas aulas; a história contada pela página e as escolhas explicadas", C2()], ["ter 15/12", "Recuperação / prova", "uma aula", "var(--cor-texto-secundario)"], ["sex 18/12", "Prova final", "duas aulas", "var(--cor-texto-secundario)"]]
