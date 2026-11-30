@@ -8,7 +8,7 @@ Subpasta `cultura/` (Cultura: fomento e políticas culturais): página própria 
 
 | Produto | Tipo | Situação | Origem no laboratório | Tamanho |
 |---|---|---|---|---|
-| [Ciência e pós-graduação no Brasil, governo a governo](https://cajazeiraalexandre.github.io/pilotos/ciencia-e-pos-graduacao/) | story | publicado | `projetos/ciencia-e-tecnologia/produtos/2026-10_ciencia-e-pos-graduacao` | 0.9 MB |
+| [Ciência e pós-graduação no Brasil, governo a governo](https://cajazeiraalexandre.github.io/pilotos/ciencia-e-pos-graduacao/) | story | publicado | `projetos/ciencia-e-tecnologia/produtos/2026-10_ciencia-e-pos-graduacao` | 1.0 MB |
 | [A Lei Paulo Gustavo chegou a todo o país; o dinheiro, nem tanto](https://cajazeiraalexandre.github.io/pilotos/cultura/lpg-onde-chegou/) | story | rascunho | `projetos/cultura/produtos/2026-10_lpg-onde-chegou` | 1.9 MB |
 | [Um Ponto de Cultura a cada 20 mil habitantes](https://cajazeiraalexandre.github.io/pilotos/cultura/meta4-pontos-de-cultura/) | story | rascunho | `projetos/cultura/produtos/2026-10_meta4-pontos-de-cultura` | 1.6 MB |
 | [O que o fomento à cultura levou à sua cidade](https://cajazeiraalexandre.github.io/pilotos/cultura/fomento-na-sua-cidade/) | story | rascunho | `projetos/cultura/produtos/2026-10_qual-o-impacto-imediato-das-politicas-de` | 43.0 MB |

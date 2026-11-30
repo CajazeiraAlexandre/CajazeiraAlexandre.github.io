@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trabalho final: temas</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--lar:#c9501c}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--lar:#ff8a57}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:38px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+h3{font-size:20px;line-height:1.25;margin:0 0 8px}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul);overflow-wrap:anywhere}
+ul,ol{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+.etapa{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.barra{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;align-items:center}
+.barra a,.barra button{font:inherit;font-size:14px;padding:5px 14px;border:1px solid var(--borda);border-radius:999px;text-decoration:none;background:var(--sup);color:var(--azul);cursor:pointer}
+.barra button{font-weight:700;border-color:var(--azul);background:var(--azul);color:#fff}
+.regras{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:14px 18px}
+ol.indice{columns:2;column-gap:32px;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 18px 10px 40px}
+@media (max-width:640px){ol.indice{columns:1}}
+article{background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:16px 18px;margin:0 0 16px}
+.grupo{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--azul);margin:0 0 2px}
+.n{display:inline-block;min-width:34px;font-weight:800;color:var(--verde)}
+.prob{font-size:18px}
+.cruz{background:var(--marca);border-radius:8px;padding:8px 12px}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+#ctrl{display:none}
+/* ---- modo apresentação: um bloco por tela ---- */
+body.ap{overflow:hidden}
+body.ap main{max-width:none;padding:0}
+body.ap main>*{display:none}
+body.ap .tela.atual{display:block;position:fixed;inset:0;margin:0;border:0;border-radius:0;padding:3.5vh 7vw 8vh;overflow:auto;background:var(--fundo);font-size:clamp(15px,1.62vw,27px);line-height:1.38}
+body.ap header.tela.atual,body.ap section.tela.atual{padding-top:14vh}
+body.ap .tela.atual h1{font-size:2em} body.ap .tela.atual h2{font-size:1.5em;border:0;margin:0 0 .5em;padding:0}
+body.ap .tela.atual h3{font-size:1.55em;margin-bottom:.45em}
+body.ap .tela.atual .grupo,body.ap .tela.atual .etapa{font-size:.6em}
+body.ap .tela.atual .prob{font-size:1.12em}
+body.ap .tela.atual p{margin-bottom:.5em} body.ap .tela.atual li{margin-bottom:.2em}
+body.ap .tela.atual .barra{display:none}
+body.ap ol.indice.atual{columns:2;padding-left:9vw;list-style-position:outside}
+body.ap #ctrl{display:flex;position:fixed;left:0;right:0;bottom:0;gap:14px;align-items:center;justify-content:space-between;padding:8px 18px;background:var(--sup);border-top:1px solid var(--borda);font-size:15px;z-index:5}
+#ctrl button{font:inherit;padding:4px 14px;border:1px solid var(--borda);border-radius:8px;background:var(--fundo);color:var(--texto);cursor:pointer}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<header class="tela">
+<p class="etapa">Tópicos Especiais I · trabalho final</p>
+<h1>Temas do trabalho final: 18 problemas para investigar com dados</h1>
+<p class="sec">Cada tema é um ponto de partida. Ele traz a situação, o problema, as bases para começar e os cuidados. A pergunta, as hipóteses, a unidade de análise, o recorte e o indicador são escolhas suas: é a Etapa 1 do trabalho, feita na aula de terça, 01/12.</p>
+<div class="barra"><button id="apresentar" type="button">▶ Apresentar</button><a href="slides-trabalho-final.html">Cronograma e entregas (slides)</a><a href="modelo-trabalho-final.html">Modelo de entrega</a></div>
+</header>
+
+<section class="tela">
+<h2>Como funciona</h2>
+<div class="regras"><ul>
+<li><b>Um tema por aluno.</b> Cada tema fica com uma pessoa só, pactuado em sala com o professor.</li>
+<li><b>Tema fora da lista</b> só depois de apresentado ao professor e validado por ele.</li>
+<li><b>Todo tema pede o cruzamento de pelo menos duas bases</b>, de fontes diferentes, juntadas por uma chave (município, escola, curso, clube, ano). Você baixa as bases do órgão que as publica (IBGE, INEP, TSE…), não de cópias de terceiros, e registra o endereço do arquivo e a data.</li>
+<li><b>Todos os temas valem o mesmo.</b> Não há tema fácil ou difícil na avaliação.</li>
+<li><b>Não reproduza os materiais da disciplina.</b> O trabalho que apenas repetir achados, problemas ou bases dos materiais e das atividades anteriores pode ser penalizado.</li>
+<li><b>Descreva, não julgue.</b> Em temas de eleição, violência e gasto público, diga o que os dados mostram, sem juízo partidário.</li>
+<li><b>As perguntas de cada tema são provocações, não o seu trabalho.</b> Você pode usar uma delas, juntar duas ou formular outra.</li>
+</ul></div>
+</section>
+
+<h2>Os temas</h2>
+<ol class="indice tela"><li><a href="#t1">O que cobre o chão em volta do Parque</a></li><li><a href="#t2">Quando e onde queima</a></li><li><a href="#t3">As escolas do território</a></li><li><a href="#t4">Como o território votou em 2026</a></li><li><a href="#t5">Quem oferece graduação a distância</a></li><li><a href="#t6">O gasto federal com educação, descontada a inflação</a></li><li><a href="#t7">Violência letal no Nordeste</a></li><li><a href="#t8">O retrato do Censo 2022 na sua região</a></li><li><a href="#t9">O que anda junto com os pontos no Brasileirão</a></li><li><a href="#t10">Quem enche o estádio no Brasileirão</a></li><li><a href="#t11">Quadra na escola: onde se pratica esporte</a></li><li><a href="#t12">Onde há cinema</a></li><li><a href="#t13">Vacinação infantil nos municípios do Piauí</a></li><li><a href="#t14">Rebanhos, lavouras e mel no semiárido</a></li><li><a href="#t15">Emendas parlamentares nos municípios</a></li><li><a href="#t16">Internet no interior do Piauí</a></li><li><a href="#t17">Energia solar nos telhados</a></li><li><a href="#t18">Dengue nos municípios</a></li></ol>
+<article class="tela" id="t1"><p class="grupo">Território Serra da Capivara · tema 1 de 18</p><h3><span class="n">1</span> O que cobre o chão em volta do Parque</h3>
+<p>O Parque Nacional da Serra da Capivara é uma ilha de vegetação protegida cercada por municípios onde a pecuária, a lavoura e a extração de lenha avançaram em ritmos diferentes. O MapBiomas mede, ano a ano desde 1985, quanto de cada município é vegetação nativa, pastagem, agricultura ou área urbana; o IBGE conta os rebanhos e a área plantada.</p>
+<p class="prob"><b>Problema.</b> A perda de vegetação nativa no entorno do Parque acompanha o crescimento dos rebanhos e das lavouras, ou há municípios que perderam vegetação sem que a produção crescesse?</p>
+<p><b>Bases para começar.</b> <a href="https://brasil.mapbiomas.org/estatisticas/">MapBiomas (área por classe, município × ano)</a>; <a href="https://sidra.ibge.gov.br/pesquisa/ppm/tabelas">Pesquisa da Pecuária Municipal</a> e Produção Agrícola Municipal (SIDRA/IBGE); lista dos municípios do território.</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> Só a cobertura do solo diz quanto se perdeu; só a pecuária diz quanto se produziu. A pergunta pede as duas, no mesmo município e no mesmo período.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Onde o rebanho mais cresceu, a vegetação mais caiu?</li><li>Há município em que a pastagem aumentou e o rebanho não?</li><li>O ritmo mudou depois de anos de seca?</li></ul>
+<p><b>Cuidados.</b> Usar uma coleção só do MapBiomas; comparar proporção da área do município, não hectares; pastagem medida por satélite e rebanho declarado não são a mesma coisa.</p></article><article class="tela" id="t2"><p class="grupo">Território Serra da Capivara · tema 2 de 18</p><h3><span class="n">2</span> Quando e onde queima</h3>
+<p>A Caatinga queima na seca, e o fogo é usado para limpar roça e pasto. O INPE registra cada foco de calor detectado por satélite, com data e município; o MapBiomas diz, ano a ano, o que cobre o chão de cada município.</p>
+<p class="prob"><b>Problema.</b> O fogo no território tem época certa e se concentra onde há mais pasto e lavoura, ou queima também onde a vegetação nativa domina?</p>
+<p><b>Bases para começar.</b> <a href="https://terrabrasilis.dpi.inpe.br/queimadas/portal/">Focos de calor do INPE (BDQueimadas)</a>; <a href="https://brasil.mapbiomas.org/estatisticas/">MapBiomas (cobertura por município)</a>.</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> Os focos dizem quando e onde; a cobertura do solo diz o que havia ali. Sem juntar, só se conta fogo.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Há meses do fogo, e eles são os mesmos todo ano?</li><li>Municípios com mais pastagem têm mais focos por km²?</li><li>Os municípios que mais perderam vegetação são os que mais queimam?</li></ul>
+<p><b>Cuidados.</b> Foco de calor não é incêndio nem área queimada; comparar anos só com o satélite de referência; usar uma coleção só do MapBiomas e comparar por km², não por total.</p></article><article class="tela" id="t3"><p class="grupo">Território Serra da Capivara · tema 3 de 18</p><h3><span class="n">3</span> As escolas do território</h3>
+<p>O INEP publica, por escola, o IDEB, as taxas de aprovação, reprovação e abandono, a distorção idade-série, o nível socioeconômico dos alunos e, no Censo Escolar, a infraestrutura (biblioteca, internet, laboratório). No território convivem escolas rurais e urbanas, municipais e estaduais, grandes e muito pequenas.</p>
+<p class="prob"><b>Problema.</b> As diferenças de resultado entre as escolas do território acompanham o nível socioeconômico dos alunos, a infraestrutura da escola ou a localização, e que escolas fogem do esperado?</p>
+<p><b>Bases para começar.</b> INEP: <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/ideb/resultados">IDEB e taxas de rendimento por escola</a>; INSE; <a href="https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar">Censo Escolar</a> (infraestrutura e localização).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O resultado está numa base, as condições em outras duas. Juntar pelo código da escola é o que permite dizer quais escolas vão melhor ou pior do que as condições fariam esperar.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Escolas com alunos de nível socioeconômico parecido têm resultados parecidos?</li><li>O abandono é maior nas rurais?</li><li>Que escolas se destacam apesar das condições?</li></ul>
+<p><b>Cuidados.</b> Escolas pequenas ficam sem IDEB (a ausência não é aleatória); cada taxa vale para uma etapa; as bases têm anos de referência diferentes.</p></article><article class="tela" id="t4"><p class="grupo">Território Serra da Capivara · tema 4 de 18</p><h3><span class="n">4</span> Como o território votou em 2026</h3>
+<p>O TSE publica o resultado por seção, o eleitorado por local de votação (com idade, escolaridade e sexo) e o endereço de cada local. No território há locais urbanos e rurais, seções grandes e pequenas, e um segundo turno para comparar com o primeiro.</p>
+<p class="prob"><b>Problema.</b> O comparecimento varia dentro do território conforme o perfil do eleitorado de cada local de votação, e o que mudou entre o primeiro e o segundo turno?</p>
+<p><b>Bases para começar.</b> <a href="https://dadosabertos.tse.jus.br/">Portal de dados abertos do TSE</a>: resultados por seção; perfil do eleitorado por seção; Censo 2022 (SIDRA).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O resultado diz quantos votaram; o perfil do eleitorado diz quem estava apto ali. O comparecimento só se explica juntando as duas tabelas pela seção.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Seções com eleitorado mais velho comparecem menos?</li><li>Locais da zona rural perdem mais eleitores no segundo turno?</li><li>A abstenção se concentra em poucas seções?</li></ul>
+<p><b>Cuidados.</b> Comparecimento sobre eleitores aptos; seções agregadas mudam de um turno para o outro; voto facultativo para parte do eleitorado. Descrever, sem adjetivo partidário.</p></article><article class="tela" id="t5"><p class="grupo">Piauí, Nordeste e Brasil · tema 5 de 18</p><h3><span class="n">5</span> Quem oferece graduação a distância</h3>
+<p>A educação a distância passou a ter a maior parte dos ingressantes do ensino superior privado. O Censo da Educação Superior traz cursos, matrículas, concluintes e instituições; o ENADE avalia os cursos.</p>
+<p class="prob"><b>Problema.</b> A expansão da EAD concentrou a graduação em poucas instituições e cursos, e os cursos a distância concluem e são avaliados de forma diferente dos presenciais?</p>
+<p><b>Bases para começar.</b> <a href="https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-da-educacao-superior">Censo da Educação Superior (INEP)</a>; indicadores de qualidade da educação superior (ENADE e Conceito Preliminar de Curso, INEP).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O Censo diz quantos estudam e onde; os indicadores de qualidade dizem como os cursos foram avaliados. Comparar modalidades pede as duas bases, juntas pelo código do curso.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Quantas instituições respondem pela maior parte das matrículas a distância?</li><li>A razão entre concluintes e ingressantes difere entre as modalidades?</li><li>No mesmo curso, a nota muda com a modalidade?</li></ul>
+<p><b>Cuidados.</b> Matrícula não é ingresso nem conclusão; o curso a distância fica registrado na sede, não no polo; nem todo curso é avaliado todo ano.</p></article><article class="tela" id="t6"><p class="grupo">Piauí, Nordeste e Brasil · tema 6 de 18</p><h3><span class="n">6</span> O gasto federal com educação, descontada a inflação</h3>
+<p>O Portal da Transparência mostra quanto a União empenhou e pagou, ano a ano, em cada ação da função Educação. Em valores correntes, quase tudo parece crescer; ao mesmo tempo, o número de alunos das redes federais também mudou.</p>
+<p class="prob"><b>Problema.</b> O que de fato cresceu e o que encolheu no gasto federal com educação quando se desconta a inflação e se divide pelo número de alunos atendidos?</p>
+<p><b>Bases para começar.</b> <a href="https://portaldatransparencia.gov.br/">Portal da Transparência</a> (despesa por função, subfunção e ação); <a href="https://sidra.ibge.gov.br/tabela/1737">IPCA (SIDRA)</a>; matrículas (Censo da Educação Superior e <a href="https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar">Censo Escolar</a>, INEP).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O valor só é comparável no tempo com o IPCA, e só vira “gasto por aluno” com as matrículas do INEP: três bases para uma frase.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>O que muda quando se desconta a inflação?</li><li>O gasto por aluno acompanhou a expansão das matrículas?</li><li>A distância entre empenhar e pagar varia de um ano para o outro?</li></ul>
+<p><b>Cuidados.</b> Empenhado, liquidado e pago são coisas diferentes; o ano corrente está incompleto; nem toda ação tem um “aluno” como denominador.</p></article><article class="tela" id="t7"><p class="grupo">Piauí, Nordeste e Brasil · tema 7 de 18</p><h3><span class="n">7</span> Violência letal no Nordeste</h3>
+<p>O Ministério da Justiça publica, por município e mês, ocorrências e vítimas registradas pelas polícias estaduais; o Ministério da Saúde registra as mortes por agressão no sistema de mortalidade. As duas contagens nem sempre coincidem.</p>
+<p class="prob"><b>Problema.</b> Onde se concentra a violência letal no Nordeste, isso mudou, e as duas fontes oficiais contam a mesma história?</p>
+<p><b>Bases para começar.</b> <a href="https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2022-e-2023">Sinesp (MJSP)</a>; mortes por agressão no SIM/DATASUS (ou Atlas da Violência, no <a href="http://www.ipeadata.gov.br/">Ipeadata</a>); população (Censo 2022 e estimativas do IBGE).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> A taxa por 100 mil pede a população; e a comparação entre a polícia e a saúde, feita município a município, é a própria checagem do trabalho.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>As capitais perderam peso para o interior?</li><li>Municípios médios têm taxas mais altas que as metrópoles?</li><li>Onde as duas fontes mais divergem?</li></ul>
+<p><b>Cuidados.</b> Subnotificação e mudanças de registro fazem parte da história; em municípios pequenos, poucos casos mudam muito a taxa; local de ocorrência não é local de residência. Tema sensível.</p></article><article class="tela" id="t8"><p class="grupo">Piauí, Nordeste e Brasil · tema 8 de 18</p><h3><span class="n">8</span> O retrato do Censo 2022 na sua região</h3>
+<p>O Censo 2022 publicou, por município, idade, cor ou raça, religião, urbanização, renda e condições dos domicílios. O Censo 2010 permite ver o que mudou em doze anos.</p>
+<p class="prob"><b>Problema.</b> Que municípios da região mais mudaram entre 2010 e 2022, e o envelhecimento e a perda de população andam junto com a renda e a urbanização?</p>
+<p><b>Bases para começar.</b> <a href="https://sidra.ibge.gov.br/pesquisa/censo-demografico/demografico-2022/inicial">Censo 2022 e Censo 2010 no SIDRA</a> (IBGE).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> Um censo é um retrato; a pergunta é sobre mudança. É preciso alinhar os dois censos município a município (inclusive os que foram criados ou mudaram de limite).</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Quais municípios perderam população?</li><li>Onde a proporção de idosos mais cresceu?</li><li>Municípios que encolheram são mais pobres ou mais rurais?</li></ul>
+<p><b>Cuidados.</b> Categorias e perguntas mudaram entre os censos; municípios pequenos oscilam muito em percentual.</p></article><article class="tela" id="t9"><p class="grupo">Esporte · tema 9 de 18</p><h3><span class="n">9</span> O que anda junto com os pontos no Brasileirão</h3>
+<p>Todo ano se discute se o dinheiro compra títulos. Há resultados oficiais por rodada, estimativas de valor de mercado dos elencos e demonstrações financeiras publicadas pelos próprios clubes.</p>
+<p class="prob"><b>Problema.</b> O desempenho dos clubes na Série A acompanha o dinheiro (valor do elenco, receita), e que clubes fazem mais ou menos pontos do que o dinheiro faria esperar?</p>
+<p><b>Bases para começar.</b> <a href="https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a">Tabelas da CBF</a>; <a href="https://basedosdados.org/">Base dos Dados</a> (partidas e valores de elenco); demonstrações financeiras dos clubes.</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> Os pontos estão numa base e o dinheiro em outra; a pergunta só existe juntando as duas por clube e temporada.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Quem tem o elenco mais caro faz mais pontos?</li><li>A relação é igual em todas as temporadas?</li><li>Jogar em casa pesa mais para clubes de menor orçamento?</li></ul>
+<p><b>Cuidados.</b> Valor de mercado é estimativa, não é folha nem receita: dizer o que cada número mede; comparar temporadas por pontos por jogo; clubes que sobem e descem têm poucos anos na série.</p></article><article class="tela" id="t10"><p class="grupo">Esporte · tema 10 de 18</p><h3><span class="n">10</span> Quem enche o estádio no Brasileirão</h3>
+<p>A CBF publica o boletim financeiro de cada jogo, com público pagante, renda e preço médio do ingresso. A tabela do campeonato dá a posição de cada clube rodada a rodada; os estádios têm capacidades muito diferentes.</p>
+<p class="prob"><b>Problema.</b> O público nos estádios acompanha o desempenho do time, o preço do ingresso ou o tamanho da cidade, e que clubes enchem o estádio mesmo quando vão mal?</p>
+<p><b>Bases para começar.</b> Boletins financeiros e tabelas da CBF (ou a compilação na <a href="https://basedosdados.org/">Base dos Dados</a>); capacidade dos estádios (Cadastro Nacional de Estádios, CBF); população dos municípios (IBGE).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O público está numa base, a classificação em outra e a capacidade numa terceira: “taxa de ocupação” e “público conforme a fase do time” só existem juntando as três por clube e por jogo.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Time na parte de cima da tabela leva mais gente?</li><li>Ingresso mais caro esvazia o estádio?</li><li>Clássicos e jogos de fim de campeonato fogem do padrão?</li><li>A ocupação é maior em cidades menores?</li></ul>
+<p><b>Cuidados.</b> Público pagante não é público presente; jogos com portões fechados ou em outro estádio distorcem a média; o preço médio mistura setores e meia-entrada.</p></article><article class="tela" id="t11"><p class="grupo">Esporte · tema 11 de 18</p><h3><span class="n">11</span> Quadra na escola: onde se pratica esporte</h3>
+<p>O Censo Escolar registra, escola por escola, se há quadra de esportes (coberta ou descoberta), pátio e outros espaços, além da rede, da localização e do número de alunos. O INEP também publica o nível socioeconômico dos alunos de cada escola.</p>
+<p class="prob"><b>Problema.</b> O acesso a quadra de esportes nas escolas do Piauí acompanha a rede, a localização e o nível socioeconômico dos alunos, e que parte dos alunos estuda em escola sem quadra?</p>
+<p><b>Bases para começar.</b> <a href="https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar">Censo Escolar</a> (INEP): infraestrutura e matrículas por escola; <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/indicadores-educacionais/nivel-socioeconomico">INSE por escola</a> (INEP); população dos municípios (Censo 2022).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> A infraestrutura diz se a escola tem quadra; as matrículas dizem quantos alunos isso alcança; o INSE diz quem são esses alunos. Contar escolas e contar alunos dão respostas diferentes.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Escolas rurais têm menos quadras que as urbanas?</li><li>A rede estadual está à frente da municipal?</li><li>Alunos de nível socioeconômico mais baixo estudam mais em escolas sem quadra?</li><li>O território fica acima ou abaixo do estado?</li></ul>
+<p><b>Cuidados.</b> Ter quadra não é ter aula de educação física; contar por aluno, não só por escola; o INSE não cobre todas as escolas.</p></article><article class="tela" id="t12"><p class="grupo">Cultura · tema 12 de 18</p><h3><span class="n">12</span> Onde há cinema</h3>
+<p>A Ancine mantém o cadastro de salas de exibição e os dados de público e renda dos filmes lançados. A maioria dos municípios brasileiros não tem sala de cinema.</p>
+<p class="prob"><b>Problema.</b> A presença de salas de cinema acompanha a população e a renda dos municípios, e que municípios grandes ou ricos continuam sem sala?</p>
+<p><b>Bases para começar.</b> <a href="https://dados.ancine.gov.br/dados-abertos/">Dados abertos da Ancine</a> (salas e complexos por município; filmes lançados); população e rendimento (Censo 2022, SIDRA).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O cadastro diz onde há sala; o Censo diz quanta gente e quanta renda há em cada município. “Vazio de cinema” é a diferença entre os dois.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Acima de que tamanho quase todo município tem sala?</li><li>Que municípios fogem da regra, para mais e para menos?</li><li>Como o Nordeste e o Piauí ficam em salas por habitante?</li></ul>
+<p><b>Cuidados.</b> Complexo não é sala; o cadastro tem data de referência; município sem sala pode estar ao lado de um que tem.</p></article><article class="tela" id="t13"><p class="grupo">Piauí, Nordeste e Brasil · tema 13 de 18</p><h3><span class="n">13</span> Vacinação infantil nos municípios do Piauí</h3>
+<p>O Ministério da Saúde publica a cobertura vacinal por município, vacina e ano. Depois de anos de queda no país, discute-se se a cobertura se recuperou e onde. A cobertura da atenção básica (equipes de Saúde da Família) também é publicada por município.</p>
+<p class="prob"><b>Problema.</b> A cobertura vacinal infantil caiu e voltou por igual nos municípios do Piauí, e a recuperação acompanha a cobertura da atenção básica e o tamanho do município?</p>
+<p><b>Bases para começar.</b> DATASUS/Programa Nacional de Imunizações (cobertura por município e vacina); e-Gestor da Atenção Básica (cobertura da Saúde da Família); Censo 2022.</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> A vacinação está numa base, a estrutura de saúde em outra e o tamanho do município numa terceira; a segunda metade da pergunta precisa das três.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>A queda foi maior em municípios pequenos ou grandes?</li><li>Onde a Saúde da Família cobre mais gente, a vacinação se recuperou antes?</li><li>Todas as vacinas seguiram a mesma trajetória?</li></ul>
+<p><b>Cuidados.</b> Cobertura acima de 100% existe (o denominador é estimado); houve troca de sistema de registro; cada vacina tem meta própria.</p></article><article class="tela" id="t14"><p class="grupo">Território Serra da Capivara · tema 14 de 18</p><h3><span class="n">14</span> Rebanhos, lavouras e mel no semiárido</h3>
+<p>O IBGE publica todo ano, por município, o tamanho dos rebanhos, a produção de mel e leite e a área e a produção das lavouras. O Censo Agropecuário de 2017 diz quantos estabelecimentos são de agricultura familiar.</p>
+<p class="prob"><b>Problema.</b> O que o território produz mudou nas últimas duas décadas, e os municípios com mais agricultura familiar seguiram o mesmo caminho dos demais?</p>
+<p><b>Bases para começar.</b> <a href="https://sidra.ibge.gov.br/pesquisa/ppm/tabelas">Pesquisa da Pecuária Municipal</a> e Produção Agrícola Municipal (SIDRA/IBGE); Censo Agropecuário 2017 (SIDRA); IPCA.</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> As pesquisas anuais dizem o que se produziu; o Censo Agropecuário diz quem produz. Comparar trajetórias por tipo de município pede as duas bases.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Caprinos e ovinos ganharam espaço sobre bovinos?</li><li>A produção de mel cresceu em valor real?</li><li>Municípios de agricultura familiar diversificaram mais?</li></ul>
+<p><b>Cuidados.</b> Valor da produção está em reais correntes; estimativas municipais são revisadas; o Censo Agropecuário é de 2017 e as séries vão além.</p></article><article class="tela" id="t15"><p class="grupo">Piauí, Nordeste e Brasil · tema 15 de 18</p><h3><span class="n">15</span> Emendas parlamentares nos municípios</h3>
+<p>O Portal da Transparência registra, emenda por emenda, o autor, o tipo, o valor e a localidade beneficiada. O TSE publica o resultado das eleições por município; o Censo, a população e a renda.</p>
+<p class="prob"><b>Problema.</b> Como as emendas se distribuem entre os municípios do Piauí: acompanham a população e a renda, ou outra lógica?</p>
+<p><b>Bases para começar.</b> <a href="https://portaldatransparencia.gov.br/">Portal da Transparência</a> (emendas parlamentares); população e rendimento (Censo 2022); IPCA; opcionalmente, resultados eleitorais por município (TSE).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O valor só vira “por habitante” com o Censo, só se compara no tempo com o IPCA, e só se relaciona com a necessidade com a renda do município.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Municípios pequenos recebem mais por habitante?</li><li>Os mais pobres recebem mais?</li><li>A distribuição mudou com os tipos de emenda?</li></ul>
+<p><b>Cuidados.</b> Nem toda emenda tem município identificado; empenhado não é pago; descrever sem juízo sobre parlamentares ou partidos.</p></article><article class="tela" id="t16"><p class="grupo">Tecnologia e energia · tema 16 de 18</p><h3><span class="n">16</span> Internet no interior do Piauí</h3>
+<p>A Anatel publica, mês a mês e por município, quantos acessos de banda larga fixa existem, com a tecnologia (fibra, rádio, cabo), a velocidade e a prestadora, e também a densidade de acessos. O Censo 2022 dá a população, os domicílios e a renda de cada município.</p>
+<p class="prob"><b>Problema.</b> O acesso à banda larga fixa acompanha a renda e o tamanho dos municípios do Piauí, e que municípios ficam à frente ou para trás do que a renda faria esperar?</p>
+<p><b>Bases para começar.</b> <a href="https://informacoes.anatel.gov.br/paineis/acessos/banda-larga-fixa">Acessos de banda larga fixa por município (Anatel, dados abertos)</a>; população, domicílios e rendimento (Censo 2022, SIDRA).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> A Anatel diz quantos acessos há em cada município; só com o Censo isso vira “acessos por domicílio” e se compara com a renda.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Onde a renda é maior, há mais acessos por domicílio?</li><li>A fibra chegou primeiro aos municípios maiores?</li><li>Pequenas prestadoras respondem por que parte dos acessos no interior?</li></ul>
+<p><b>Cuidados.</b> O arquivo completo da Anatel tem cerca de 1 GB compactado: baixe no Colab e leia só o arquivo de densidade ou o do ano que interessa, filtrando o Piauí; acesso é contrato, não pessoa; internet pelo celular não entra nessa base.</p></article><article class="tela" id="t17"><p class="grupo">Tecnologia e energia · tema 17 de 18</p><h3><span class="n">17</span> Energia solar nos telhados</h3>
+<p>A ANEEL publica a relação de todos os sistemas de micro e minigeração distribuída do país (na prática, quase todos de energia solar), com município, data de conexão, potência instalada e classe de consumo (residencial, comercial, rural). O Censo 2022 dá a população, os domicílios e a renda.</p>
+<p class="prob"><b>Problema.</b> A geração solar em casas, comércios e propriedades rurais cresceu por igual nos municípios do Piauí, ou se concentra onde a renda é maior?</p>
+<p><b>Bases para começar.</b> <a href="https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida">Relação de empreendimentos de geração distribuída (ANEEL, dados abertos)</a>; população, domicílios e rendimento (Censo 2022, SIDRA).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> A ANEEL diz quantos sistemas e quanta potência há em cada município; só com o Censo isso vira “sistemas por mil domicílios” e se compara com a renda.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>Municípios mais ricos têm mais sistemas por domicílio?</li><li>Em que ano a instalação acelerou, e onde primeiro?</li><li>No interior, pesa mais o residencial, o comercial ou o rural?</li></ul>
+<p><b>Cuidados.</b> O arquivo da ANEEL tem cerca de 1,6 GB depois de descompactado: leia no Colab só as colunas necessárias e filtre o Piauí; potência instalada não é energia gerada; a data é a de conexão do sistema.</p></article><article class="tela" id="t18"><p class="grupo">Piauí, Nordeste e Brasil · tema 18 de 18</p><h3><span class="n">18</span> Dengue nos municípios</h3>
+<p>O Ministério da Saúde publica as notificações de dengue por município e por mês, de 2014 em diante. Os surtos não atingem todos os municípios do mesmo jeito nem nos mesmos anos. O Censo 2022 dá a população, a urbanização e as condições de saneamento.</p>
+<p class="prob"><b>Problema.</b> Os casos de dengue nos municípios do Piauí acompanham o tamanho da cidade, a urbanização e o saneamento, e os anos de surto são os mesmos em todo o estado?</p>
+<p><b>Bases para começar.</b> <a href="https://datasus.saude.gov.br/acesso-a-informacao/doencas-e-agravos-de-notificacao-de-2007-em-diante-sinan/">Notificações de dengue por município (SINAN, no TabNet do DATASUS)</a>; população, urbanização e saneamento dos domicílios (Censo 2022, SIDRA).</p>
+<p class="cruz"><b>Por que cruzar as bases.</b> O SINAN dá o número de casos; só com a população do Censo isso vira taxa por 100 mil habitantes, e só com as condições dos domicílios se compara com o saneamento.</p>
+<p><b>Perguntas para provocar hipóteses.</b></p><ul><li>As maiores taxas estão nas cidades maiores ou nas menores?</li><li>Onde falta coleta de lixo ou rede de água, a taxa é maior?</li><li>Em que meses os casos se concentram, e isso muda de um ano para o outro?</li></ul>
+<p><b>Cuidados.</b> Notificação não é caso confirmado; município de notificação não é o de residência (escolha um e diga qual); subnotificação varia entre municípios; relação entre municípios não prova causa.</p></article>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026. As bases indicadas são pontos de partida: confira o endereço do arquivo, a data e a cobertura antes de usar.</footer>
+</main>
+<div id="ctrl"><span><button id="ant" type="button" aria-label="Tela anterior">←</button> <button id="prox" type="button" aria-label="Próxima tela">→</button> <span id="pos"></span></span><span class="sec">setas ou espaço avançam · Esc sai</span><span><button id="tela-cheia" type="button">Tela cheia</button> <button id="sair" type="button">Sair</button></span></div>
+<script>
+(function () {
+  const telas = [...document.querySelectorAll(".tela")], pos = document.getElementById("pos");
+  let i = 0;
+  function mostrar(k) {
+    i = Math.max(0, Math.min(telas.length - 1, k));
+    telas.forEach((t, j) => t.classList.toggle("atual", j === i));
+    pos.textContent = (i + 1) + " / " + telas.length;
+    telas[i].scrollTop = 0;
+  }
+  function entrar(k) { document.body.classList.add("ap"); mostrar(k || 0); try { history.replaceState(null, "", "#apresentar"); } catch (e) {} }
+  function sair() { document.body.classList.remove("ap"); telas.forEach((t) => t.classList.remove("atual")); try { history.replaceState(null, "", location.pathname); } catch (e) {} telas[i].scrollIntoView(); }
+  document.getElementById("apresentar").addEventListener("click", () => entrar(0));
+  document.getElementById("sair").addEventListener("click", sair);
+  document.getElementById("ant").addEventListener("click", () => mostrar(i - 1));
+  document.getElementById("prox").addEventListener("click", () => mostrar(i + 1));
+  document.getElementById("tela-cheia").addEventListener("click", () => { if (document.fullscreenElement) document.exitFullscreen(); else if (document.documentElement.requestFullscreen) document.documentElement.requestFullscreen(); });
+  document.addEventListener("keydown", (ev) => {
+    if (!document.body.classList.contains("ap")) return;
+    if (["ArrowRight", "PageDown", " "].includes(ev.key)) { ev.preventDefault(); mostrar(i + 1); }
+    else if (["ArrowLeft", "PageUp"].includes(ev.key)) { ev.preventDefault(); mostrar(i - 1); }
+    else if (ev.key === "Home") mostrar(0); else if (ev.key === "End") mostrar(telas.length - 1);
+    else if (ev.key === "Escape") sair();
+  });
+  // no índice, em modo apresentação, o clique leva à tela do tema
+  document.querySelectorAll("ol.indice a").forEach((a) => a.addEventListener("click", (ev) => {
+    if (!document.body.classList.contains("ap")) return;
+    ev.preventDefault(); mostrar(telas.indexOf(document.querySelector(a.getAttribute("href"))));
+  }));
+  if (location.hash === "#apresentar") entrar(0);
+})();
+</script>
+</body>
+</html>

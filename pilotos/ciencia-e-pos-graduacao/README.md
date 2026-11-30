@@ -1,6 +1,7 @@
 # Ciência e pós-graduação no Brasil, governo a governo
 
-**Tipo:** story · **Projeto:** ciencia-e-tecnologia · **Status:** publicado · **Versão:** 1.0 (2026-10-16), em https://cajazeiraalexandre.github.io/pilotos/ciencia-e-pos-graduacao/
+**Tipo:** story · **Projeto:** ciencia-e-tecnologia · **Status:** publicado · **Versão:** 1.1 (2026-10-28, modo apresentação, Q-103/L0015,
+aprovado em 2026-10-29 — regerada localmente, **ainda não publicada**); a 1.0 (2026-10-16) segue em https://cajazeiraalexandre.github.io/pilotos/ciencia-e-pos-graduacao/
 
 ## Pergunta
 O investimento público federal em pesquisa, ciência e tecnologia cresceu ao longo do tempo — em quais governos? Além
@@ -47,8 +48,10 @@ O desenho do produto é do pesquisador — pergunta, briefing, recortes, decisõ
 | Revisão visual (2026-10-16) | Claude (Claude Code) | nomes nas pontas das séries, série tracejada, faixas com variação, sinais nas barras, quadro com cor no sinal (lab-viz.js, componentes.yaml) | avaliação do pesquisador no celular pendente |
 | Ajustes de 2026-10-16 | Claude (Claude Code) | séries em cor (sem cinza), total na área empilhada, c1-4 só CNPq (FNDCT opcional), legenda do mapa recolhida, nota do c1-4 removida | pedidos do pesquisador; avaliação no celular pendente |
 | Publicação 1.0 (2026-10-16) | Claude (Claude Code) | Como ler de cada cartão, correção da folha Notas e fontes, conferência externa dos montantes (src/conferencia-externa.md), retirada do selo de teste | publicação aprovada pelo pesquisador |
+| Modo apresentação (2026-10-28) | Claude (Claude Code) | hospedeiro apresentação no renderizador comum (lab-viz.js/css, Q-103, em teste): quadro 16:9, texto à esquerda (centrado na altura) e gráfico à direita, palco ampliado, setas laterais, rodapé de uma linha, teclado e tela cheia; página regerada (1.1) e proposta com capturas; revisão 2 a pedido do pesquisador no mesmo dia | pedido do pesquisador; aprovado como padrão dos stories em 2026-10-29; conferência no projetor e publicação pendentes |
 
 ## Pendências
+- Modo apresentação (1.1, Q-103, aprovado 2026-10-29): conferir no navegador real (dica e detalhe no palco ampliado, roda do mouse no mapa, transições) e no projetor; publicar a 1.1 nos pilotos quando o pesquisador autorizar.
 - Mapa: o roteiro promete bolsas da CAPES por instituição e cidade e programas por cidade; esta versão tem só regiões e estados.
 - Revisão visual e textual do pesquisador; validação da escala do mapa.
 
