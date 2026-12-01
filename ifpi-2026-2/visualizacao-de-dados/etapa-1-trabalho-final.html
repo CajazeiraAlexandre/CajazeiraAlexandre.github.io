@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etapa 1: ficha de tema</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--cod:#f0f0ea}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--cod:#1b1c1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul)}
+ul{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+.olho{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 0}
+.resumo div{background:var(--sup);border:1px solid var(--borda);border-top:5px solid var(--azul);border-radius:10px;padding:10px 14px}
+.resumo b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.passos>li{counter-increment:p;position:relative;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 16px 10px 64px;margin:0 0 12px}
+ol.passos>li::before{content:counter(p);position:absolute;left:16px;top:10px;font-size:30px;font-weight:800;color:var(--azul)}
+ol.passos h3{font-size:19px;margin:0 0 4px}
+.tempo{font-size:13px;font-weight:700;color:var(--sec);margin-left:8px;white-space:nowrap}
+.teste{background:var(--marca);border-radius:8px;padding:8px 12px;margin:8px 0 6px}
+.bom{color:var(--verde);font-weight:700} .ruim{color:#b3261e;font-weight:700}
+@media (prefers-color-scheme: dark){.ruim{color:#ff7a70}}
+pre{margin:0 0 10px;padding:12px 14px;background:var(--cod);border:1px solid var(--borda);border-radius:8px;overflow-x:auto;white-space:pre-wrap;font:14.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+button{font:inherit;font-weight:700;padding:8px 16px;border-radius:8px;border:2px solid var(--azul);background:var(--azul);color:#fff;cursor:pointer}
+.caixa{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+dl{margin:0;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:6px 16px}
+dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sec);margin-top:10px}
+dd{margin:0 0 10px}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<p class="olho">Tópicos Especiais I · trabalho final · terça, 01/12</p>
+<h1>Etapa 1: do tema à ficha de tema, passo a passo</h1>
+<p class="sec">Hoje você transforma o tema pactuado numa pergunta que dá para responder com dados. No fim da aula, a ficha de tema está escrita na primeira célula do seu notebook.</p>
+<div class="resumo">
+<div><b>Você parte de</b>o tema pactuado em 30/11</div>
+<div><b>Você entrega</b>E1 · Ficha de tema, numa célula de texto do notebook</div>
+<div><b>Prazo</b>hoje, no fim da aula</div>
+</div>
+<p style="margin-top:14px"><a href="temas-trabalho-final.html">Abrir os temas</a> · <a href="modelo-trabalho-final.html#e1">ver a Etapa 1 no modelo de entrega</a> · <a href="slides-trabalho-final.html">orientações e cronograma</a></p>
+
+<h2>O passo a passo</h2>
+<ol class="passos">
+<li><h3>Releia o seu tema <span class="tempo">5 min</span></h3>
+<p>Abra a <a href="temas-trabalho-final.html">página dos temas</a> e leia o seu de novo: a situação, o problema, as bases e os cuidados. As “perguntas para provocar hipóteses” são ponto de partida, não a sua pergunta pronta.</p></li>
+
+<li><h3>Crie o notebook do trabalho <span class="tempo">5 min</span></h3>
+<p>No Google Colab, crie um notebook com o nome <b>trabalho-final-seu-nome</b>. A primeira célula é de <b>texto</b>: é nela que a ficha vai. Esse mesmo notebook recebe os dados na sexta e a análise na segunda.</p></li>
+
+<li><h3>Escreva a pergunta, em uma frase <span class="tempo">10 min</span></h3>
+<p>Escolha um pedaço do problema do seu tema e pergunte uma coisa só.</p>
+<div class="teste"><b>Teste:</b> dá para responder com “sim” ou “não” e com um número?</div>
+<p><span class="ruim">Vaga:</span> “Como é a internet no Piauí?”<br><span class="bom">Respondível:</span> “Nos municípios do Piauí, onde a renda é maior há mais acessos de banda larga por domicílio?”</p></li>
+
+<li><h3>Escreva duas hipóteses <span class="tempo">10 min</span></h3>
+<p>Cada hipótese diz <b>o que você espera encontrar</b> e <b>o que a contrariaria</b>. Escreva antes de olhar os dados.</p>
+<div class="teste"><b>Teste:</b> existe um resultado possível que mostraria que você estava errado?</div>
+<p><span class="ruim">Não dá para contrariar:</span> “A renda influencia a internet.”<br><span class="bom">Dá para contrariar:</span> “Os municípios da metade mais rica têm mais acessos por domicílio do que os da metade mais pobre. O que a contraria: as duas metades com valores parecidos, ou a mais pobre na frente.”</p></li>
+
+<li><h3>Defina a unidade de análise, o recorte e o indicador <span class="tempo">10 min</span></h3>
+<ul>
+<li><b>Unidade de análise:</b> o que é uma linha da sua tabela (um município, uma escola, um clube, um ano). Uma só.</li>
+<li><b>Recorte:</b> onde e quando (os municípios do Piauí; de 2014 a 2025).</li>
+<li><b>Indicador e denominador:</b> o que você vai medir e por quanto vai dividir (acessos por 100 domicílios; casos por 100 mil habitantes). Total sozinho quase nunca serve para comparar lugares de tamanhos diferentes.</li>
+</ul></li>
+
+<li><h3>Liste as bases que você vai cruzar <span class="tempo">5 min</span></h3>
+<p>Pelo menos <b>duas</b>, cada uma com o nome, o órgão que publica e o endereço. Diga também a <b>chave</b> que junta as duas (código do município no IBGE, código da escola, nome do clube e ano).</p></li>
+
+<li><h3>Diga para quem é a história <span class="tempo">2 min</span></h3>
+<p>Uma linha: quem vai ler e por que isso importa para essa pessoa.</p></li>
+
+<li><h3>Confira, mostre a um colega e entregue <span class="tempo">8 min</span></h3>
+<p>Passe pela lista “A ficha está pronta quando”, troque de tela com um colega e ajuste o que ele não entendeu. Depois compartilhe o notebook (Compartilhar › qualquer pessoa com o link › leitor) e entregue o link do jeito combinado em sala.</p></li>
+</ol>
+
+<h2>A ficha para copiar</h2>
+<p class="sec">Cole na primeira célula de texto do notebook e preencha.</p>
+<pre id="ficha"># Trabalho final: ficha de tema
+
+**Aluno(a):**
+**Tema:** (número e nome do tema pactuado)
+
+## Pergunta
+(uma frase, que se responde com dados)
+
+## Para quem é a história
+(quem vai ler e por que importa)
+
+## Hipótese 1
+**O que eu espero encontrar:**
+**O que a contrariaria:**
+
+## Hipótese 2
+**O que eu espero encontrar:**
+**O que a contrariaria:**
+
+## Unidade de análise
+(o que é uma linha da tabela)
+
+## Recorte
+(lugar e período)
+
+## Indicador e denominador
+(o que vou medir e por quanto vou dividir)
+
+## Bases que vou cruzar
+1. (nome, órgão, endereço)
+2. (nome, órgão, endereço)
+**Chave que junta as bases:**
+</pre>
+<button id="copiar" type="button">Copiar a ficha</button> <span id="ok" class="sec" role="status"></span>
+
+<h2>A ficha está pronta quando</h2>
+<div class="caixa"><ul>
+<li>a pergunta pede dados para ser respondida;</li>
+<li>cada hipótese pode ser contrariada;</li>
+<li>a unidade de análise é uma só;</li>
+<li>há pelo menos duas bases, com endereço.</li>
+</ul></div>
+<p>Entregue na aula e pronta, a E1 vale <b>0,4</b>; entregue na aula, mas incompleta, <b>0,2</b>. O que você definir aqui volta na nota do material final: a definição vale <b>1,0 ponto</b> (pergunta 0,3; hipóteses 0,4; unidade, recorte e indicador 0,3).</p>
+
+<h2>Um exemplo preenchido</h2>
+<p class="sec">A ficha do modelo de entrega, sobre o investimento federal em ciência.</p>
+<dl>
+<dt>Pergunta</dt><dd>O investimento público federal em pesquisa, ciência e tecnologia cresceu ao longo do tempo? Em quais governos? Bolsas e titulados cresceram ou não?</dd>
+<dt>Para quem é a história</dt><dd>Pares acadêmicos, imprensa, gestores públicos e público geral, lendo no celular.</dd>
+<dt>Hipótese 1</dt><dd>O investimento, corrigido pela inflação, cresceu em todos os governos desde 2003. O que a contraria: pelo menos um governo com variação negativa.</dd>
+<dt>Hipótese 2</dt><dd>As bolsas acompanham o dinheiro no mesmo período, e os doutores titulados, cerca de quatro anos depois. O que a contraria: bolsas em alta com o investimento em queda; ou titulados que não mudam de rumo quatro anos depois.</dd>
+<dt>Unidade de análise</dt><dd>O ano, comparado por governo.</dd>
+<dt>Recorte</dt><dd>Governo federal; 2000 a 2023 no investimento e 2000 a 2024 em bolsas e pós-graduação.</dd>
+<dt>Indicador e denominador</dt><dd>Investimento em reais corrigidos pelo IPCA e como percentual do PIB; número de bolsas e de titulados; doutores por 100 mil habitantes.</dd>
+<dt>Bases</dt><dd>MCTI, Indicadores Nacionais de CT&amp;I; Portal da Transparência; CAPES, dados abertos; IBGE (IPCA e Censo 2022). Chave: o ano; nos estados, a sigla da UF.</dd>
+</dl>
+
+<h2>Se você ainda não tem tema</h2>
+<p>Escolha hoje um tema livre da <a href="temas-trabalho-final.html">lista</a> e combine com o professor antes de começar a ficha. Definir o tema até hoje não tira nota.</p>
+
+<h2>Para a sexta, 04/12</h2>
+<p>A Etapa 2 é obter e checar os dados. Chegue sabendo onde ficam os arquivos das suas duas bases: abra os endereços da ficha e veja o que dá para baixar.</p>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026</footer>
+</main>
+<script>
+document.getElementById("copiar").addEventListener("click", () => {
+  const t = document.getElementById("ficha").textContent, ok = document.getElementById("ok");
+  const feito = () => { ok.textContent = "copiada: cole na primeira célula de texto do notebook"; };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(feito, () => { ok.textContent = "selecione o texto acima e copie com Ctrl+C"; });
+  else { const r = document.createRange(); r.selectNodeContents(document.getElementById("ficha")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); ok.textContent = "texto selecionado: copie com Ctrl+C"; }
+});
+</script>
+</body>
+</html>
