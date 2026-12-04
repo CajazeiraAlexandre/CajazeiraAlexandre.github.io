@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etapa 2: obter e checar os dados</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--cod:#f0f0ea;--verm:#b3261e}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--cod:#1b1c1f;--verm:#ff7a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+h3{font-size:19px;margin:0 0 4px}
+h4{font-size:16px;margin:14px 0 4px}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul)}
+ul{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+code{font:14.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--cod);padding:1px 5px;border-radius:4px}
+.olho{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 0}
+.resumo div{background:var(--sup);border:1px solid var(--borda);border-top:5px solid var(--azul);border-radius:10px;padding:10px 14px}
+.resumo b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+nav a{font-size:14px;padding:4px 12px;border:1px solid var(--borda);border-radius:999px;text-decoration:none;background:var(--sup)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.passos>li{counter-increment:p;position:relative;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 16px 10px 64px;margin:0 0 12px}
+ol.passos>li::before{content:counter(p);position:absolute;left:16px;top:10px;font-size:30px;font-weight:800;color:var(--azul)}
+@media (max-width:560px){ol.passos>li{padding-left:16px;padding-top:44px}}
+.tempo{font-size:13px;font-weight:700;color:var(--sec);margin-left:8px;white-space:nowrap}
+.pergunta{background:var(--marca);border-radius:8px;padding:8px 12px;margin:8px 0}
+.cod{position:relative;margin:0 0 10px}
+pre{margin:0;padding:12px 14px;background:var(--cod);border:1px solid var(--borda);border-radius:8px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cod button{position:absolute;top:6px;right:6px;font:12px system-ui,sans-serif;font-weight:700;padding:3px 9px;border-radius:6px;border:1px solid var(--borda);background:var(--sup);color:var(--azul);cursor:pointer}
+pre.texto{white-space:pre-wrap}
+.rolar{overflow-x:auto;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;background:var(--sup);font-size:15px}
+th,td{border:1px solid var(--borda);padding:7px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--sec)}
+.caixa{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+.erro{color:var(--verm);font-weight:700}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<p class="olho">Tópicos Especiais I · trabalho final · sexta, 04/12</p>
+<h1>Etapa 2: obter e checar os dados, passo a passo</h1>
+<p class="sec">Hoje você procura as bases que respondem às suas hipóteses, abre no pandas, confere se estão inteiras e junta numa tabela só. As bases indicadas no tema são um ponto de partida, não uma lista fechada. Ainda não é hora de analisar: é hora de saber o que você tem nas mãos.</p>
+<div class="resumo">
+<div><b>Você parte de</b>a ficha de tema (E1), no início do notebook</div>
+<div><b>Você entrega</b>E2 · Dados e checagem, no mesmo notebook</div>
+<div><b>Prazo</b>hoje, no fim da aula</div>
+</div>
+<nav><a href="#passos">Passo a passo</a><a href="#erros">Não abriu? Veja o erro</a><a href="#registro">Registro para copiar</a><a href="#pronta">Está pronta quando</a><a href="modelo-trabalho-final.html#e2">Etapa 2 no modelo</a><a href="temas-trabalho-final.html">Temas</a></nav>
+
+<h2 id="passos">O passo a passo</h2>
+<ol class="passos">
+
+<li><h3>Explore o tema, escolha as bases e anote de onde vieram <span class="tempo">15 min</span></h3>
+<p>Comece pelas bases indicadas no seu tema, mas <b>a escolha é sua</b>. Procure outras bases sobre o assunto, leia a descrição e o dicionário de cada uma e fique com as que servem às suas hipóteses. Pode trocar uma base indicada por outra, ou somar uma terceira.</p>
+<p>Uma base serve quando você responde “sim” a quatro perguntas:</p>
+<ul><li>tem a <b>variável</b> que a hipótese pede?</li><li>cobre o <b>lugar</b> e o <b>período</b> do seu recorte?</li><li>uma linha é a <b>unidade</b> que você quer comparar (município, escola, ano), ou dá para chegar nela somando?</li><li>tem uma <b>chave</b> para juntar com as outras (código do município, ano)?</li></ul>
+<p class="sec">Se você trocar de base ou ajustar uma hipótese por causa do que encontrou, atualize a ficha de tema e diga o porquê.</p>
+<p>Para cada base escolhida, encontre o <b>arquivo</b> (CSV, XLSX ou ZIP), não só a página. Antes de baixar, escreva numa célula de texto do notebook:</p>
+<ul><li>o nome da base e o órgão que publica;</li><li>o <b>endereço do arquivo</b>;</li><li>a <b>data de hoje</b> (os dados mudam; a data diz qual versão você usou);</li><li>o formato e o tamanho.</li></ul>
+<p class="sec">Alguns portais montam a tabela na hora (SIDRA, TabNet): nesse caso, anote o endereço da consulta e as opções que você marcou.</p></li>
+
+<li><h3>Leve o arquivo para o Colab <span class="tempo">10 min</span></h3>
+<p>Três jeitos. Use o primeiro que servir.</p>
+<h4>a) O arquivo tem endereço direto e é pequeno: leia pelo endereço</h4>
+<div class="cod"><pre>import pandas as pd
+
+endereco = "https://cajazeiraalexandre.github.io/ifpi-2026-2/visualizacao-de-dados/modelo-trabalho-final/doutores_por_uf_2024.csv"
+df = pd.read_csv(endereco)</pre></div>
+<h4>b) Você baixou no computador: envie para o Colab</h4>
+<div class="cod"><pre>from google.colab import files
+enviado = files.upload()        # escolha o arquivo; ele fica na pasta do notebook
+df = pd.read_csv("nome_do_arquivo.csv")</pre></div>
+<h4>c) O arquivo é grande ou vem em ZIP: baixe direto no Colab</h4>
+<div class="cod"><pre>!wget -q -O pacote.zip "ENDERECO_DO_ARQUIVO.zip"
+
+import zipfile
+pacote = zipfile.ZipFile("pacote.zip")
+print(pacote.namelist())        # veja os arquivos que vieram dentro</pre></div>
+<p class="sec">No jeito (c) o download é feito pelo Colab, não pela internet da sala. O que você envia pelo jeito (b) some quando o Colab é reiniciado: guarde o arquivo original.</p></li>
+
+<li><h3>Abra o arquivo <span class="tempo">15 min</span></h3>
+<p>Comece pelo simples. Se abrir, vá ao passo 4. Se der erro ou a tabela vier estranha, o quadro <a href="#erros">“Não abriu? Veja o erro”</a> diz o que mudar.</p>
+<div class="cod"><pre>df = pd.read_csv("nome_do_arquivo.csv")
+df.head()</pre></div>
+<p>Muitas bases brasileiras precisam de quatro ajustes. Esta linha resolve a maioria:</p>
+<div class="cod"><pre>df = pd.read_csv(
+    "nome_do_arquivo.csv",
+    sep=";",                 # colunas separadas por ponto e vírgula
+    encoding="latin-1",      # acentos de arquivos antigos
+    decimal=",",             # 27,4 vira 27.4
+    thousands=".",           # 3.512 vira 3512
+)</pre></div>
+<p>Arquivo do Excel: <code>pd.read_excel("arquivo.xlsx", sheet_name=0)</code>. Arquivo dentro de um ZIP: <code>pd.read_csv(pacote.open("arquivo.csv"), sep=";")</code>.</p></li>
+
+<li><h3>Olhe a tabela inteira antes de qualquer conta <span class="tempo">15 min</span></h3>
+<p>Quatro comandos, um por célula. Leia a saída de cada um.</p>
+<div class="cod"><pre>df.shape        # (linhas, colunas): é o tamanho que você esperava?</pre></div>
+<div class="cod"><pre>df.head(10)     # as primeiras linhas: os valores fazem sentido?</pre></div>
+<div class="cod"><pre>list(df.columns)  # o nome de TODAS as colunas</pre></div>
+<div class="cod"><pre>df.dtypes       # o tipo de cada coluna</pre></div>
+<div class="pergunta"><b>Responda no notebook:</b> o que é uma linha desta tabela? (um município num ano? uma escola? um contrato?)</div>
+<h4>O que olhar nos tipos</h4>
+<div class="rolar"><table>
+<tr><th>Você vê</th><th>Significa</th><th>O que fazer</th></tr>
+<tr><td><code>int64</code>, <code>float64</code></td><td>número: dá para somar e tirar média</td><td>nada, se a coluna é mesmo uma medida</td></tr>
+<tr><td><code>object</code> ou <code>str</code> numa coluna que devia ser número</td><td>o pandas leu como texto: há vírgula decimal, ponto de milhar ou um símbolo como “...” no meio</td><td>volte ao passo 3 e use <code>decimal</code>, <code>thousands</code> e <code>na_values</code></td></tr>
+<tr><td>número numa coluna de <b>código</b> (município, escola, CNPJ)</td><td>código não é medida; como número, perde o zero da frente</td><td>leia como texto: <code>dtype={"cod_municipio": str}</code></td></tr>
+<tr><td>data como texto</td><td>não dá para ordenar nem filtrar por período</td><td><code>pd.to_datetime(df["data"], dayfirst=True)</code></td></tr>
+</table></div>
+<p>Fique só com as colunas que a sua pergunta usa. Diga quais tirou.</p>
+<div class="cod"><pre>df = df[["cod_municipio", "municipio", "ano", "acessos"]]</pre></div></li>
+
+<li><h3>Cheque: a base está inteira? <span class="tempo">20 min</span></h3>
+<p>Cinco conferências. Para cada uma, escreva uma linha no notebook com o que achou.</p>
+<h4>1 · Cobertura: que anos e que lugares estão aqui?</h4>
+<div class="cod"><pre>print(sorted(df["ano"].unique()))
+print(df["cod_municipio"].nunique(), "municípios")   # o Piauí tem 224; o Brasil, 5.570 no Censo 2022</pre></div>
+<h4>2 · Ausentes: quanto falta em cada coluna?</h4>
+<div class="cod"><pre>df.isna().sum()</pre></div>
+<p class="sec">Ausente nem sempre vem vazio. Procure também <code>...</code>, <code>-</code>, <code>X</code>, <code>-1</code> e <code>9999</code>: são códigos que as fontes usam para “sem dado”. Para o pandas tratar como ausente: <code>na_values=["...", "-", "X"]</code> na leitura.</p>
+<h4>3 · Repetidos: há linha em dobro?</h4>
+<div class="cod"><pre>df.duplicated(subset=["cod_municipio", "ano"]).sum()   # use as colunas que identificam uma linha</pre></div>
+<h4>4 · Valores estranhos: mínimo e máximo fazem sentido?</h4>
+<div class="cod"><pre>df.describe()</pre></div>
+<p class="sec">Percentual acima de 100, população negativa, um valor mil vezes maior que os outros: não apague. Anote e investigue.</p>
+<h4>5 · Total conferido: a sua soma bate com o número que a fonte publica?</h4>
+<div class="cod"><pre>df.loc[df["ano"] == 2024, "acessos"].sum()</pre></div>
+<p class="sec">Ache no site do órgão um total já publicado (do Brasil, do estado, de um ano) e compare. Se bater, a base foi lida inteira. Se não bater, descubra por quê antes de seguir.</p></li>
+
+<li><h3>Recorte o que é seu <span class="tempo">5 min</span></h3>
+<p>Fique com o lugar e o período da sua ficha.</p>
+<div class="cod"><pre>pi = df[df["cod_municipio"].str.startswith("22")]      # 22 é o código do Piauí no IBGE
+pi = pi[pi["ano"].between(2014, 2025)]
+pi.shape</pre></div>
+<p>Em arquivo grande, filtre já na leitura, lendo só as colunas necessárias, em pedaços:</p>
+<div class="cod"><pre>pedacos = pd.read_csv("arquivo_grande.csv", sep=";", encoding="latin-1",
+                      usecols=["SigUF", "CodMunicipioIbge", "MdaPotenciaInstaladaKW"],
+                      chunksize=200_000)
+pi = pd.concat(p[p["SigUF"] == "PI"] for p in pedacos)</pre></div></li>
+
+<li><h3>Repita os passos 2 a 6 com cada outra base <span class="tempo">15 min</span></h3>
+<p>Mesma sequência: levar, abrir, olhar, checar, recortar. Na segunda vez vai mais rápido. Se a base não tiver o que você esperava, volte ao passo 1 e procure outra.</p></li>
+
+<li><h3>Junte as bases e confira quem ficou de fora <span class="tempo">10 min</span></h3>
+<p>A chave precisa ter o <b>mesmo nome, o mesmo tipo e o mesmo tamanho</b> nas duas tabelas. Confira antes:</p>
+<div class="cod"><pre>print(base1["cod_municipio"].dtype, base1["cod_municipio"].str.len().unique())
+print(base2["cod_municipio"].dtype, base2["cod_municipio"].str.len().unique())</pre></div>
+<p class="sec">Cuidado clássico: o IBGE usa o código do município com <b>7 dígitos</b>; o DATASUS, com <b>6</b>. Para juntar, corte o último: <code>base1["cod6"] = base1["cod_municipio"].str[:6]</code>. Juntar pelo nome do município costuma falhar por acento, maiúscula e nomes repetidos em estados diferentes.</p>
+<div class="cod"><pre>junta = base1.merge(base2, on="cod_municipio", how="outer", indicator=True)
+junta["_merge"].value_counts()</pre></div>
+<p><code>both</code> é quem está nas duas. <code>left_only</code> e <code>right_only</code> são os que ficaram sem par: veja quem são e diga por quê.</p>
+<div class="cod"><pre>junta[junta["_merge"] != "both"]</pre></div>
+<p>A tabela de análise é a que fica com quem está nas duas, uma linha por unidade de análise:</p>
+<div class="cod"><pre>tabela = junta[junta["_merge"] == "both"].drop(columns="_merge")
+tabela.to_csv("tabela_de_analise.csv", index=False)
+tabela.shape</pre></div></li>
+
+<li><h3>Registre um problema real e entregue <span class="tempo">10 min</span></h3>
+<p>Toda base tem pelo menos um: município sem dado, ano que falta, código trocado, total que não bate, linhas sem par no cruzamento. Escolha o mais importante, descreva e diga o que fez. Problema não se esconde nem se “conserta” em silêncio.</p>
+<p>Preencha o <a href="#registro">registro da checagem</a>, confira a lista <a href="#pronta">“está pronta quando”</a> e entregue o link do notebook do jeito combinado em sala.</p></li>
+</ol>
+
+<h2 id="erros">Não abriu? Veja o erro</h2>
+<div class="rolar"><table>
+<tr><th>O que aparece</th><th>Causa provável</th><th>O que mudar na leitura</th></tr>
+<tr><td><span class="erro">UnicodeDecodeError</span></td><td>arquivo com acentos numa codificação antiga</td><td><code>encoding="latin-1"</code></td></tr>
+<tr><td><span class="erro">ParserError: Expected 1 fields… saw 5</span>, ou tudo numa coluna só</td><td>o separador é ponto e vírgula (ou tabulação)</td><td><code>sep=";"</code> (ou <code>sep="\t"</code>)</td></tr>
+<tr><td>Nomes de coluna esquisitos, como <code>Unnamed: 1</code>, e o título da tabela na primeira linha</td><td>há linhas de título antes do cabeçalho</td><td><code>skiprows=2</code> (o número de linhas a pular); no fim do arquivo, <code>skipfooter=3, engine="python"</code></td></tr>
+<tr><td>Coluna de número com tipo <code>object</code> ou <code>str</code></td><td>vírgula decimal, ponto de milhar ou símbolos de “sem dado”</td><td><code>decimal=","</code>, <code>thousands="."</code>, <code>na_values=["...", "-", "X"]</code></td></tr>
+<tr><td>Código do município sem o zero da frente, ou com <code>.0</code> no fim</td><td>código lido como número</td><td><code>dtype={"cod_municipio": str}</code></td></tr>
+<tr><td>O Colab trava ou reinicia ao ler</td><td>arquivo grande demais para a memória</td><td><code>nrows=1000</code> para espiar; depois <code>usecols=[...]</code> e <code>chunksize</code> (passo 6)</td></tr>
+<tr><td><span class="erro">FileNotFoundError</span></td><td>nome errado, ou o arquivo sumiu quando o Colab reiniciou</td><td>confira com <code>!ls</code> e envie de novo</td></tr>
+<tr><td>Acentos trocados (<code>SÃ£o</code>) sem erro</td><td>codificação errada</td><td>troque entre <code>encoding="utf-8"</code> e <code>"latin-1"</code></td></tr>
+</table></div>
+<p class="sec">Dica: abra o arquivo num editor de texto e olhe as cinco primeiras linhas. Dá para ver o separador, se há título antes do cabeçalho e como os números estão escritos.</p>
+
+<h2 id="registro">O registro da checagem, para copiar</h2>
+<p class="sec">Uma célula de texto no notebook, logo depois da ficha de tema. Repita o bloco para cada base que você usar.</p>
+<div class="cod"><pre class="texto"># Dados e checagem
+
+## Base 1
+- **Nome e órgão:**
+- **Por que esta base:** (o que ela tem que a hipótese pede)
+- **Endereço do arquivo:**
+- **Data de acesso:**
+- **Formato e tamanho:**
+- **O que é uma linha:**
+- **Linhas e colunas depois do recorte:**
+- **Cobertura (anos, lugares):**
+- **Ausentes:**
+- **Repetidos:**
+- **Total conferido com a fonte:** (o meu número, o número publicado e onde ele está)
+
+## Base 2
+(os mesmos campos; repita para a base 3, se houver)
+
+## Bases que olhei e não usei
+- **Qual e por quê:**
+
+## Cruzamento
+- **Chave:**
+- **Quantos ficaram em todas as bases:**
+- **Quem ficou de fora e por quê:**
+
+## Um problema real dos dados
+- **O que encontrei:**
+- **O que fiz:**
+
+## Tabela de análise
+- **Uma linha é:**
+- **Linhas e colunas:** </pre></div>
+
+<h2 id="pronta">A entrega está pronta quando</h2>
+<div class="caixa"><ul>
+<li>outra pessoa consegue baixar os mesmos arquivos, pelo endereço e pela data que você anotou;</li>
+<li>o notebook roda do começo ao fim e chega à mesma tabela de análise;</li>
+<li>o registro da checagem está preenchido para cada base usada;</li>
+<li>há um problema real dos dados, descrito e tratado.</li>
+</ul></div>
+<p>Entregue na aula e pronta, a E2 vale <b>0,4</b>; entregue na aula, mas incompleta, <b>0,2</b>. No material final, dados e checagem valem <b>1,2 ponto</b>: as bases, com endereço e data (0,5); a checagem (0,4); o problema real (0,3).</p>
+
+<h2>Se uma base não abrir hoje</h2>
+<p>Site fora do ar ou arquivo que não baixa também é um achado da checagem: anote o endereço, a hora e o erro. Faça a checagem completa da base que abriu e procure outra base, de outro órgão ou de outro ano, que responda à mesma hipótese. Se não achar, avise o professor na aula, para combinar a saída.</p>
+
+<h2>Para a segunda, 07/12</h2>
+<p>A Etapa 3 é a análise: distribuição, medida de localização e de dispersão, valores atípicos e a conclusão de cada hipótese. Chegue com a tabela de análise pronta no notebook.</p>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026</footer>
+</main>
+<script>
+document.querySelectorAll(".cod").forEach((c) => {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = "copiar"; b.setAttribute("aria-label", "Copiar o trecho");
+  b.addEventListener("click", () => {
+    const t = c.querySelector("pre").textContent;
+    const ok = () => { b.textContent = "copiado"; setTimeout(() => { b.textContent = "copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, () => { b.textContent = "selecione e Ctrl+C"; });
+    else { const r = document.createRange(); r.selectNodeContents(c.querySelector("pre")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Ctrl+C"; }
+  });
+  c.append(b);
+});
+</script>
+</body>
+</html>
