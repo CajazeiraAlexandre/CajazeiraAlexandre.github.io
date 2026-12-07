@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etapa 3: analisar e listar os achados</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--cod:#f0f0ea;--verm:#b3261e}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--cod:#1b1c1f;--verm:#ff7a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+h3{font-size:19px;margin:0 0 4px}
+h4{font-size:16px;margin:14px 0 4px}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul)}
+ul{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+code{font:14.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--cod);padding:1px 5px;border-radius:4px}
+.olho{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 0}
+.resumo div{background:var(--sup);border:1px solid var(--borda);border-top:5px solid var(--azul);border-radius:10px;padding:10px 14px}
+.resumo b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+nav a{font-size:14px;padding:4px 12px;border:1px solid var(--borda);border-radius:999px;text-decoration:none;background:var(--sup)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.passos>li{counter-increment:p;position:relative;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 16px 10px 64px;margin:0 0 12px}
+ol.passos>li::before{content:counter(p);position:absolute;left:16px;top:10px;font-size:30px;font-weight:800;color:var(--azul)}
+@media (max-width:560px){ol.passos>li{padding-left:16px;padding-top:44px}}
+.tempo{font-size:13px;font-weight:700;color:var(--sec);margin-left:8px;white-space:nowrap}
+.pergunta{background:var(--marca);border-radius:8px;padding:8px 12px;margin:8px 0}
+.cod{position:relative;margin:0 0 10px}
+pre{margin:0;padding:12px 14px;background:var(--cod);border:1px solid var(--borda);border-radius:8px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cod button{position:absolute;top:6px;right:6px;font:12px system-ui,sans-serif;font-weight:700;padding:3px 9px;border-radius:6px;border:1px solid var(--borda);background:var(--sup);color:var(--azul);cursor:pointer}
+pre.texto{white-space:pre-wrap}
+.rolar{overflow-x:auto;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;background:var(--sup);font-size:15px}
+th,td{border:1px solid var(--borda);padding:7px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--sec)}
+.caixa{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+.erro{color:var(--verm);font-weight:700}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<p class="olho">Tópicos Especiais I · trabalho final · segunda, 07/12</p>
+<h1>Etapa 3: analisar e listar os achados, passo a passo</h1>
+<p class="sec">Hoje você usa a tabela de análise da Etapa 2 para responder às suas hipóteses. O caminho é sempre o mesmo: olhar a distribuição, escolher a medida, sinalizar o que foge do padrão, concluir e escrever o que achou em frases com número.</p>
+<div class="resumo">
+<div><b>Você parte de</b>a tabela de análise (E2) e a ficha de tema (E1)</div>
+<div><b>Você entrega</b>E3 · Análise e achados, no mesmo notebook</div>
+<div><b>Prazo</b>hoje, no fim da aula</div>
+</div>
+<nav><a href="#passos">Passo a passo</a><a href="#registro">Registro para copiar</a><a href="#pronta">Está pronta quando</a><a href="modelo-trabalho-final.html#e3">Etapa 3 no modelo</a><a href="https://cajazeiraalexandre.github.io/ifpi-2026-2/laboratorio-de-hipoteses/">Laboratório de hipóteses</a><a href="etapa-2-trabalho-final.html">Etapa 2</a></nav>
+
+<h2 id="passos">O passo a passo</h2>
+<p class="sec">Nos trechos, <code>tabela</code> é a sua tabela de análise e <code>"taxa"</code>, <code>"grupo"</code>, <code>"renda"</code> são nomes de exemplo: troque pelos nomes das suas colunas.</p>
+<ol class="passos">
+
+<li><h3>Releia cada hipótese e diga que tipo de pergunta ela faz <span class="tempo">10 min</span></h3>
+<p>O tipo da pergunta decide o gráfico e a conta. Quase toda hipótese cai num destes quatro:</p>
+<div class="rolar"><table>
+<tr><th>A hipótese fala de</th><th>Exemplo de forma</th><th>Gráfico</th><th>Conta</th></tr>
+<tr><td><b>Diferença entre grupos</b></td><td>“é maior nos municípios pequenos que nos grandes”</td><td>diagrama de caixa por grupo</td><td>mediana ou média de cada grupo</td></tr>
+<tr><td><b>Relação entre duas variáveis</b></td><td>“onde há mais disto, há mais daquilo”</td><td>dispersão</td><td>correlação de Pearson</td></tr>
+<tr><td><b>Mudança no tempo</b></td><td>“cresceu de um ano a outro”</td><td>linha</td><td>variação percentual</td></tr>
+<tr><td><b>Posição</b></td><td>“está entre os maiores do estado”</td><td>barras ordenadas</td><td>ordem e distância para a mediana</td></tr>
+</table></div>
+<p class="sec">Escreva o tipo ao lado de cada hipótese, numa célula de texto. Se a hipótese não cabe em nenhum, reescreva-a até caber.</p></li>
+
+<li><h3>Monte o indicador <span class="tempo">10 min</span></h3>
+<p>Número absoluto quase sempre mede o tamanho do lugar: cidade grande tem mais de tudo. Para comparar lugares de tamanhos diferentes, divida pelo denominador da sua ficha (população, matrículas, área):</p>
+<div class="cod"><pre># casos por mil habitantes
+tabela["taxa"] = tabela["casos"] / tabela["populacao"] * 1000
+
+# ou uma parte do total, em %
+tabela["parte"] = tabela["valor"] / tabela["total"] * 100</pre></div>
+<p class="sec">Diga a fórmula numa célula de texto, com o que vai em cima e o que vai embaixo. Se a sua pergunta é mesmo sobre o total (quanto foi gasto, quantos são), o absoluto serve: diga isso.</p></li>
+
+<li><h3>Veja a distribuição antes de calcular qualquer medida <span class="tempo">15 min</span></h3>
+<div class="cod"><pre>import matplotlib.pyplot as plt
+
+tabela["taxa"].plot(kind="hist", bins=20, title="Como a taxa se distribui entre os municípios")
+plt.xlabel("casos por mil habitantes"); plt.ylabel("municípios")
+plt.show()
+
+tabela["taxa"].plot(kind="box", vert=False)
+plt.show()
+
+tabela["taxa"].describe()</pre></div>
+<p>Olhe o desenho e responda, em uma linha cada:</p>
+<ul><li>onde está a maioria dos valores?</li><li>os dois lados são parecidos ou há uma <b>cauda</b> comprida para um lado?</li><li>há pontos isolados, longe dos outros?</li></ul></li>
+
+<li><h3>Escolha a medida de localização e a de dispersão <span class="tempo">10 min</span></h3>
+<div class="rolar"><table>
+<tr><th>Se a distribuição é</th><th>Localização</th><th>Dispersão</th></tr>
+<tr><td>parecida dos dois lados, sem pontos isolados</td><td><b>média</b></td><td><b>desvio padrão</b></td></tr>
+<tr><td>com cauda para um lado ou com pontos isolados</td><td><b>mediana</b></td><td><b>IQR</b> (do 1º ao 3º quartil)</td></tr>
+</table></div>
+<div class="cod"><pre>media = tabela["taxa"].mean()
+mediana = tabela["taxa"].median()
+print("média:", round(media, 1), "| mediana:", round(mediana, 1))
+
+q1 = tabela["taxa"].quantile(0.25)
+q3 = tabela["taxa"].quantile(0.75)
+iqr = q3 - q1
+print("desvio padrão:", round(tabela["taxa"].std(), 1), "| IQR:", round(iqr, 1))</pre></div>
+<p class="pergunta">Pista rápida: se a média e a mediana estão longe uma da outra, poucos valores estão puxando a média. Fique com a mediana e o IQR.</p>
+<p class="sec">Escreva qual escolheu e por quê, citando o que viu no gráfico do passo 3. A justificativa vale ponto.</p></li>
+
+<li><h3>Sinalize os valores atípicos, sem remover <span class="tempo">10 min</span></h3>
+<p>Pela regra de 1,5 × IQR:</p>
+<div class="cod"><pre>inferior = q1 - 1.5 * iqr
+superior = q3 + 1.5 * iqr
+tabela["atipico"] = (tabela["taxa"] &lt; inferior) | (tabela["taxa"] &gt; superior)
+
+print(tabela["atipico"].sum(), "valores atípicos")
+tabela[tabela["atipico"]].sort_values("taxa", ascending=False)[["municipio", "casos", "populacao", "taxa"]].head(10)</pre></div>
+<p>Veja <b>quem são</b> e pergunte por quê. Três explicações comuns: é erro de registro (confira na fonte); o denominador é muito pequeno (município com pouca gente dá taxa alta com poucos casos); ou é um caso real e diferente, e aí pode ser o melhor achado do trabalho.</p>
+<p>Atípico <b>fica na tabela</b>. O que você pode fazer é mostrar o efeito dele na medida:</p>
+<div class="cod"><pre>sem = tabela[~tabela["atipico"]]["taxa"]
+print("com todos:    média", round(tabela["taxa"].mean(), 1), "| mediana", round(tabela["taxa"].median(), 1))
+print("sem atípicos: média", round(sem.mean(), 1), "| mediana", round(sem.median(), 1))</pre></div></li>
+
+<li><h3>Faça a conta de cada hipótese <span class="tempo">20 min</span></h3>
+<p>Use o bloco do tipo que você marcou no passo 1.</p>
+<h4>Diferença entre grupos</h4>
+<div class="cod"><pre>tabela.groupby("grupo")["taxa"].agg(["count", "median", "mean", "std"]).round(1)
+
+tabela.boxplot(column="taxa", by="grupo")
+plt.show()</pre></div>
+<p class="sec">Olhe o <code>count</code>: grupo com poucos casos não sustenta comparação. E veja se as caixas se sobrepõem: diferença pequena com muita sobreposição é resultado inconclusivo.</p>
+<h4>Relação entre duas variáveis</h4>
+<div class="cod"><pre>tabela.plot(kind="scatter", x="renda", y="taxa")
+plt.show()
+
+print("r de Pearson:", round(tabela["renda"].corr(tabela["taxa"]), 2))</pre></div>
+<p class="sec">O <code>r</code> vai de −1 a 1: perto de 0, não há relação em linha reta; o sinal diz o sentido. Olhe o gráfico antes do número: um ponto isolado pode criar ou esconder a relação. E relação não é causa.</p>
+<h4>Mudança no tempo</h4>
+<div class="cod"><pre>por_ano = serie.set_index("ano")["valor"]
+por_ano.plot(kind="line", marker="o")
+plt.show()
+
+variacao = (por_ano.loc[2024] / por_ano.loc[2014] - 1) * 100
+print("variação de 2014 a 2024:", round(variacao, 1), "%")
+print("maior:", por_ano.idxmax(), por_ano.max(), "| menor:", por_ano.idxmin(), por_ano.min())</pre></div>
+<p class="sec">Diga de que ano a que ano vai a variação e por que escolheu esses dois. Valor em dinheiro de anos diferentes precisa ser corrigido pela inflação antes de comparar; o modelo mostra como.</p>
+<h4>Posição</h4>
+<div class="cod"><pre>tabela.sort_values("taxa", ascending=False)[["municipio", "taxa"]].head(10)   # os dez maiores
+tabela.sort_values("taxa")[["municipio", "taxa"]].head(10)                    # os dez menores</pre></div></li>
+
+<li><h3>Conclua cada hipótese e diga o limite <span class="tempo">10 min</span></h3>
+<p>Uma das três, com o número que sustenta:</p>
+<ul><li><b>corroborada</b>: os dados vão no sentido que você esperava;</li><li><b>contrariada</b>: os dados vão no sentido oposto. Vale tanto quanto a corroborada, e costuma render a melhor história;</li><li><b>inconclusiva</b>: a diferença é pequena, os dados são poucos ou há outra explicação que você não consegue separar.</li></ul>
+<p>Depois, <b>o que os dados não permitem concluir</b>. Limites que aparecem quase sempre: relação não é causa; um ano só não é tendência; os lugares que ficaram sem dado na Etapa 2 não estão na conta; a média do município não diz nada sobre cada pessoa de lá.</p></li>
+
+<li><h3>Escreva de 6 a 10 achados <span class="tempo">15 min</span></h3>
+<p>Achado é <b>uma frase com verbo e com número</b>, que alguém entende sem ver o gráfico. Inclua os que contrariam o que você esperava.</p>
+<div class="rolar"><table>
+<tr><th>Não é achado</th><th>É achado</th></tr>
+<tr><td>“Análise do investimento por governo.”</td><td>“O investimento corrigido caiu em dois governos: −16% e −9%.”</td></tr>
+<tr><td>“Os titulados variaram bastante no período.”</td><td>“Os doutores titulados cresceram até 2019 (24.432) e caíram a 20.075 em 2020.”</td></tr>
+</table></div>
+<p class="sec">Os exemplos são do <a href="modelo-trabalho-final.html#e3">modelo</a>. De onde tirar os seus: a medida central, o maior e o menor, a diferença entre grupos, um atípico que você explicou, a conclusão de cada hipótese, um limite dos dados.</p></li>
+
+<li><h3>Confira e entregue <span class="tempo">5 min</span></h3>
+<p>Todo número dos achados precisa sair de uma célula do notebook. No Colab, use <b>Ambiente de execução → Reiniciar sessão e executar tudo</b> e veja se roda até o fim e se os números continuam os mesmos. Preencha o registro abaixo e entregue do jeito combinado em sala.</p></li>
+</ol>
+
+<h2 id="registro">O registro da análise, para copiar</h2>
+<p class="sec">Uma célula de texto no notebook, depois do registro da checagem. Repita o bloco da hipótese para cada uma.</p>
+<div class="cod"><pre class="texto"># Análise e achados
+
+## Indicador
+- **Fórmula:** (o que vai em cima, o que vai embaixo, a unidade)
+
+## Hipótese 1
+- **Tipo de pergunta:** (grupos, relação, tempo ou posição)
+- **Como é a distribuição:**
+- **Medida de localização e de dispersão, e por quê:**
+- **Valores atípicos:** (quantos, quem são e a explicação)
+- **Resultado:** (os números)
+- **Conclusão:** corroborada, contrariada ou inconclusiva
+- **O que os dados não permitem concluir:**
+
+## Hipótese 2
+(os mesmos campos)
+
+## Achados
+1.
+2.
+3.
+4.
+5.
+6.</pre></div>
+
+<h2 id="pronta">A entrega está pronta quando</h2>
+<div class="caixa"><ul>
+<li>cada hipótese tem um gráfico, uma medida justificada e uma conclusão com o limite;</li>
+<li>os valores atípicos estão sinalizados e continuam na tabela;</li>
+<li>há de 6 a 10 achados, uma frase cada, com o número;</li>
+<li>todo número dos achados sai de uma célula, e o notebook roda do começo ao fim.</li>
+</ul></div>
+<p>Entregue na aula e pronta, a E3 vale <b>0,4</b>; entregue na aula, mas incompleta, <b>0,2</b>. No material final, a análise vale <b>1,5 ponto</b>: medida de localização e de dispersão adequadas, com o porquê (0,5); valores atípicos sinalizados, não removidos (0,2); conclusão de cada hipótese, com o que os dados não permitem concluir (0,5); os números da página saem do notebook (0,3).</p>
+
+<h2>Se a tabela de análise ainda não está pronta</h2>
+<p>Termine a Etapa 2 primeiro, mesmo que com uma base só ou com um recorte menor: sem tabela conferida não há análise. Faça hoje a análise de pelo menos uma hipótese, até a conclusão, e avise o professor do que ficou faltando.</p>
+
+<h2>Para a terça, 08/12</h2>
+<p>A Etapa 4 é o roteiro: a ideia central em uma frase e a história em 5 a 7 quadros. Chegue com a lista de achados pronta, porque é dela que o roteiro sai.</p>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026</footer>
+</main>
+<script>
+document.querySelectorAll(".cod").forEach((c) => {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = "copiar"; b.setAttribute("aria-label", "Copiar o trecho");
+  b.addEventListener("click", () => {
+    const t = c.querySelector("pre").textContent;
+    const ok = () => { b.textContent = "copiado"; setTimeout(() => { b.textContent = "copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, () => { b.textContent = "selecione e Ctrl+C"; });
+    else { const r = document.createRange(); r.selectNodeContents(c.querySelector("pre")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Ctrl+C"; }
+  });
+  c.append(b);
+});
+</script>
+</body>
+</html>
