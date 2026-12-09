@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trabalho de Recuperação · Formulário de Inscrição de um Evento</title>
+<meta name="description" content="Trabalho individual de recuperação do 4º bimestre: Introdução à Informática, Técnico em Eventos Integrado, IFPI Campus São Raimundo Nonato.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Mesma identidade da atividade de 11/11: credencial de evento, verde e vermelho do IF, briefings como ingressos. */
+:root{
+  --bg:#F3F6F3;--surface:#FFFFFF;--ink:#14211A;--muted:#55635A;--line:#D6DED8;
+  --accent:#1E7A30;--accent-ink:#FFFFFF;--accent-soft:#E2F2E5;
+  --teal:#0F5E28;--red:#B3151A;--red-soft:#FBE7E7;
+  --bar:#17632A;--bar-ink:#FFFFFF;--bar-accent:#A8E6B2;--if-green:#2F9E41;--if-red:#CD191E;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;--r:10px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0D1510;--surface:#15211A;--ink:#E6EEE8;--muted:#9AAA9F;--line:#26372C;
+  --accent:#4CC25E;--accent-ink:#05200B;--accent-soft:#16381F;--teal:#74D584;
+  --red:#FF7376;--red-soft:#3B1719;--bar:#0F2A17;--bar-ink:#F1F7F2;--bar-accent:#7FD98E;color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body)}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding-inline:max(16px,4vw)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+
+.top{position:sticky;top:0;z-index:5;background:var(--bar);color:var(--bar-ink);border-bottom:4px solid var(--if-red)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding-block:10px}
+.top b{font-family:var(--f-display);font-size:1.1rem}
+.top span{font-size:.82rem;opacity:.8}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:inherit;text-decoration:none;font-size:.86rem;font-weight:600;padding:4px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
+.top nav a:hover{background:rgba(255,255,255,.12)}
+
+.hero{padding-block:34px 18px}
+.eyebrow{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;margin:6px 0 12px}
+.lead{font-size:1.12rem;color:var(--muted);max-width:64ch;margin:0}
+.deadline{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;margin-top:22px;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--if-red);border-radius:var(--r);padding:14px 18px;max-width:720px}
+.deadline .when{font-family:var(--f-display);font-size:1.5rem;font-weight:800;color:var(--red)}
+.deadline .left{font-family:var(--f-mono);font-size:.95rem;color:var(--muted)}
+@media (max-width:560px){.deadline{grid-template-columns:1fr}}
+
+section.block{padding-block:28px;border-top:1px solid var(--line)}
+section[id]{scroll-margin-top:var(--topo,64px)} /* o título não fica sob o menu fixo; --topo = altura do menu, medida no script */
+section.block>h2{font-size:1.55rem;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 16px;max-width:66ch}
+.prose{max-width:70ch}.prose p{margin:.45em 0}
+
+.cols2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.card.g{border-top:5px solid var(--if-green)}.card.r{border-top:5px solid var(--if-red)}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card ul,.card ol{margin:0;padding-left:20px;display:grid;gap:6px}
+
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.step .t{font-family:var(--f-mono);font-size:.8rem;color:var(--accent)}
+.step h3{font-size:1.05rem;margin:4px 0}
+.step p{margin:0;font-size:.92rem;color:var(--muted)}
+
+.tickets{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.ticket{position:relative;display:grid;grid-template-columns:74px 1fr;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.ticket .stub{border-right:2px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;background:var(--accent-soft);border-radius:var(--r) 0 0 var(--r)}
+.ticket .stub small{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.ticket .stub b{font-family:var(--f-mono);font-size:1.6rem;color:var(--accent)}
+.ticket::before,.ticket::after{content:"";position:absolute;left:66px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.ticket::before{top:-8px;clip-path:inset(50% 0 0 0)}.ticket::after{bottom:-8px;clip-path:inset(0 0 50% 0)}
+.ticket .body{padding:14px 16px}
+.ticket .kind{font-size:.78rem;font-weight:600;color:var(--teal);text-transform:uppercase;letter-spacing:.06em}
+.ticket h3{font-size:1.15rem}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:8px 0;font-size:.88rem}
+.ticket dt{color:var(--muted)}.ticket dd{margin:0}
+.ticket .ask{font-size:.88rem;margin:4px 0 0;padding-left:18px}
+.ticket .extra{margin-top:8px;font-size:.86rem;background:var(--red-soft);border-radius:6px;padding:6px 10px}
+.ticket .extra b{color:var(--red)}
+.ticket button{margin-top:10px;font:inherit;font-size:.85rem;font-weight:600;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ticket.mine{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.ticket.mine button{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+
+ol.howto{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:78ch}
+ol.howto>li{counter-increment:s;display:grid;grid-template-columns:38px 1fr;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+ol.howto>li::before{content:counter(s);font-family:var(--f-mono);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--teal)}
+ol.howto h3{font-family:var(--f-body);font-size:1rem;font-weight:600}
+ol.howto p{margin:2px 0 0;font-size:.93rem}
+.path{font-family:var(--f-mono);font-size:.84rem;background:var(--accent-soft);padding:1px 6px;border-radius:4px}
+.note{border:1px solid var(--line);border-left:4px solid var(--red);padding:10px 14px;background:var(--surface);max-width:78ch;font-size:.93rem;margin-top:12px}
+
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;max-width:780px;font-size:.93rem;background:var(--surface);border:1px solid var(--line)}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+td.num{font-family:var(--f-mono);text-align:right;white-space:nowrap}
+
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-width:76ch}
+.checks li{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.checks input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none}
+.checks label{cursor:pointer}
+.checks small{display:block;color:var(--muted);font-size:.84rem}
+.progress{font-family:var(--f-mono);font-size:.85rem;color:var(--muted);margin-top:10px}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;max-width:420px;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+
+.send{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.btn{display:inline-block;font:inherit;font-weight:600;text-decoration:none;padding:10px 16px;border-radius:8px;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent)}
+.btn[aria-disabled=true]{opacity:.55;pointer-events:none}
+.mine-box{margin-top:6px;font-size:.95rem}
+footer{padding-block:26px 40px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);margin-top:10px}
+@media print{.top{position:static}.ticket button,.send{display:none}}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div><b>Trabalho de Recuperação</b> <span>Introdução à Informática · Técnico em Eventos</span></div>
+    <nav aria-label="Seções">
+      <a href="#briefings">Briefings</a><a href="#passo-a-passo">Passo a passo</a><a href="#video">Vídeo</a><a href="#avaliacao">Avaliação</a><a href="#entrega">Entrega</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="eyebrow">Recuperação do 4º bimestre · trabalho individual</div>
+    <h1>O formulário de inscrição do seu evento</h1>
+    <p class="lead">É a mesma missão da atividade de 11/11, agora sozinho: escolha um briefing, crie o formulário de inscrição no Google Forms, acompanhe as inscrições numa planilha e grave um vídeo curto apresentando o resultado.</p>
+    <div class="deadline">
+      <div><div class="eyebrow" style="color:var(--red)">Prazo de entrega</div><div class="when">Quinta, 10/12, às 15h</div></div>
+      <div class="left js-left" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="cols2">
+      <div class="card g">
+        <h3>Quem faz</h3>
+        <ul>
+          <li>Quem está em <b>recuperação do 4º bimestre</b>. Confira sua situação com o professor ou no SUAP.</li>
+          <li>O trabalho é <b>individual</b>: cada estudante entrega o seu formulário e o seu vídeo.</li>
+          <li>A nota vale como recuperação do 4º bimestre. <b>Fica a maior nota</b> entre a que você já tem e a do trabalho.</li>
+        </ul>
+      </div>
+      <div class="card r">
+        <h3>O que entregar</h3>
+        <ol>
+          <li><b>Formulário publicado</b> no Google Forms, a partir do briefing escolhido.</li>
+          <li><b>Planilha ligada</b> ao formulário, com pelo menos <b>3 inscrições fictícias</b> diferentes entre si.</li>
+          <li><b>Link curto e QR code</b> do formulário.</li>
+          <li><b>Vídeo de 1 a 2 minutos</b> apresentando o formulário e a planilha.</li>
+          <li>Os links enviados pelo <a href="#entrega">formulário de entrega</a> até 10/12, às 15h.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>O caminho em seis etapas</h2>
+    <p class="sub">Dá para fazer tudo pelo celular, mas no computador é mais confortável. Reserve cerca de 2 horas.</p>
+    <div class="steps">
+      <div class="step"><div class="t">10 min</div><h3>1. Escolher</h3><p>Escolha um briefing. Quem já fez um em equipe escolhe outro.</p></div>
+      <div class="step"><div class="t">10 min</div><h3>2. Planejar</h3><p>Liste as perguntas, o tipo de cada uma e quais serão obrigatórias.</p></div>
+      <div class="step"><div class="t">40 min</div><h3>3. Construir</h3><p>Monte o formulário com a identidade visual do evento.</p></div>
+      <div class="step"><div class="t">15 min</div><h3>4. Planilha</h3><p>Ligue as respostas a uma planilha e faça 3 inscrições de teste.</p></div>
+      <div class="step"><div class="t">10 min</div><h3>5. Divulgar</h3><p>Encurte o link e gere o QR code.</p></div>
+      <div class="step"><div class="t">25 min</div><h3>6. Vídeo</h3><p>Grave de 1 a 2 minutos mostrando tudo e envie.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="briefings">
+    <h2>Os 10 briefings</h2>
+    <p class="sub">Escolha um. Tudo o que o cliente pede precisa aparecer no formulário. O desafio extra vale bônus. A escolha fica marcada só neste aparelho, para você consultar depois.</p>
+    <p class="mine-box js-mine"></p>
+    <div class="tickets js-tickets"></div>
+  </section>
+
+  <section class="block" id="passo-a-passo">
+    <h2>Passo a passo no Google Forms</h2>
+    <p class="sub">Antes de abrir o Forms, anote num papel: pergunta, tipo de pergunta e se é obrigatória. Isso evita refazer tudo depois.</p>
+    <div class="tablewrap" style="margin-bottom:18px">
+      <table>
+        <thead><tr><th>Tipo de pergunta</th><th>Use quando</th><th>Exemplo</th></tr></thead>
+        <tbody>
+          <tr><td>Resposta curta</td><td>A resposta é uma palavra ou uma linha</td><td>Nome, e-mail, WhatsApp</td></tr>
+          <tr><td>Parágrafo</td><td>A pessoa precisa escrever mais</td><td>Observações</td></tr>
+          <tr><td>Múltipla escolha</td><td>Só uma opção pode ser marcada</td><td>Corrida ou caminhada</td></tr>
+          <tr><td>Caixas de seleção</td><td>Pode marcar mais de uma</td><td>Dias de participação</td></tr>
+          <tr><td>Lista suspensa</td><td>Muitas opções e só uma vale</td><td>Ponto de embarque</td></tr>
+          <tr><td>Escala linear</td><td>Uma nota de 1 a 5</td><td>Nível de experiência</td></tr>
+          <tr><td>Data / Horário</td><td>A resposta é uma data ou hora</td><td>Data de nascimento</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ol class="howto">
+      <li><div><h3>Criar o formulário</h3><p>Entre em <span class="path">forms.google.com</span> com sua conta Google e clique em <span class="path">+ Em branco</span>.</p></div></li>
+      <li><div><h3>Título e descrição</h3><p>Título com o nome do evento. Na descrição: data, horário, local e <b>para que os dados serão usados</b>.</p></div></li>
+      <li><div><h3>Perguntas</h3><p>Use o botão <span class="path">+</span>, escolha o tipo ao lado da pergunta e ligue <span class="path">Obrigatória</span> só quando fizer sentido. Use pelo menos 3 tipos diferentes.</p></div></li>
+      <li><div><h3>Validar e-mail e números</h3><p>Na pergunta de resposta curta: <span class="path">⋮ › Validação de resposta</span>. E-mail: <span class="path">Texto › Endereço de e-mail</span>. Quantidade: <span class="path">Número › Entre</span>.</p></div></li>
+      <li><div><h3>Seções e desvios (desafio extra)</h3><p><span class="path">Adicionar seção</span> e, numa múltipla escolha, <span class="path">⋮ › Ir para a seção com base na resposta</span>.</p></div></li>
+      <li><div><h3>Identidade visual</h3><p>Ícone de paleta, <span class="path">Personalizar tema</span>: imagem de cabeçalho, cor e fonte do evento.</p></div></li>
+      <li><div><h3>Mensagem de confirmação</h3><p><span class="path">Configurações › Apresentação › Mensagem de confirmação</span>. Exemplo: "Inscrição recebida! Chegue 30 minutos antes com um documento."</p></div></li>
+      <li><div><h3>Ligar à planilha</h3><p>Aba <span class="path">Respostas › Vincular ao Planilhas › Criar uma nova planilha</span>.</p></div></li>
+      <li><div><h3>Três inscrições fictícias</h3><p>Abra o formulário como se fosse o público e envie <b>pelo menos 3 inscrições</b>, com pessoas, idades e escolhas diferentes. Confira se cada uma virou uma linha na planilha.</p></div></li>
+      <li><div><h3>Link curto e QR code</h3><p>Se aparecer, clique em <span class="path">Publicar</span>. Depois: <span class="path">Enviar › ícone de link › Encurtar URL › Copiar</span>. Abra o link no Chrome e gere o QR: no computador, <span class="path">⋮ › Transmitir, salvar e compartilhar › Criar código QR</span>. No celular, <span class="path">Compartilhar › Código QR</span>.</p></div></li>
+      <li><div><h3>Dar acesso ao professor</h3><p>No formulário, <span class="path">⋮ › Adicionar colaboradores</span>, com o e-mail <b class="js-email">informado pelo professor no SUAP</b>. Na planilha, <span class="path">Compartilhar</span> com o mesmo e-mail.</p></div></li>
+    </ol>
+    <p class="note"><b>Inscrições fictícias de verdade:</b> invente pessoas diferentes, com respostas variadas. Três inscrições iguais, ou todas com a mesma opção marcada, não mostram se o formulário funciona.</p>
+    <p class="note"><b>Dados pessoais (LGPD):</b> peça só o que o evento precisa. Nada de CPF, RG ou endereço completo se o evento não usa. Pergunte a si mesmo: <b>se esta planilha vazasse, alguém sairia prejudicado?</b></p>
+  </section>
+
+  <section class="block" id="video">
+    <h2>O vídeo de apresentação</h2>
+    <p class="sub">De 1 a 2 minutos. Pode ser gravação da tela com a sua voz, ou o celular filmando a tela. Não precisa aparecer o rosto.</p>
+    <div class="cols2">
+      <div class="card g">
+        <h3>Roteiro: responda nesta ordem</h3>
+        <ol>
+          <li><b>O evento:</b> qual é, quando, onde e quem é o público.</li>
+          <li><b>O formulário:</b> mostre as perguntas e explique a mais importante.</li>
+          <li><b>A planilha:</b> mostre as 3 inscrições chegando, uma por linha.</li>
+          <li><b>Dados pessoais:</b> o que você decidiu pedir, e o que não pediu, e por quê.</li>
+          <li><b>Desafio extra</b>, se fez: mostre funcionando.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Como gravar e enviar</h3>
+        <ul>
+          <li><b>Android:</b> puxe a barra de notificações e toque em <span class="path">Gravar tela</span>.</li>
+          <li><b>iPhone:</b> Central de Controle, <span class="path">Gravação de tela</span>. Segure o botão para ligar o microfone.</li>
+          <li><b>Windows:</b> <span class="path">Win + Alt + R</span> grava a janela aberta.</li>
+          <li>Suba o vídeo no <b>Google Drive</b> e deixe em <span class="path">Compartilhar › Qualquer pessoa com o link</span>. Também vale YouTube como "não listado".</li>
+          <li>Teste o link numa janela anônima antes de enviar.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="checklist">
+    <h2>Antes de enviar, confira</h2>
+    <p class="sub">A marcação fica salva só neste aparelho.</p>
+    <ul class="checks js-checks"></ul>
+    <div class="progress js-progress"></div>
+    <div class="bar" aria-hidden="true"><i class="js-bar"></i></div>
+  </section>
+
+  <section class="block" id="avaliacao">
+    <h2>Como será avaliado</h2>
+    <p class="sub">Nota de 0 a 10. Cada item vale por si: entregar parte ainda pontua.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Critério</th><th style="text-align:right">Pontos</th></tr></thead>
+        <tbody>
+          <tr><td>Atende ao briefing: todas as informações que o cliente pediu</td><td class="num">3,0</td></tr>
+          <tr><td>Perguntas bem configuradas: 3 ou mais tipos, obrigatórias certas e validação de e-mail</td><td class="num">2,0</td></tr>
+          <tr><td>Identidade visual, descrição completa e mensagem de confirmação</td><td class="num">1,0</td></tr>
+          <tr><td>Planilha ligada, com pelo menos 3 inscrições fictícias variadas</td><td class="num">1,5</td></tr>
+          <tr><td>Link curto e QR code funcionando</td><td class="num">0,5</td></tr>
+          <tr><td>Vídeo: segue o roteiro, mostra formulário e planilha, explica a decisão sobre dados pessoais</td><td class="num">2,0</td></tr>
+          <tr><td><b>Total</b></td><td class="num"><b>10,0</b></td></tr>
+          <tr><td>Bônus: desafio extra do briefing (nota máxima 10)</td><td class="num">+0,5</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><b>Entrega fora do prazo ou sem acesso do professor</b> ao formulário e à planilha não pode ser avaliada. Não apague nada depois de enviar.</p>
+  </section>
+
+  <section class="block" id="entrega">
+    <h2>Entrega: até quinta, 10/12, às 15h</h2>
+    <p class="sub">Envie tudo de uma vez pelo formulário de entrega:</p>
+    <ul style="max-width:70ch;margin:0;padding-left:20px;display:grid;gap:4px">
+      <li>Nome completo e o briefing escolhido</li>
+      <li>Link curto do formulário</li>
+      <li>Link da planilha de respostas, compartilhada com o professor</li>
+      <li>Link da imagem do QR code (opcional)</li>
+      <li>Link do vídeo</li>
+    </ul>
+    <div class="send">
+      <a class="btn js-send" target="_blank" rel="noopener" aria-disabled="true">Abrir o formulário de entrega</a>
+      <span class="js-send-note" style="color:var(--muted);font-size:.92rem"></span>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Material de apoio · Introdução à Informática · Técnico em Eventos Integrado · IFPI Campus São Raimundo Nonato · Prof. Alexandre Cajazeira · 2026</div></footer>
+
+<script>
+(function(){
+/* ============ CONFIGURAÇÃO (o professor edita aqui) ============ */
+const CONFIG={
+  entrega:"https://forms.gle/EfcMQVu4oGcDorrq8", /* link do formulário de entrega */
+  emailProfessor:"alexandre.cajazeira@ifpi.edu.br",   /* e-mail para adicionar como colaborador */
+  prazo:"2026-12-10T15:00:00-03:00"
+};
+/* =============================================================== */
+
+const BRIEFINGS=[
+ {id:1,nome:"Festival Sons da Serra",tipo:"Show musical gratuito",quando:"Sáb., 12/12, 19h",onde:"Praça central de São Raimundo Nonato",publico:"Público geral, todas as idades",vagas:"500 ingressos gratuitos",
+  pede:["Nome completo e e-mail","Faixa etária","Cidade onde mora","Como ficou sabendo do festival"],extra:"Perguntar com quantas pessoas vem, aceitando só números de 1 a 5 (validação)."},
+ {id:2,nome:"Oficina Fotografia de Celular",tipo:"Oficina prática",quando:"Sáb., 05/12, 8h às 12h",onde:"Museu do Homem Americano",publico:"Estudantes e turistas",vagas:"25 vagas",
+  pede:["Nome, e-mail e WhatsApp","Idade","Nível de experiência (iniciante, intermediário, avançado)","Sistema do celular (Android ou iPhone)"],extra:"Se a pessoa tiver menos de 18 anos, abrir uma seção pedindo nome e telefone do responsável."},
+ {id:3,nome:"Feira Jovem Empreendedor",tipo:"Feira de expositores",quando:"Sex. e sáb., 04 e 05/12",onde:"Ginásio do IFPI",publico:"Estudantes com um negócio ou uma ideia",vagas:"30 estandes",
+  pede:["Nome do responsável e e-mail","Nome do negócio","Categoria (alimentação, artesanato, moda, tecnologia, serviços)","Precisa de tomada de energia?"],extra:"Caixas de seleção com os dias em que o expositor vai participar."},
+ {id:4,nome:"Corrida e Caminhada Ecológica 5 km",tipo:"Evento esportivo",quando:"Dom., 13/12, 6h",onde:"Avenida principal da cidade",publico:"A partir de 14 anos",vagas:"200 vagas",
+  pede:["Nome, e-mail e data de nascimento","Modalidade (corrida ou caminhada)","Tamanho da camiseta (P, M, G, GG)","Nome e telefone de um contato de emergência"],extra:"Termo de responsabilidade como pergunta obrigatória: \"Declaro que estou em condições de participar\"."},
+ {id:5,nome:"Campeonato de Games IFPI",tipo:"Torneio de e-sports",quando:"Qua., 09/12, 14h",onde:"Laboratório de Informática",publico:"Estudantes do IFPI",vagas:"16 equipes",
+  pede:["Nome da equipe","Jogo (lista suspensa com 3 opções)","Nome e turma do capitão","Apelido (nickname) dos jogadores"],extra:"Uma seção diferente para cada jogo, com uma pergunta só daquele jogo."},
+ {id:6,nome:"Seminário Mulheres na Ciência",tipo:"Palestra e minicursos",quando:"Qui., 10/12, 8h",onde:"Auditório do IFPI",publico:"Estudantes do ensino médio e superior",vagas:"150 vagas",
+  pede:["Nome completo, como deve sair no certificado","E-mail","Escola ou instituição","Minicurso da tarde (escolher 1 de 3)"],extra:"Pergunta de escala de 1 a 5: \"Quanto você conhece sobre cientistas brasileiras?\""},
+ {id:7,nome:"Mostra de Talentos",tipo:"Apresentações artísticas",quando:"Sex., 11/12, 19h",onde:"Pátio do IFPI",publico:"Estudantes e comunidade",vagas:"20 apresentações",
+  pede:["Nome artístico e e-mail","Tipo de apresentação (música, dança, poesia, teatro, outro)","Tempo estimado (até 5 minutos)","Equipamentos necessários (microfone, caixa de som, violão, projetor)"],extra:"Pergunta opcional com o link de um vídeo de ensaio, com validação de URL."},
+ {id:8,nome:"Roteiro Turístico da Serra",tipo:"Visita guiada com transporte",quando:"Sáb., 19/12, 7h",onde:"Embarque no centro da cidade",publico:"Turistas e moradores",vagas:"40 lugares no ônibus",
+  pede:["Nome, e-mail e WhatsApp","Idade","Ponto de embarque (lista suspensa com 3 pontos)","Precisa de acessibilidade no transporte?"],extra:"Seção final com as regras da visita (água, protetor, calçado) e uma caixa obrigatória \"Li e concordo\"."},
+ {id:9,nome:"Festival Gastronômico do Sertão",tipo:"Inscrição de barracas",quando:"Sáb. e dom., 19 e 20/12",onde:"Praça do mercado",publico:"Cozinheiros e pequenos negócios da região",vagas:"25 barracas",
+  pede:["Nome do responsável e WhatsApp","Prato principal","Faixa de preço (até R$ 10, de R$ 10 a 20, acima de R$ 20)","Precisa de ponto de água?"],extra:"Escala de 1 a 5 para \"experiência com vendas em eventos\"."},
+ {id:10,nome:"Formatura do 3º ano",tipo:"Confirmação de presença",quando:"Sex., 18/12, 20h",onde:"Clube da cidade",publico:"Formandos e famílias",vagas:"Até 4 convidados por formando",
+  pede:["Nome do formando e turma","Vai comparecer? (sim ou não)","Número de convidados (1 a 4)","Nomes dos convidados"],extra:"Quem responder \"não\" vai direto para o envio, e a mensagem de confirmação explica o traje."}
+];
+const CHECKS=[
+ ["Escolhi um briefing","Quem já fez um briefing em equipe escolheu outro."],
+ ["Título com o nome do evento e descrição com data, horário, local e uso dos dados",""],
+ ["Todas as informações que o cliente pediu estão no formulário","Confira item por item no seu briefing."],
+ ["Nome e e-mail obrigatórios, com validação de e-mail",""],
+ ["Pelo menos 3 tipos diferentes de pergunta",""],
+ ["Só as perguntas necessárias estão como obrigatórias",""],
+ ["Tema com a identidade do evento e mensagem de confirmação personalizada",""],
+ ["Planilha ligada, com 3 ou mais inscrições fictícias diferentes entre si",""],
+ ["Link curto e QR code testados","O QR abre o formulário na câmera de outro celular."],
+ ["Professor adicionado como colaborador no formulário e na planilha",""],
+ ["Vídeo de 1 a 2 minutos, seguindo o roteiro, com link aberto para qualquer pessoa","Teste o link numa janela anônima."],
+ ["Tudo enviado pelo formulário de entrega até 10/12, às 15h",""]
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const $=s=>document.querySelector(s);
+
+/* briefings */
+let mine=load("rec-eventos-briefing",0);
+function renderTickets(){
+  $(".js-tickets").innerHTML=BRIEFINGS.map(b=>{
+    const sel=b.id===mine,n=String(b.id).padStart(2,"0");
+    return '<article class="ticket'+(sel?' mine':'')+'" id="briefing-'+n+'"><div class="stub"><small>Briefing</small><b>'+n+'</b></div><div class="body">'+
+      '<div class="kind">'+esc(b.tipo)+'</div><h3>'+esc(b.nome)+'</h3>'+
+      '<dl><dt>Quando</dt><dd>'+esc(b.quando)+'</dd><dt>Onde</dt><dd>'+esc(b.onde)+'</dd><dt>Público</dt><dd>'+esc(b.publico)+'</dd><dt>Vagas</dt><dd>'+esc(b.vagas)+'</dd></dl>'+
+      '<div style="font-size:.85rem;font-weight:600">O cliente precisa saber:</div><ul class="ask">'+b.pede.map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul>'+
+      '<div class="extra"><b>Desafio extra:</b> '+esc(b.extra)+'</div>'+
+      '<button type="button" data-pick="'+b.id+'" aria-pressed="'+sel+'">'+(sel?'Meu briefing ✓':'Escolher este')+'</button></div></article>';
+  }).join("");
+  const b=BRIEFINGS.find(x=>x.id===mine);
+  $(".js-mine").innerHTML=b?'Seu briefing: <b>'+String(b.id).padStart(2,"0")+' · '+esc(b.nome)+'</b>':'';
+}
+document.addEventListener("click",e=>{
+  const p=e.target.closest("[data-pick]");if(!p)return;
+  const id=+p.dataset.pick;mine=mine===id?0:id;save("rec-eventos-briefing",mine);renderTickets();
+  if(mine&&!done.includes(0)){done.push(0);save("rec-eventos-checks",done);renderChecks()}
+});
+
+/* checklist */
+let done=load("rec-eventos-checks",[]);if(!Array.isArray(done))done=[];
+function renderChecks(){
+  $(".js-checks").innerHTML=CHECKS.map((c,i)=>'<li><input type="checkbox" id="c'+i+'"'+(done.includes(i)?' checked':'')+'><label for="c'+i+'">'+esc(c[0])+(c[1]?'<small>'+esc(c[1])+'</small>':'')+'</label></li>').join("");
+  updateProgress();
+}
+function updateProgress(){
+  const n=done.filter(i=>i<CHECKS.length).length;
+  $(".js-progress").textContent=n+" de "+CHECKS.length+" itens conferidos";
+  $(".js-bar").style.width=(100*n/CHECKS.length)+"%";
+}
+document.addEventListener("change",e=>{
+  const m=e.target.id&&e.target.id.match(/^c(\d+)$/);if(!m)return;
+  const i=+m[1];done=e.target.checked?[...new Set([...done,i])]:done.filter(x=>x!==i);save("rec-eventos-checks",done);updateProgress();
+});
+
+/* prazo */
+const end=new Date(CONFIG.prazo).getTime();
+function tick(){
+  const ms=end-Date.now(),el=$(".js-left");
+  if(isNaN(end)){el.textContent="";return}
+  if(ms<=0){el.textContent="Prazo encerrado.";return}
+  const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);
+  el.textContent=(h>=24?Math.floor(h/24)+" dia"+(Math.floor(h/24)>1?"s":"")+" e "+(h%24)+" h":h+" h e "+m+" min")+" restantes";
+}
+tick();setInterval(tick,30000);
+
+/* configuração */
+if(/^https:\/\//.test(CONFIG.entrega)){const a=$(".js-send");a.href=CONFIG.entrega;a.setAttribute("aria-disabled","false")}
+else $(".js-send-note").textContent="O link de entrega está na notícia do professor no SUAP.";
+if(CONFIG.emailProfessor)$(".js-email").textContent=CONFIG.emailProfessor;
+
+/* altura do menu fixo (muda quando os botões quebram linha no celular) */
+const topo=()=>document.documentElement.style.setProperty("--topo",($(".top").offsetHeight+12)+"px");
+topo();addEventListener("resize",topo);
+
+renderTickets();renderChecks();
+})();
+</script>
+</body>
+</html>
