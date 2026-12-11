@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etapa 4: da lista de achados ao roteiro</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--cod:#f0f0ea;--verm:#b3261e}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--cod:#1b1c1f;--verm:#ff7a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+h3{font-size:19px;margin:0 0 4px}
+h4{font-size:16px;margin:14px 0 4px}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul)}
+ul{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+code{font:14.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--cod);padding:1px 5px;border-radius:4px}
+.olho{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 0}
+.resumo div{background:var(--sup);border:1px solid var(--borda);border-top:5px solid var(--azul);border-radius:10px;padding:10px 14px}
+.resumo b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+nav a{font-size:14px;padding:4px 12px;border:1px solid var(--borda);border-radius:999px;text-decoration:none;background:var(--sup)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.passos>li{counter-increment:p;position:relative;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 16px 10px 64px;margin:0 0 12px}
+ol.passos>li::before{content:counter(p);position:absolute;left:16px;top:10px;font-size:30px;font-weight:800;color:var(--azul)}
+@media (max-width:560px){ol.passos>li{padding-left:16px;padding-top:44px}}
+.tempo{font-size:13px;font-weight:700;color:var(--sec);margin-left:8px;white-space:nowrap}
+.pergunta{background:var(--marca);border-radius:8px;padding:8px 12px;margin:8px 0}
+.cod{position:relative;margin:0 0 10px}
+pre{margin:0;padding:12px 14px;background:var(--cod);border:1px solid var(--borda);border-radius:8px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cod button{position:absolute;top:6px;right:6px;font:12px system-ui,sans-serif;font-weight:700;padding:3px 9px;border-radius:6px;border:1px solid var(--borda);background:var(--sup);color:var(--azul);cursor:pointer}
+pre.texto{white-space:pre-wrap}
+.rolar{overflow-x:auto;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;background:var(--sup);font-size:15px}
+th,td{border:1px solid var(--borda);padding:7px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--sec)}
+.caixa{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+.erro{color:var(--verm);font-weight:700}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<p class="olho">Tópicos Especiais I · trabalho final · sexta, 11/12</p>
+<h1>Etapa 4: do que você achou ao roteiro em quadros, passo a passo</h1>
+<p class="sec">Hoje você decide que história os seus dados contam, antes de abrir qualquer ferramenta de gráfico. A página é uma sequência de perguntas: as cinco primeiras retomam o que você já fez; as seguintes transformam isso em roteiro. Responda por escrito, uma de cada vez, no notebook.</p>
+<div class="resumo">
+<div><b>Você parte de</b>o seu notebook, do jeito que está</div>
+<div><b>Você entrega</b>E4 · Roteiro em quadros, no mesmo notebook</div>
+<div><b>Prazo</b>hoje, no fim da aula</div>
+</div>
+<nav><a href="#antes">Primeiro: o que você achou</a><a href="#agora">Agora: o roteiro</a><a href="#registro">Roteiro para copiar</a><a href="#pronta">Está pronta quando</a><a href="modelo-trabalho-final.html#e4">Etapa 4 no modelo</a><a href="etapa-3-trabalho-final.html">Etapa 3</a></nav>
+
+<h2 id="antes">Primeiro: o que você achou</h2>
+<p class="sec">Abra o notebook e olhe os gráficos e as tabelas que você já tem. Não precisa estar tudo pronto: comece pelo que existe.</p>
+<ol class="passos">
+
+<li><h3>Qual foi o seu principal achado? <span class="tempo">10 min</span></h3>
+<p>Escreva em <b>uma frase</b>, como contaria a um colega no corredor. Não vale o assunto (“analisei a evasão”); vale o que você viu (“a evasão é maior nos cursos noturnos”).</p>
+<p>Se a frase não sai, olhe o gráfico ou a tabela mais importante do notebook e complete uma destas:</p>
+<ul><li>“______ é maior em ______ do que em ______.”</li><li>“Onde há mais ______, há mais (ou menos) ______.”</li><li>“De ______ a ______, ______ cresceu (ou caiu).”</li><li>“______ está entre os maiores (ou menores) de ______.”</li></ul>
+<p class="sec">Ainda não ponha o número. Primeiro a frase.</p></li>
+
+<li><h3>De que tipo é esse achado? <span class="tempo">5 min</span></h3>
+<div class="rolar"><table>
+<tr><th>O achado fala de</th><th>A frase costuma ter</th></tr>
+<tr><td><b>Diferença entre grupos</b></td><td>“maior que”, “menor que”, “o dobro de”</td></tr>
+<tr><td><b>Relação entre duas variáveis</b></td><td>“onde há mais…, há mais…”, “quanto maior…, menor…”</td></tr>
+<tr><td><b>Mudança no tempo</b></td><td>“cresceu”, “caiu”, “desde”, “voltou a”</td></tr>
+<tr><td><b>Posição</b></td><td>“o maior”, “entre os dez”, “acima da mediana”</td></tr>
+</table></div>
+<p class="sec">Anote o tipo ao lado da frase. Ele volta mais adiante, na hora de escolher o gráfico.</p></li>
+
+<li><h3>Que números você calculou para chegar a ele? <span class="tempo">10 min</span></h3>
+<p>Diga <b>qual medida</b>, <b>quanto deu</b> e <b>de quê</b> (que lugares, que anos, quantos casos). Cada tipo de achado pede um número:</p>
+<div class="rolar"><table>
+<tr><th>Tipo</th><th>O número que a frase precisa</th></tr>
+<tr><td>Diferença entre grupos</td><td>a mediana (ou a média) de cada grupo, e quantos casos há em cada um</td></tr>
+<tr><td>Relação entre duas variáveis</td><td>a correlação de Pearson, e o que o gráfico de dispersão mostra</td></tr>
+<tr><td>Mudança no tempo</td><td>o valor no começo e no fim, e a variação em %</td></tr>
+<tr><td>Posição</td><td>o valor, a posição na ordem e a mediana de todos, para comparar</td></tr>
+</table></div>
+<p>Se o número ainda não está no notebook, calcule agora. Troque os nomes das colunas pelos seus:</p>
+<div class="cod"><pre># diferença entre grupos
+tabela.groupby("grupo")["taxa"].agg(["count", "median", "mean"]).round(1)
+
+# relação entre duas variáveis
+print("r de Pearson:", round(tabela["renda"].corr(tabela["taxa"]), 2))
+
+# mudança no tempo
+por_ano = serie.set_index("ano")["valor"]
+print("variação:", round((por_ano.loc[2024] / por_ano.loc[2014] - 1) * 100, 1), "%")
+
+# posição
+tabela.sort_values("taxa", ascending=False)[["municipio", "taxa"]].head(10)
+print("mediana de todos:", round(tabela["taxa"].median(), 1))</pre></div>
+<p>Agora reescreva a frase do passo 1 <b>com o número</b>. Isso é um achado.</p>
+<p class="sec">Média ou mediana? Se poucos valores muito altos puxam a média para longe da mediana, fique com a mediana. O porquê está no <a href="etapa-3-trabalho-final.html#passos">passo 4 da Etapa 3</a>.</p></li>
+
+<li><h3>O que ele diz sobre a sua hipótese? <span class="tempo">5 min</span></h3>
+<p>Volte à ficha de tema e releia o que você esperava. O achado:</p>
+<ul><li><b>corrobora</b>: os dados vão no sentido esperado;</li><li><b>contraria</b>: vão no sentido oposto. Vale tanto quanto, e costuma dar a melhor história;</li><li><b>não decide</b>: a diferença é pequena, os dados são poucos ou há outra explicação.</li></ul>
+<p>E escreva uma linha sobre <b>o que esse dado não permite dizer</b>: relação não é causa; um ano só não é tendência; quem ficou sem dado não está na conta.</p></li>
+
+<li><h3>O que mais você viu? <span class="tempo">10 min</span></h3>
+<p>Uma história precisa de mais de um achado. Escreva pelo menos <b>mais quatro</b>, uma frase cada, com número. Perguntas que ajudam a encontrar:</p>
+<ul><li>Qual é o maior e qual é o menor? De quanto é a distância entre eles?</li><li>Qual é o valor do meio (a mediana)? Isso é muito ou pouco, perto de quê?</li><li>Algum caso foge do padrão? Quem é, e por quê?</li><li>E a outra hipótese: o que os dados dizem dela?</li><li>O que mudou de um ano para outro, ou de um grupo para outro?</li><li>O que faltou nos dados, e o que isso deixa sem resposta?</li></ul>
+<p class="sec">Se você já tem a lista de achados da Etapa 3, confira se cada um tem número e complete o que faltar. Com cinco achados já dá para seguir.</p></li>
+</ol>
+
+<h2 id="agora">Agora: o roteiro</h2>
+<p class="sec">Daqui em diante, tudo em texto. Os exemplos são do <a href="modelo-trabalho-final.html#e4">modelo</a>, sobre ciência e pós-graduação.</p>
+<ol class="passos" style="counter-reset:p 5">
+
+<li><h3>O que se esperava, o que você encontrou e o que isso muda? <span class="tempo">10 min</span></h3>
+<p>As três respostas, juntas, são a <b>ideia central</b>: a história inteira em uma frase.</p>
+<div class="rolar"><table>
+<tr><th>Pergunta</th><th>Tempo da frase</th><th>No modelo</th></tr>
+<tr><td>O que acontecia, ou o que se esperava?</td><td><b>E</b></td><td>“De 2002 a 2014, o investimento federal em ciência e tecnologia mais do que dobrou, e as bolsas cresceram junto,</td></tr>
+<tr><td>O que você encontrou que muda essa leitura?</td><td><b>MAS</b></td><td>MAS depois o dinheiro caiu e os titulados só sentiram anos mais tarde, porque um doutorado dura quatro anos;</td></tr>
+<tr><td>O que o leitor leva disso?</td><td><b>POR ISSO</b></td><td>POR ISSO, dinheiro e formação precisam ser lidos juntos, cada um no seu tempo.”</td></tr>
+</table></div>
+<p class="pergunta">Onde achar o seu MAS: na hipótese contrariada, no caso que foge do padrão ou no limite dos dados. Se a frase só tem “e, e, e”, ainda é uma lista.</p></li>
+
+<li><h3>Quais achados sustentam essa frase? <span class="tempo">5 min</span></h3>
+<p>Com a ideia central no alto, passe pela sua lista e dê um destino a cada achado:</p>
+<ul><li><b>entra</b>: sustenta a ideia central e merece um quadro;</li><li><b>vira anotação</b>: é verdadeiro e ajuda, mas cabe como um destaque dentro do gráfico de outro quadro;</li><li><b>fica de fora</b>: é de outra história, ou repete o que outro já mostra. Continua no notebook.</li></ul></li>
+
+<li><h3>Em que ordem você contaria? <span class="tempo">10 min</span></h3>
+<p>Imagine o leitor fazendo perguntas. Cada pergunta é um papel na sequência:</p>
+<div class="rolar"><table>
+<tr><th>O leitor pergunta</th><th>Papel</th><th>O que você põe ali</th></tr>
+<tr><td>Por que eu deveria continuar?</td><td><b>Gancho</b></td><td>o achado mais forte, logo na abertura</td></tr>
+<tr><td>Isso é muito ou pouco?</td><td><b>Contexto</b></td><td>de onde vem, qual o tamanho</td></tr>
+<tr><td>Como você sabe?</td><td><b>Evidência</b></td><td>os gráficos que sustentam</td></tr>
+<tr><td>Mas…?</td><td><b>Virada</b></td><td>a exceção, o outro lado</td></tr>
+<tr><td>E o que o dado não diz?</td><td><b>Conclusão com limites</b></td><td>o que se afirma e o que não</td></tr>
+</table></div>
+<p>Cada papel ocupa um ou dois quadros; cada quadro leva um achado. No total, <b>de 5 a 7 quadros</b>.</p></li>
+
+<li><h3>O que o leitor deve ver em cada quadro? <span class="tempo">10 min</span></h3>
+<p>A resposta é a <b>frase do quadro</b>: o achado, com verbo e com número. Ela será o título do quadro na página.</p>
+<div class="rolar"><table>
+<tr><th>Diz o assunto</th><th>Diz o achado</th></tr>
+<tr><td>“Evolução do investimento federal em ciência.”</td><td>“O investimento dobrou até 2014, caiu até 2021 e voltou a subir.”</td></tr>
+<tr><td>“Doutores titulados por ano.”</td><td>“Os doutores titulados seguiram crescendo até 2019.”</td></tr>
+</table></div>
+<p class="sec">Copie os números do notebook, sem arredondar de novo de cabeça.</p></li>
+
+<li><h3>Que gráfico mostra isso? <span class="tempo">10 min</span></h3>
+<p>O tipo do achado (passo 2) já responde quase tudo:</p>
+<div class="rolar"><table>
+<tr><th>O achado é de</th><th>O leitor vai</th><th>Gráfico que serve</th></tr>
+<tr><td>diferença entre grupos</td><td>comparar</td><td>barras ordenadas; diagrama de caixa, se importa como cada grupo se distribui</td></tr>
+<tr><td>relação entre duas variáveis</td><td>ver se uma acompanha a outra</td><td>dispersão</td></tr>
+<tr><td>mudança no tempo</td><td>ver a evolução</td><td>linha (ou área, para um total)</td></tr>
+<tr><td>posição</td><td>achar um caso entre os outros</td><td>barras ordenadas, com o caso em destaque; mapa, se o lugar importa</td></tr>
+<tr><td>um número só</td><td>guardar o número</td><td>número em destaque, sem gráfico</td></tr>
+</table></div>
+<p>Para cada quadro, escreva o gráfico e o <b>destaque</b>: o ponto, a barra ou o trecho que a frase menciona. É ali que entram os achados que viraram anotação.</p>
+<p class="sec">A página final pede de 3 a 5 visualizações, de pelo menos dois tipos. O gancho e a conclusão podem ser texto com um ou dois números. Fazer o gráfico fica para a Etapa 5; hoje basta dizer qual é.</p></li>
+
+<li><h3>O que liga um quadro ao seguinte? <span class="tempo">5 min</span></h3>
+<p>Diga <b>o que continua igual e o que muda</b> de um quadro para o outro. Do modelo:</p>
+<ul><li>“do número à série”: o mesmo indicador, agora ao longo do tempo;</li><li>“do dinheiro às bolsas, mesma régua de tempo”: muda a medida, o eixo do tempo continua;</li><li>“do país ao estado do leitor”: a mesma medida, mais de perto.</li></ul>
+<p class="sec">Se entre dois quadros muda tudo (a medida, o período e o lugar), o leitor se perde: troque a ordem ou ponha um quadro entre eles.</p></li>
+
+<li><h3>Alguém entende a história só pelas frases? <span class="tempo">10 min</span></h3>
+<p>Leia para um colega <b>só as frases dos quadros</b>, na ordem, sem mostrar gráfico. Peça que ele diga, com as palavras dele, qual é a história. Depois troquem.</p>
+<ul><li>O que ele disse parece a sua ideia central? Se não, reveja a ordem ou a frase que não diz o achado.</li><li>Em que quadro ele perguntou “e daí?”: falta contexto antes.</li><li>Sobrou quadro que ele nem citou? Veja se vira anotação.</li></ul>
+<p>Ajuste, preencha o roteiro abaixo numa célula de texto do notebook e entregue do jeito combinado em sala.</p></li>
+</ol>
+
+<h2 id="registro">O roteiro em quadros, para copiar</h2>
+<p class="sec">Uma célula de texto no notebook. Acrescente ou tire linhas da tabela até ficar com 5 a 7 quadros.</p>
+<div class="cod"><pre class="texto"># Roteiro
+
+## O principal achado
+- **Em uma frase, com o número:**
+- **Tipo:** (diferença entre grupos, relação, mudança no tempo ou posição)
+- **Medida que usei e quanto deu:**
+- **O que diz sobre a hipótese:** corrobora, contraria ou não decide
+- **O que esse dado não permite dizer:**
+
+## Os outros achados
+1.
+2.
+3.
+4.
+
+## Ideia central
+(o que se esperava), MAS (o que encontrei); POR ISSO (o que o leitor leva).
+
+## Quadros
+| Quadro | Papel | Frase (o achado, com número) | Gráfico | Destaque | Liga com o seguinte por |
+|---|---|---|---|---|---|
+| 1 | Gancho | | | | |
+| 2 | Contexto | | | | |
+| 3 | Evidência | | | | |
+| 4 | Evidência | | | | |
+| 5 | Virada | | | | |
+| 6 | Conclusão com limites | | | | — |
+
+- **Achados que viraram anotação ou ficaram de fora:**
+- **O que o colega entendeu, e o que mudei depois:**</pre></div>
+
+<h2 id="pronta">A entrega está pronta quando</h2>
+<div class="caixa"><ul>
+<li>o principal achado está em uma frase, com número, e você sabe de que tipo ele é;</li>
+<li>a ideia central cabe em uma frase e tem um MAS;</li>
+<li>há de 5 a 7 quadros, e cada um tem uma frase com verbo e com número;</li>
+<li>há uma virada ou um limite entre os quadros;</li>
+<li>cada quadro diz que gráfico leva, ou que não leva gráfico.</li>
+</ul></div>
+<p>Entregue na aula e pronta, a E4 vale <b>0,4</b>; entregue na aula, mas incompleta, <b>0,2</b>. No material final, o roteiro vale <b>0,8 ponto</b>: ideia central em uma frase (0,3); de 5 a 7 quadros, com uma virada ou um limite (0,5).</p>
+
+<h2>Para o sábado, 12/12</h2>
+<p>É o dia de montar: os gráficos e a página, na ordem do roteiro, e a entrega final em sala. Chegue com o roteiro fechado e com o notebook rodando do começo ao fim.</p>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026</footer>
+</main>
+<script>
+document.querySelectorAll(".cod").forEach((c) => {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = "copiar"; b.setAttribute("aria-label", "Copiar o trecho");
+  b.addEventListener("click", () => {
+    const t = c.querySelector("pre").textContent;
+    const ok = () => { b.textContent = "copiado"; setTimeout(() => { b.textContent = "copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, () => { b.textContent = "selecione e Ctrl+C"; });
+    else { const r = document.createRange(); r.selectNodeContents(c.querySelector("pre")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Ctrl+C"; }
+  });
+  c.append(b);
+});
+</script>
+</body>
+</html>
