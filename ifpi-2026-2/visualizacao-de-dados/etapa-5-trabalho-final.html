@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etapa 5: montar, publicar e entregar</title>
+<style>
+:root{--fundo:#f7f7f4;--sup:#fff;--texto:#1a1a1a;--sec:#555;--borda:#d9d9d2;--azul:#1f6fd1;--verde:#12805c;--marca:#fff6d6;--cod:#f0f0ea;--verm:#b3261e}
+@media (prefers-color-scheme: dark){:root{--fundo:#16171a;--sup:#202226;--texto:#ececec;--sec:#a9a9a9;--borda:#3a3c42;--azul:#6aa8ff;--verde:#4fc79c;--marca:#3a3420;--cod:#1b1c1f;--verm:#ff7a70}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 10px;padding-top:14px;border-top:2px solid var(--borda)}
+h3{font-size:19px;margin:0 0 4px}
+h4{font-size:16px;margin:14px 0 4px}
+p{margin:0 0 10px} .sec{color:var(--sec)} a{color:var(--azul)}
+ul{margin:0 0 10px;padding-left:24px} li{margin-bottom:4px}
+code{font:14.5px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--cod);padding:1px 5px;border-radius:4px}
+.olho{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--verde);margin:0}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 0}
+.resumo div{background:var(--sup);border:1px solid var(--borda);border-top:5px solid var(--azul);border-radius:10px;padding:10px 14px}
+.resumo b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+nav a{font-size:14px;padding:4px 12px;border:1px solid var(--borda);border-radius:999px;text-decoration:none;background:var(--sup)}
+ol.passos{list-style:none;margin:0;padding:0;counter-reset:p}
+ol.passos>li{counter-increment:p;position:relative;background:var(--sup);border:1px solid var(--borda);border-radius:10px;padding:14px 16px 10px 64px;margin:0 0 12px}
+ol.passos>li::before{content:counter(p);position:absolute;left:16px;top:10px;font-size:30px;font-weight:800;color:var(--azul)}
+@media (max-width:560px){ol.passos>li{padding-left:16px;padding-top:44px}}
+.tempo{font-size:13px;font-weight:700;color:var(--sec);margin-left:8px;white-space:nowrap}
+.pergunta{background:var(--marca);border-radius:8px;padding:8px 12px;margin:8px 0}
+.cod{position:relative;margin:0 0 10px}
+pre{margin:0;padding:12px 14px;background:var(--cod);border:1px solid var(--borda);border-radius:8px;overflow-x:auto;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.cod button{position:absolute;top:6px;right:6px;font:12px system-ui,sans-serif;font-weight:700;padding:3px 9px;border-radius:6px;border:1px solid var(--borda);background:var(--sup);color:var(--azul);cursor:pointer}
+pre.texto{white-space:pre-wrap}
+.rolar{overflow-x:auto;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;background:var(--sup);font-size:15px}
+th,td{border:1px solid var(--borda);padding:7px 10px;text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--sec)}
+.caixa{background:var(--sup);border:1px solid var(--borda);border-left:6px solid var(--verde);border-radius:0 10px 10px 0;padding:12px 16px;margin:0 0 12px}
+.erro{color:var(--verm);font-weight:700}
+footer{margin-top:40px;font-size:14px;color:var(--sec)}
+</style>
+<script data-goatcounter="https://cajazeiraalexandre.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+<p class="olho">Tópicos Especiais I · trabalho final · sábado, 12/12</p>
+<h1>Etapa 5: montar os gráficos e a página, publicar e entregar, passo a passo</h1>
+<p class="sec">Hoje a história sai do notebook e vai para um repositório no GitHub, com três peças: a página que conta a história, o notebook que refaz os números e a metodologia. A sequência é de perguntas, como na Etapa 4: as duas primeiras retomam o que você tem; depois vêm os gráficos, a página, a conferência e a entrega. É a entrega final, para todos.</p>
+<div class="resumo">
+<div><b>Você parte de</b>o seu notebook e o roteiro, do jeito que estão</div>
+<div><b>Você entrega</b>um repositório com a página, o notebook e a metodologia, pelo formulário</div>
+<div><b>Prazo</b>hoje, antes do fim da aula</div>
+</div>
+<nav><a href="#antes">Primeiro: o que você tem</a><a href="#graficos">Os gráficos</a><a href="#pagina">A página</a><a href="#repositorio">O repositório</a><a href="#esqueleto">Página para copiar</a><a href="#metodologia">Metodologia para copiar</a><a href="#entrega">Conferir e entregar</a><a href="#pronta">Está pronta quando</a><a href="modelo-trabalho-final.html#e5">Etapa 5 no modelo</a><a href="etapa-4-trabalho-final.html">Etapa 4</a></nav>
+
+<h2 id="antes">Primeiro: o que você tem</h2>
+<ol class="passos">
+
+<li><h3>Qual é a sua ideia central e quais são os seus quadros? <span class="tempo">10 min</span></h3>
+<p>Abra o roteiro da Etapa 4 e releia a ideia central e a frase de cada quadro. É isso que você monta hoje, nessa ordem.</p>
+<p>Se o roteiro ficou pela metade, feche agora o mínimo, numa célula de texto:</p>
+<ul><li>a ideia central: “(o que se esperava), MAS (o que encontrei); POR ISSO (o que o leitor leva)”;</li><li>cinco frases, uma por quadro, cada uma com um número: a abertura, o tamanho do problema, a evidência, o “mas” e a conclusão com o limite.</li></ul>
+<p class="sec">As perguntas que levam a essas frases estão na <a href="etapa-4-trabalho-final.html">Etapa 4</a>.</p></li>
+
+<li><h3>Os números das frases saem do notebook? <span class="tempo">10 min</span></h3>
+<p>No Colab, use <b>Ambiente de execução → Reiniciar sessão e executar tudo</b>. Roda até o fim? Os números continuam os das frases?</p>
+<p class="sec">Se uma frase traz um número que não aparece em nenhuma célula, calcule agora ou tire o número da frase. O que vai para a página tem de bater com o notebook.</p></li>
+</ol>
+
+<h2 id="graficos">Agora: os gráficos</h2>
+<p class="sec">A página pede de 3 a 5 visualizações, de pelo menos dois tipos. O caminho descrito aqui é o Flourish; quem preferir fazer no notebook pode, salvando cada gráfico como imagem.</p>
+<ol class="passos" style="counter-reset:p 2">
+
+<li><h3>Por qual gráfico começar? <span class="tempo">5 min</span></h3>
+<p>Pelo <b>gráfico principal</b>: o do quadro que sustenta a ideia central, quase sempre a evidência mais forte ou a virada. Se o tempo apertar, é ele que não pode faltar. Depois faça os outros, na ordem do roteiro.</p></li>
+
+<li><h3>O que o leitor vai fazer com o gráfico, e que marca e canal servem? <span class="tempo">15 min</span></h3>
+<p>Antes de abrir o Flourish, responda para cada quadro. A tarefa do leitor escolhe o gráfico; o gráfico é uma marca e os canais que você liga aos atributos:</p>
+<div class="rolar"><table>
+<tr><th>O leitor vai</th><th>Gráfico</th><th>Marca</th><th>O que vai em cada canal</th></tr>
+<tr><td>comparar valores com precisão</td><td>barras ordenadas</td><td>barra</td><td>comprimento = o valor; posição = cada lugar ou grupo, do maior ao menor</td></tr>
+<tr><td>ver a parte de um todo</td><td>barras empilhadas até 100%; ou barras simples, se são poucas partes</td><td>barra</td><td>comprimento = a parte (%); cor = a categoria</td></tr>
+<tr><td>ver a tendência no tempo</td><td>linha</td><td>linha</td><td>posição horizontal = o tempo; posição vertical = o valor; cor = a série</td></tr>
+<tr><td>ver a relação entre duas variáveis</td><td>dispersão</td><td>ponto</td><td>posição horizontal e vertical = as duas variáveis; cor = só para destacar</td></tr>
+<tr><td>ver como os valores se distribuem</td><td>histograma ou diagrama de caixa</td><td>barra ou caixa</td><td>posição = o valor; altura = quantos casos</td></tr>
+<tr><td>ter uma visão ampla, no território</td><td>mapa</td><td>área</td><td>cor, do claro ao escuro = o valor (em taxa, não em total)</td></tr>
+</table></div>
+<p class="pergunta">Duas regras que resolvem quase tudo: o atributo mais importante vai na <b>posição</b>, que é o canal que o olho lê melhor; e a <b>cor</b> serve para separar poucas categorias ou para destacar um caso, não para enfeitar.</p>
+<p class="sec">Pizza, área de bolhas e efeito 3D dificultam a comparação: prefira barras. Se o quadro só precisa de um número, use o número em destaque, sem gráfico.</p></li>
+
+<li><h3>Como levar os dados ao Flourish? <span class="tempo">20 min</span></h3>
+<p>Cada gráfico precisa de uma tabela pequena, só com as linhas e as colunas que ele mostra. Monte no notebook e salve:</p>
+<div class="cod"><pre># a tabela de um gráfico: só o que ele mostra, já na ordem
+dados = tabela.sort_values("taxa", ascending=False)[["municipio", "taxa"]].head(15)
+dados["taxa"] = dados["taxa"].round(1)
+dados.to_csv("quadro3.csv", index=False)</pre></div>
+<p>O arquivo aparece no painel <b>Arquivos</b> do Colab (o ícone de pasta, à esquerda): baixe. No Flourish:</p>
+<ul><li>crie uma visualização nova e escolha o modelo do gráfico que você decidiu no passo 4;</li><li>na aba de dados, envie o CSV e diga qual coluna é o rótulo e qual é o valor;</li><li>volte à prévia e confira <b>dois ou três valores</b> com o notebook: o gráfico mostra o mesmo número?</li></ul>
+<p class="sec">Guarde os CSVs dos gráficos: eles vão para o repositório. O número do gráfico tem de sair do notebook, não de uma conta feita à mão no Flourish.</p></li>
+
+<li><h3>O leitor entende o gráfico sem você ao lado? <span class="tempo">20 min</span></h3>
+<p>Ajuste cada gráfico no Flourish até responder “sim” a tudo:</p>
+<div class="rolar"><table>
+<tr><th>Elemento</th><th>Pergunta</th></tr>
+<tr><td><b>Título</b></td><td>Diz o achado, com o número? É a frase do quadro, não o assunto.</td></tr>
+<tr><td><b>Subtítulo</b></td><td>Diz a medida, a unidade, o lugar e o período? (“casos por mil habitantes, municípios do Piauí, 2024”)</td></tr>
+<tr><td><b>Eixos</b></td><td>Têm rótulo com a unidade? As barras começam no <b>zero</b>? As categorias estão em ordem (do maior ao menor, ou no tempo)?</td></tr>
+<tr><td><b>Números</b></td><td>Estão no formato brasileiro (vírgula decimal, ponto de milhar) e com poucas casas?</td></tr>
+<tr><td><b>Destaque</b></td><td>O que a frase menciona está em outra cor, e o resto em uma cor só?</td></tr>
+<tr><td><b>Anotação</b></td><td>Há um texto curto no ponto que importa (o pico, a queda, o caso atípico)?</td></tr>
+<tr><td><b>Cores e legenda</b></td><td>O mesmo grupo tem a mesma cor em todos os gráficos? A legenda só aparece se há mais de uma série?</td></tr>
+<tr><td><b>Comparação justa</b></td><td>Para comparar lugares de tamanhos diferentes, é taxa, não total?</td></tr>
+<tr><td><b>Fonte</b></td><td>O rodapé diz o órgão, a base e a data em que você baixou?</td></tr>
+<tr><td><b>Celular</b></td><td>Na prévia de celular, dá para ler os rótulos?</td></tr>
+</table></div>
+<p>Pelo menos um gráfico da página precisa ter um destaque e uma anotação.</p>
+<p>Quando estiver pronto, <b>publique</b> o gráfico no Flourish e copie o <b>código de incorporação</b> (embed): é ele que entra na página.</p></li>
+</ol>
+
+<h2 id="pagina">Agora: a página</h2>
+<ol class="passos" style="counter-reset:p 6">
+
+<li><h3>Onde tudo isso vai ficar? <span class="tempo">20 min</span></h3>
+<p>Num <b>repositório público no GitHub</b>, que guarda as três peças e ainda publica a página. Dá para fazer tudo pelo navegador:</p>
+<ul><li>entre no GitHub e crie um repositório público (por exemplo, <code>historia-com-dados</code>);</li><li>salve a <a href="#esqueleto">página para copiar</a> num arquivo chamado <code>index.html</code>;</li><li>no repositório, <b>Add file → Upload files</b>: envie o <code>index.html</code> e confirme em <b>Commit changes</b>;</li><li>em <b>Settings → Pages</b>, escolha <b>Deploy from a branch</b>, o ramo <code>main</code>, a pasta <code>/ (root)</code>, e salve;</li><li>em um ou dois minutos a página abre em <code>https://SEU-USUARIO.github.io/historia-com-dados/</code>.</li></ul>
+<p class="pergunta">Publique logo, mesmo com a página quase vazia, e vá atualizando: enviar de novo um arquivo com o mesmo nome substitui o anterior. Assim você não descobre um problema de publicação no último minuto.</p>
+<p class="sec">O que mais vai no repositório está em <a href="#repositorio">O repositório</a>.</p></li>
+
+<li><h3>O que vai em cada quadro? <span class="tempo">25 min</span></h3>
+<p>Para cada quadro do roteiro, um bloco da página com quatro coisas:</p>
+<ul><li>o <b>título</b>: a frase do quadro, com o número;</li><li><b>duas ou três linhas</b> de texto: o que o leitor deve ver e a ligação com o quadro anterior;</li><li>o <b>gráfico</b>: o código de incorporação do Flourish (ou uma imagem), com fonte e data;</li><li><b>como ler</b>: o que está desenhado, a unidade, o período e o que o gráfico não diz.</li></ul>
+<p class="sec">Escreva como falaria a alguém de fora da turma. Quadro sem gráfico é permitido: um número grande e uma frase.</p></li>
+
+<li><h3>Como a página começa e como termina? <span class="tempo">10 min</span></h3>
+<p><b>Começa</b> pelo título (o achado mais forte), duas ou três linhas sobre o problema, a pergunta e as duas hipóteses.</p>
+<p><b>Termina</b> com a conclusão (cada hipótese: corroborada, contrariada ou inconclusiva, e o que os dados não permitem concluir) e com uma seção curta, <b>Dados e método</b>: as fontes, o uso de IA e os links para a metodologia e para o notebook, que ficam no repositório.</p></li>
+
+<li><h3>Outra pessoa consegue refazer o seu trabalho? <span class="tempo">20 min</span></h3>
+<p>É para isso que servem as outras duas peças do repositório:</p>
+<ul><li>o <b>notebook</b>: no Colab, <b>Arquivo → Fazer download → Fazer o download do .ipynb</b>, e envie o arquivo ao repositório. Ele precisa rodar do começo ao fim e chegar aos números da página;</li><li>a <b>metodologia</b>: um arquivo <code>metodologia.md</code> (ou um <code>.docx</code>), com as fontes, a checagem, as decisões e o uso de IA. Há um <a href="#metodologia">modelo para copiar</a>.</li></ul>
+<p class="sec">Quase tudo da metodologia já está escrito nos registros das Etapas 1, 2 e 3 do seu notebook: copie e enxugue. Envie também os CSVs dos gráficos; as bases originais, só se forem pequenas (se são grandes, basta o endereço na metodologia).</p></li>
+</ol>
+
+<h2 id="repositorio">O repositório: o que vai dentro</h2>
+<div class="cod"><pre>historia-com-dados/
+├── index.html          a página que conta a história
+├── analise.ipynb       o notebook que refaz os números
+├── metodologia.md      fontes, checagem, decisões, uso de IA (ou .docx)
+└── dados/              os CSVs dos gráficos e, se forem pequenas, as bases</pre></div>
+<p class="sec">Os nomes são sugestões, menos o <code>index.html</code>: é esse nome que o GitHub procura para abrir a página.</p>
+
+<h2 id="esqueleto">A página, para copiar</h2>
+<p class="sec">Copie, cole num editor de texto (o Bloco de Notas serve, ou o VS Code) e salve como <code>index.html</code>. Troque o que está em maiúsculas e os textos de exemplo; repita o bloco do quadro para cada quadro. O código de incorporação de cada gráfico do Flourish entra no lugar do comentário marcado em cada quadro.</p>
+<div class="cod"><pre>&lt;!doctype html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;O TÍTULO DA SUA HISTÓRIA&lt;/title&gt;
+&lt;style&gt;
+body{margin:0;font:18px/1.6 system-ui,sans-serif;color:#1a1a1a;background:#fafaf7}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:32px;line-height:1.2}
+h2{font-size:23px;line-height:1.3;margin-top:48px}
+img,iframe{max-width:100%;height:auto}
+.fonte,.ler{font-size:15px;color:#555}
+.metodo{margin-top:64px;border-top:2px solid #ccc;font-size:16px}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;main&gt;
+
+&lt;h1&gt;O título da sua história: o achado mais forte&lt;/h1&gt;
+&lt;p&gt;Abertura, em duas ou três linhas: de que problema você trata e por que importa.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Pergunta:&lt;/b&gt; ...&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Hipótese 1:&lt;/b&gt; ... &lt;b&gt;Hipótese 2:&lt;/b&gt; ...&lt;/p&gt;
+
+&lt;!-- um bloco destes para cada quadro, na ordem do roteiro --&gt;
+&lt;section&gt;
+&lt;h2&gt;A frase do quadro, com o número&lt;/h2&gt;
+&lt;p&gt;Duas ou três linhas: o que o leitor deve ver e por que isso importa.&lt;/p&gt;
+&lt;!-- cole aqui o código de incorporação do Flourish;
+     ou, se o gráfico é uma imagem: &lt;img src=&quot;quadro2.png&quot; alt=&quot;Descreva o gráfico em uma frase&quot;&gt; --&gt;
+&lt;p class=&quot;ler&quot;&gt;&lt;b&gt;Como ler:&lt;/b&gt; o que está desenhado, a unidade, o período e o que o gráfico não diz.&lt;/p&gt;
+&lt;p class=&quot;fonte&quot;&gt;Fonte: ÓRGÃO, nome da base. Dados baixados em dd/mm/2026.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section&gt;
+&lt;h2&gt;Conclusão: o que dá para afirmar e o que não dá&lt;/h2&gt;
+&lt;p&gt;Hipótese 1: corroborada, contrariada ou inconclusiva, com o número. Hipótese 2: idem.&lt;/p&gt;
+&lt;p&gt;O que os dados não permitem concluir: ...&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;metodo&quot;&gt;
+&lt;h2&gt;Dados e método&lt;/h2&gt;
+&lt;p&gt;&lt;b&gt;Fontes:&lt;/b&gt; órgão e base, com &lt;a href=&quot;ENDEREÇO DO ARQUIVO&quot;&gt;endereço do arquivo&lt;/a&gt; e a data em que baixou.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Como foi feito:&lt;/b&gt; &lt;a href=&quot;metodologia.md&quot;&gt;metodologia&lt;/a&gt; (checagem e decisões) e &lt;a href=&quot;analise.ipynb&quot;&gt;notebook&lt;/a&gt; que refaz os números desta página.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Autoria e uso de IA:&lt;/b&gt; seu nome. Se usou IA: qual ferramenta e para quê. A responsabilidade pelo conteúdo é sua.&lt;/p&gt;
+&lt;/section&gt;
+
+&lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre></div>
+
+<h2 id="metodologia">A metodologia, para copiar</h2>
+<p class="sec">Salve como <code>metodologia.md</code> e envie ao repositório. Quem preferir pode escrever o mesmo conteúdo num documento <code>.docx</code>.</p>
+<div class="cod"><pre class="texto"># Metodologia
+
+**Trabalho:** (título da história)
+**Autor(a):** (seu nome) · Tópicos Especiais I, IFPI/SRN, 2026.2
+**Página:** (endereço da página publicada)
+
+## Pergunta e hipóteses
+- Pergunta:
+- Hipótese 1 (e o que a contrariaria):
+- Hipótese 2 (e o que a contrariaria):
+
+## Fontes
+| Base | Órgão | Endereço do arquivo | Baixada em |
+|---|---|---|---|
+| | | | |
+
+## Checagem
+- O que é uma linha:
+- Cobertura (anos, lugares):
+- Ausentes:
+- Um total conferido com a fonte:
+- Problema encontrado nos dados e o que fiz com ele:
+
+## Decisões
+- Unidade de análise e recorte:
+- Indicador (o que vai em cima, o que vai embaixo, a unidade):
+- Medida de localização e de dispersão, e por quê:
+- Valores atípicos (quantos, quem são; ficaram na tabela):
+
+## Resultado
+- Hipótese 1: corroborada, contrariada ou inconclusiva, com o número
+- Hipótese 2:
+- O que os dados não permitem concluir:
+
+## Como refazer
+1. Baixe as bases nos endereços acima.
+2. Abra `analise.ipynb` no Colab e execute tudo.
+
+## Uso de IA
+(ferramenta e para que usou; ou &quot;não usei&quot;. A responsabilidade pelo conteúdo é minha.)</pre></div>
+
+<h2 id="entrega">Agora: conferir e entregar</h2>
+<ol class="passos" style="counter-reset:p 10">
+
+<li><h3>Um colega entende a história pela página? <span class="tempo">15 min</span></h3>
+<p>Troque o endereço com um colega. Cada um abre a página do outro <b>no celular</b> e responde:</p>
+<ul><li>lendo <b>só os títulos</b>, de cima a baixo, qual é a história?</li><li>em que gráfico você demorou para entender o que olhar?</li><li>que número você não sabe de onde veio?</li></ul>
+<p class="sec">Anote o que ele disse e corrija o que der tempo, começando pelo que atrapalha a leitura.</p></li>
+
+<li><h3>A página abre para quem não é você? <span class="tempo">10 min</span></h3>
+<ul><li>Abra o endereço numa <b>janela anônima</b> e no celular: todos os gráficos aparecem?</li><li>O repositório é <b>público</b> e mostra o <code>index.html</code>, o notebook e a metodologia?</li><li>Os links das fontes abrem?</li></ul></li>
+
+<li><h3>Entregue <span class="tempo">5 min</span></h3>
+<p>Antes do fim da aula, pelo <b>formulário de entrega</b> indicado em sala. Ele pede o <b>link do repositório</b> e os seus comentários: o que entrou e o que ficou faltando.</p>
+<p>Quem não finalizou o repositório envia, no mesmo formulário, as partes separadas (veja <a href="#alternativa">Se você não conseguir montar tudo</a>).</p>
+<p class="sec">É a entrega de todos: não há outra data.</p></li>
+</ol>
+<p class="sec">Os passos somam cerca de 185 minutos. O que sobra da aula é folga para o que atrasar.</p>
+
+<h2 id="pronta">A entrega está pronta quando</h2>
+<div class="caixa"><ul>
+<li>o repositório é público e tem a página (<code>index.html</code>), o notebook e a metodologia;</li>
+<li>a página está no ar, abre no celular e mostra todos os gráficos;</li>
+<li>começa pela pergunta e pelas duas hipóteses;</li>
+<li>tem de 5 a 7 quadros, na ordem do roteiro, com uma virada ou um limite;</li>
+<li>tem de 3 a 5 visualizações, de pelo menos dois tipos, cada uma com título que diz o achado, fonte e data;</li>
+<li>pelo menos um gráfico tem um destaque e uma anotação; as barras começam no zero;</li>
+<li>termina com a conclusão de cada hipótese, o que os dados não permitem concluir e a seção “Dados e método”, com as fontes e o uso de IA;</li>
+<li>o notebook roda do começo ao fim e refaz os números da página;</li>
+<li>a metodologia diz as fontes, a checagem e as decisões.</li>
+</ul></div>
+<p>No material final, a página vale <b>1,5 ponto</b>: de 3 a 5 visualizações, de pelo menos dois tipos, adequadas à tarefa (0,5); título que diz o achado, fonte e data, escala honesta, um destaque ou anotação (0,5); seção “Dados e método”, com o uso de IA, e página publicada e abrindo (0,5). Os pontos da definição, dos dados, da análise e do roteiro também são lidos na página e no notebook.</p>
+
+<h2>Se o tempo apertar</h2>
+<p>Garanta, nesta ordem: a página no ar com o título, a pergunta e as hipóteses; o gráfico principal, com título, fonte e data; a conclusão com o limite; o notebook e a metodologia no repositório. Os outros quadros entram depois, um de cada vez, e cada um já vale.</p>
+
+<h2 id="alternativa">Se você não conseguir montar tudo</h2>
+<p>Entregue o que tem, no formato que conseguir. O formulário aceita cada parte separada:</p>
+<div class="rolar"><table>
+<tr><th>No lugar de</th><th>Pode ser</th></tr>
+<tr><td>a página publicada</td><td>um documento (Google Docs, <code>.docx</code> ou PDF) com os quadros na ordem, cada um com a frase, o gráfico e a fonte; ou uma história no Flourish</td></tr>
+<tr><td>o notebook no repositório</td><td>o link do Colab, compartilhado como “Qualquer pessoa com o link”</td></tr>
+<tr><td>o arquivo de metodologia</td><td>uma célula de texto no notebook, ou um documento, com os mesmos itens</td></tr>
+<tr><td>o repositório</td><td>uma pasta no Google Drive, compartilhada, com os arquivos</td></tr>
+</table></div>
+<p class="sec">O repositório com as três peças é o formato esperado. Diga no formulário o que entrou e o que ficou faltando.</p>
+
+<h2>Para a segunda, 14/12</h2>
+<p>São as apresentações: você conta a história pela página, em até 6 minutos, e explica as escolhas (roteiro, gráficos, transições, formato e limites). Chegue com a página aberta.</p>
+<footer>Prof. Alexandre Cajazeira · Tópicos Especiais I (IFPI, Campus São Raimundo Nonato) · 2026</footer>
+</main>
+<script>
+document.querySelectorAll(".cod").forEach((c) => {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = "copiar"; b.setAttribute("aria-label", "Copiar o trecho");
+  b.addEventListener("click", () => {
+    const t = c.querySelector("pre").textContent;
+    const ok = () => { b.textContent = "copiado"; setTimeout(() => { b.textContent = "copiar"; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(ok, () => { b.textContent = "selecione e Ctrl+C"; });
+    else { const r = document.createRange(); r.selectNodeContents(c.querySelector("pre")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Ctrl+C"; }
+  });
+  c.append(b);
+});
+</script>
+</body>
+</html>
